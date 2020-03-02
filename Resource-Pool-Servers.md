@@ -25,7 +25,7 @@ I chose poorly, to start.  I went with the SuperMicro X9DRx-xx line of boards.  
 
 Some examples:
 - All of the boards have wafer-thin CPU jacks, which snap with the tiniest leverage.  I broke one, immediately learned my lesson, and then very carefully broke another.  After that the machine won't start.  I was planning to replace these, like with solder and cut cables, but I'm just moving off this platform.
-- Since you need LRDIMM's to use the largest DIMMs, and also to use any of the 2nd CPU memory slots on some of these boards, and since those LRDIMM's don't actually work as advertised, start by cutting your max memory in half twice.  I only found one board on which I could theoretically max the memory, and I chose to go with half-max LRDIMMs there (512GB vs 1TB)
+- Since you need LRDIMM's to use the largest DIMMs, and also to use any of the 2nd CPU memory slots on some of these boards, and since those LRDIMM's don't actually work as advertised, start by cutting your max memory in half twice.  I only found one board on which I could theoretically max the memory, and I chose to go with half-max LRDIMMs there (512GB vs 1TB).  On one of my more constrained boards I'm maxed at 128GB vs advertised 512GB.
 
 #### My Second Try: Proliant Gen8
-My first server is a Proliant 380p Gen8 server.
+My first server is a Proliant 380p Gen8 server.  This will provide 2U fans which should be easier (possible?) to silence.
