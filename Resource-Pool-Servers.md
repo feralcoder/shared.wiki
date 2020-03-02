@@ -24,7 +24,6 @@ The Intel Chipset C602 is also more than enough for my toy / demonstration / NAS
   Active Management Technology 7.0 and Anti-Theft Technology
   HD Audio controller
 </pre>
-<<<SPECS>>>
 
 ### SERVER PLATFORM
 #### My First Try SUCKED: SuperMicro
