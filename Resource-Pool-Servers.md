@@ -11,7 +11,19 @@ Current CPU Prices (2020-03-02):<br>
 Baseline CPU: E5-2650v2 x2 ($40ea): 20(40) cores, 70Wx2<br>
 Fast CPU: E5-2658v2 x2 ($65ea): 20(40) cores, 95Wx2
 
-The Intel Chipset XXX602XXX is also more than enough for my toy / demonstration / NAS purposes.
+The Intel Chipset C602 is also more than enough for my toy / demonstration / NAS purposes:
+<pre>
+  DMI interface to CPU at 20 GT/s
+  8 PCIe 2.0 (5 GT/s) lanes, configurable by the board manufacturer as 8×1, 4×2, 2×4, or 1×8.
+  ^ (CPU has 40 additionally)
+  2 SATA ports supporting 6/3/1.5 gigabaud operation
+  4 SATA ports supporting 3/1.5 gigabaud operation
+  one PCI 2.3 32-bit 33 MHz bus interface
+  14 USB 2.0 ports
+  single-port Gigabit Ethernet controller
+  Active Management Technology 7.0 and Anti-Theft Technology
+  HD Audio controller
+</pre>
 <<<SPECS>>>
 
 ### SERVER PLATFORM
