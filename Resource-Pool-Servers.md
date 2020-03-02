@@ -28,7 +28,7 @@ The Intel Chipset C602 is also more than enough for my toy / demonstration / NAS
 ### SERVER PLATFORM
 #### My First Try SUCKED: SuperMicro
 I chose poorly, to start.  I went with the SuperMicro X9DRx-xx line of boards.  The specs are great, when they work they're great, but here is why I will never use SuperMicro again:<br>
-- Fragile hardware.  More fragile than any home PC board, believe.<br>
+- Fragile hardware.  More fragile than any home PC board. Believe.<br>
 - Memory compatibility stupidity.  Every board is super specific about its compatible memory list, and 'nearly identical' is sure to not work.
 - Memory insanity - to fill all slots you need LRDIMMs, but only a couple are listed for each MoBo.
 - Dishonest memory claims - Even if you get the correct memory, it may not work.  This can be discovered online.
