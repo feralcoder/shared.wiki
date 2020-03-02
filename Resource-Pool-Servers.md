@@ -31,7 +31,7 @@ I chose poorly, to start.  I went with the SuperMicro X9DRx-xx line of boards.  
 - Fragile hardware.  More fragile than any home PC board. Believe.<br>
 - Memory compatibility stupidity.  Every board is super specific about its compatible memory list, and 'nearly identical' is sure to not work.
 - Memory insanity - to fill all slots you need LRDIMMs, but only a couple are listed for each MoBo.
-- Dishonest memory claims - Even if you get the correct memory, it may not work.  This can be discovered online.
+- Dishonest memory claims - Even if you get the correct memory, it may not work.
 - Memory inconsistency - every mobo in the family is different WRT which memory they claim to and actually support.
 
 Some examples:
