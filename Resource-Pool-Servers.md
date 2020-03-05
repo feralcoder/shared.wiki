@@ -36,5 +36,5 @@ All storage is externally enclosed and powered, see below.  Each enclosure has, 
 
 ### PHYSICAL
 [[Cooling|Servers: Cooling]]<br>
-[[Enclosures|Servers: Racks]]<br>
+[[Mini Racks|Servers: Mini Racks]]<br>
 [[Storage Chassis|Servers: Storage Chassis]]
