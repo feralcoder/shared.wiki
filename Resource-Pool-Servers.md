@@ -24,13 +24,13 @@ I chose Ivy Bridge because that was one of the last chip lines from Intel which 
 [[Ivy Bridge|Servers: Ivy Bridge]] - So much cores!<br>
 
 #### SERVER PLATFORM
-[[Servers: Supermicro X9DRx-xx]] - This was a mistake.<br>
+[[Supermicro X9DRx-xx|Servers: Supermicro X9DRx-xx]] - This was a mistake.<br>
 
 
 #### My Second Try: Proliant Gen8
 My first in this line is a 380p.  It runs quietly enough without modification, at low power, and I'm considering running this open-case with LFF CPU coolers.
 
-[[Servers: HP Proliant DL380p Gen8]] - Like a bull in ballerina slippers.<br>
+[[HP Proliant DL380p Gen8|Servers: HP Proliant DL380p Gen8]] - Like a bull in ballerina slippers.<br>
 
 
 ### COOLING
@@ -38,4 +38,4 @@ Cooling has been a driving concern from the beginning.  One reason to use Superm
 
 The reality has been that while the MoBo FF is home-standard, the CPU ILM's are still datacenter-standard, and getting quiet coolers has been hard.  Some of the large FF coolers simply cannot be made to fit, due to memory clearance issues.  Once a suitable radiator is found, the mounting brackets must be custom-made for the narrow ILM, or if wide ILM some cutting may be required.
 
-[[Servers: Cooling]]
+[[Cooling|Servers: Cooling]]
