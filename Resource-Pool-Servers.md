@@ -21,7 +21,7 @@ Also to be "generally useful" the server units must be ready to connect to exter
 #### Microarchitecture
 I chose Ivy Bridge because that was one of the last chip lines from Intel which offered very core-dense configurations in "lower-end" server CPUS - dual socket configurations.
 
-[[Servers: Ivy Bridge]] - So much cores!<br>
+[[Ivy Bridge|Servers: Ivy Bridge]] - So much cores!<br>
 
 #### SERVER PLATFORM
 [[Servers: Supermicro X9DRx-xx]] - This was a mistake.<br>
