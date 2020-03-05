@@ -12,3 +12,13 @@ Additionally it will allow for open-case operation, addition of my custom narrow
 
 [[Servers: Cooling]]<br>
 
+### NETWORK
+
+### POWER
+
+### VENTING
+All venting to outside will be sealed, save for the bottom rear exit in the bottom rack.  The whole mini-rack stack will sit on a venting platform, with internal or external fan and hose to outside.
+
+### JERKY DRYING RACK
+Warmed, filtered air.  A hundred fans.  What technology wants is sometimes very clear.
+
