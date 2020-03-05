@@ -1,5 +1,17 @@
-Separate from the [[Resource Pool Servers]] I maintain FreeBSD-based-FreeNAS-based ZFS servers.
+### Top Level: [[feralcoder shared|Home]]
 
+### PERSONAL, NOT INFRA
+I can afford to lose all of my other "infrastructure" systems (looking at you [[Resource Pool Servers]]), I cannot afford to lose this storage.
+
+While this storage might be exposed to my IAAS services, there should be no dependency in either direction.
+
+### FreeNAS ZFS
+Based on Free BSD this is the real ZFS.
+
+### Truly Bulletproof
+I only build on ECC-RAM-based systems.
+
+### Hardware Profile
 The current iteration is on HP Z600 machines.
 
-Blah Blah.
+### Blah Blah.
