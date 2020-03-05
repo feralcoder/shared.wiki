@@ -8,7 +8,7 @@ Going DC-grade gives us everything else we want.  Noise is the only consideratio
 
 Immediately, this arrangement will result in cooler and quieter operation.
 
-Additionally it will allow for open-case operation, addition of my custom narrow-ILM LFF CPU coolers, and removal of the array of small, loud hotplug system fans.
+Additionally it will allow for open-case operation, addition of my custom narrow-ILM LFF CPU coolers, and removal of the array of small, loud hotplug system fans.  I expect this arrangement to work well, "silently" (in the closet), without any further modification.
 
 [[Servers: Cooling]]<br>
 
