@@ -19,7 +19,7 @@ Also to be "generally useful" the server units must be ready to connect to exter
 ### DESIGN DECISIONS
 
 #### Microarchitecture
-I chose Ivy Bridge because that was the last chip line from Intel which offered very core-dense configurations in "lower-end" server CPUS - dual socket configurations.  An example of this sweet spot: the next chip family, Haswell, only offered this level of density in quad-socket-capable CPUs, some priced in tens of $K's at release.  The dual-socket-class Ivy Bridges released at a couple $K.
+I chose Ivy Bridge because that was one of the last chip lines from Intel which offered very core-dense configurations in "lower-end" server CPUS - dual socket configurations.
 
 [[Servers: Ivy Bridge]] - So much cores!<br>
 
