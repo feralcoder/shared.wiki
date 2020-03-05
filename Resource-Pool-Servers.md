@@ -23,5 +23,6 @@ I chose Ivy Bridge because that was one of the last chip lines from Intel which 
 [[HP Proliant DL380p Gen8|Servers: HP Proliant DL380p Gen8]] - Like a bull in ballerina slippers.<br>
 
 
-### COOLING
+### PHYSICAL
 [[Cooling|Servers: Cooling]]
+[[Enclosures|Servers: Racks]]
