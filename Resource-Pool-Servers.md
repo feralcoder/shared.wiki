@@ -19,9 +19,9 @@ Also to be "generally useful" the server units must be ready to connect to exter
 ### DESIGN DECISIONS
 I chose Ivy Bridge because that was the last chip line from Intel which offered very core dense configurations in "lower-end" server CPUS - dual socket configurations, plenty for me.  An example of this sweet spot: the next chip family, Haswell, only offered this level of density in quad-socket-capable CPUs, some priced in tens of K's at release.  Ivy Bridge has this density in dual-socket chips, which released at a couple K.
 
-[[Servers - Ivy Bridge]]<br>
-[[Servers - Supermicro X9DRx-xx]]<br>
-[[Servers - HP Proliant DL380p Gen8]]<br>
+[[Servers: Ivy Bridge]]<br>
+[[Servers: Supermicro X9DRx-xx]]<br>
+[[Servers: HP Proliant DL380p Gen8]]<br>
 
 The Intel Chipset C602 is also more than enough for my toy / demonstration / NAS purposes:
 <pre>
