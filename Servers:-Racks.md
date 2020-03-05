@@ -22,7 +22,7 @@ No need for managed switches yet, personally...
 ### POWER
 
 ### VENTING
-All venting to outside will be sealed, save for the bottom rear exit in the bottom rack.  The whole mini-rack stack will sit on a venting platform, with internal or external fan and hose to outside.
+All venting on the cabinets will be sealed, save for the bottom rear exit in the bottom rack.  The cabinet stack will sit on a venting platform, with internal or external fan and hose to outside.
 
 ### JERKY DRYING RACK
 Warmed, filtered air.  A hundred fans.  What technology wants is sometimes very clear.
