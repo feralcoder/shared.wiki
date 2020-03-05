@@ -3,6 +3,7 @@ Design a generally useful DIY reference architecture which is suitable to any en
 - Enterprise-grade hardware WRT containerization, virtualization, and OOB support;
 - Silent without much extra modification;
 - Core dense primarily, memory expansive secondarily;
+
 Implicit in "generally useful" is "to everybody".  This build should sit in the sweet spot where prices have fallen considerably to age, yet performance is still much greater than all of the cheaper options.  In 2020 Ivy Bridge Xeon is the clear winner in this regard, for reasons detailed elsewhere.
 
 ### DESIGN DECISIONS
