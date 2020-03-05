@@ -24,5 +24,5 @@ I chose Ivy Bridge because that was one of the last chip lines from Intel which 
 
 
 ### PHYSICAL
-[[Cooling|Servers: Cooling]]
+[[Cooling|Servers: Cooling]]<br>
 [[Enclosures|Servers: Racks]]
