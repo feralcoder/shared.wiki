@@ -26,16 +26,6 @@ I chose Ivy Bridge because that was the last chip line from Intel which offered 
 #### SERVER PLATFORM
 [[Servers: Supermicro X9DRx-xx]] - This was a mistake.<br>
 
-I chose poorly, to start.  I went with the SuperMicro X9DRx-xx line of boards.  The specs are great, when they work they're great, but here is why I will never use SuperMicro again:<br>
-- Fragile hardware.  More fragile than any home PC board. Believe.<br>
-- Memory compatibility stupidity.  Every board is super specific about its compatible memory list, and 'nearly identical' is sure to not work.
-- Memory insanity - to fill all slots you need LRDIMMs, but only a couple are listed for each MoBo.
-- Dishonest memory claims - Even if you get the correct memory, it may not work.
-- Memory inconsistency - every mobo in the family is different WRT which memory they claim to and actually support.
-
-Some examples:
-- All of the boards have wafer-thin CPU jacks, which snap with the tiniest leverage.  I broke one, immediately learned my lesson, and then very carefully broke another.  After that the machine won't start.  I was planning to replace these, like with solder and cut cables, but I'm just moving off this platform.
-- Since you need LRDIMM's to use the largest DIMMs, and also to use any of the 2nd CPU memory slots on some of these boards, and since those LRDIMM's don't actually work as advertised, start by cutting your max memory in half twice.  I only found one board on which I could theoretically max the memory, and I chose to go with half-max LRDIMMs there (512GB vs 1TB).  On one of my more constrained boards I'm maxed at 128GB vs advertised 512GB.
 
 #### My Second Try: Proliant Gen8
 My first in this line is a 380p.  It runs quietly enough without modification, at low power, and I'm considering running this open-case with LFF CPU coolers.
