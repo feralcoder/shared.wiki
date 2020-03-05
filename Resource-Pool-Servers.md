@@ -25,11 +25,6 @@ I chose Ivy Bridge because that was one of the last chip lines from Intel which 
 
 #### SERVER PLATFORM
 [[Supermicro X9DRx-xx|Servers: Supermicro X9DRx-xx]] - This was a mistake.<br>
-
-
-#### My Second Try: Proliant Gen8
-My first in this line is a 380p.  It runs quietly enough without modification, at low power, and I'm considering running this open-case with LFF CPU coolers.
-
 [[HP Proliant DL380p Gen8|Servers: HP Proliant DL380p Gen8]] - Like a bull in ballerina slippers.<br>
 
 
