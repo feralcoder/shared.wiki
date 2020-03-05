@@ -9,7 +9,7 @@ I chose poorly to start, with the SuperMicro X9DRx-xx line of boards.  The specs
 - Memory inconsistency - Every mobo in the family is different WRT which memory they claim to support, and which of those claims are true.
 
 Some examples:
-- All of the boards have wafer-thin CPU jacks, which snap with the tiniest leverage.  I broke one, immediately learned my lesson, and then very carefully broke another.  My cat broke one laying down on the cable.  Once broken the machine won't boot.  I was planning to replace these with solder and cables, but I'm just moving off this platform.
+- All of the boards have wafer-thin CPU jacks, which snap with the tiniest leverage.  I broke one, immediately learned my lesson, and then very carefully broke another.  My cat broke one laying down on the cable.  Once broken the machine won't boot.  I was planning to fix these with solder and cables, but I'm just moving off this platform.
 - Since you need LRDIMM's to use the largest DIMMs, and also to use any of the 2nd CPU memory slots on some of these boards, and since those LRDIMM's don't actually work as advertised, expect to be limited to 1/4 or 1/8 of max memory.
 
 ### CHIPSET
