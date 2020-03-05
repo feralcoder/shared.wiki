@@ -23,13 +23,11 @@ I chose Ivy Bridge because that was one of the last chip lines from Intel which 
 [[HP Proliant DL380p Gen8|Servers: HP Proliant DL380p Gen8]] - Like a bull in ballerina slippers.<br>
 
 ### STORAGE
-No internal storage on the Proliants' i420 controllers, in the interest of minimal power and maximal quietude.
+No internal storage on the Proliants' i420 controllers, in the interest of minimal power and maximal quietude.  They do have an SD card on MoBo, that might be fun.
 
-The HP's do have an SD card on Mobo, that might be fun.
+Each server has a SAS controller, usually a perc H310 in HBA mode.
 
-Each server will have a SAS controller, a perc H310 in HBA mode unless more bandwidth is required.
-
-All storage will be externally enclosed and powered, see below.  Each enclosure has, at least, one of the following SAS expanders:
+All storage is externally enclosed and powered, see below.  Each enclosure has, at least, one of the following SAS expanders:
 - Chenbro shittiest
 - Chenbro equal or lesser shittiest
 - Intel something sometimes shitty
