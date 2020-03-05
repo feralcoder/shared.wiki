@@ -1,4 +1,4 @@
-[[Home]]
+### Top Level: [[feralcoder shared|Home]]
 
 # Shop Upgrade
 ## Put a Base on It
