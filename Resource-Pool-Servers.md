@@ -1,3 +1,9 @@
+<pre>
+, but avoided rack-mount servers for noise reasons.  These actually run fairly quietly when driven at lowest power.  They use the narrow ILM CPU cooler form factor which I already hacked out for the SuperMicros - if/when lower noise is desired I might run the cases open and put my own large FF coolers on.  Est 4U required?
+</pre>
+
+
+
 ### MISSION / REQUIREMENTS
 Design a generally useful DIY reference architecture which is suitable to any environment.  To do this it must be:
 - Enterprise-grade hardware WRT containerization, virtualization, and OOB support;
@@ -29,6 +35,8 @@ The Intel Chipset C602 is also more than enough for my toy / demonstration / NAS
   Active Management Technology 7.0 and Anti-Theft Technology
   HD Audio controller
 </pre>
+
+### COOLING
 
 ### SERVER PLATFORM
 #### My First Try SUCKED: SuperMicro
