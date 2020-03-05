@@ -1,7 +1,7 @@
 ### [[Resource Pool Servers]]
 
 ## SuperMicro: Big Mistake
-I chose poorly, to start, choosing the SuperMicro X9DRx-xx line of boards.  The specs are great, when they work they're great, but here is why I will never use SuperMicro again:<br>
+I chose poorly to start, with the SuperMicro X9DRx-xx line of boards.  The specs are great, when they work they're great, but here is why I will never use SuperMicro again:<br>
 - Fragile hardware.  More fragile than any home PC board. Believe.<br>
 - Memory compatibility stupidity.  Every board is super specific about its compatible memory list, and 'nearly identical' is sure to not work.
 - More memory insanity - to fill all slots you need LRDIMMs, but only a couple are listed for each MoBo...
