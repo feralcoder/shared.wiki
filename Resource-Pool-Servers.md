@@ -1,11 +1,5 @@
 ### Top Level: [[feralcoder shared|Home]]
 
-<pre>
-, but avoided rack-mount servers for noise reasons.  These actually run fairly quietly when driven at lowest power.  They use the narrow ILM CPU cooler form factor which I already hacked out for the SuperMicros - if/when lower noise is desired I might run the cases open and put my own large FF coolers on.  Est 4U required?
-</pre>
-
-
-
 ### MISSION / REQUIREMENTS
 Design a generally useful DIY reference architecture which is suitable to any environment.  To do this it must be:
 - Enterprise-grade hardware WRT containerization, virtualization, and OOB support;
