@@ -1,3 +1,5 @@
+[[Home]]
+
 # Shop Upgrade
 ## Put a Base on It
 
