@@ -6,13 +6,18 @@ Now that we're committed to datacenter servers, the only way to do this is with 
 ### AIR FLOW
 [[Servers: Cooling]]<br>
 
-Going DC-grade gives us everything else we want.  Noise is the only consideration now.  The chosen cabinets will be sealed with 6 120mm fans on the front.  All air passage through the cabinet will be sealed and directed through 2 tunnels.  The Proliant servers will slide in and out of these sealed tunnels.
+Going DC-grade gives us everything else we want.  Noise is the only consideration now.  The chosen cabinets will be sealed with 6 120mm fans on the front.  All air passage through the cabinet will be sealed and directed through wind tunnels.  The Proliant servers will slide in and out of these sealed tunnels, and drive arrays will fit in them tightly.
 
-Immediately, this arrangement will result in cooler and quieter operation.
+Immediately, this arrangement will result in cooler and quieter operation on all devices.
 
-Additionally it will allow for open-case operation, addition of my custom narrow-ILM LFF CPU coolers, and removal of the array of small, loud hotplug system fans.  I expect this arrangement to work well, "silently" (in the closet), without any further modification.
+Additionally it will allow for open-case operation of the Proliant servers, usage of my custom narrow-ILM LFF CPU coolers, and removal of the array of small, loud hotplug system fans. I think this will work on the first try, and silently enough (in the closet), without any further modifications.
 
 ### NETWORK
+Deliver 3 physical BCD's to the racks:
+- IPMI - 192.168.1.X / 24 - orange
+- IAAS - 192.168.127.X / 24 - yellow
+- Services - 10.X.X.X / 8 - white (VLANS)
+No need for managed switches yet, personally...
 
 ### POWER
 
