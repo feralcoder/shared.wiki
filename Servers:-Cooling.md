@@ -10,6 +10,7 @@ The reality has been that while the MoBo FF is home-standard, the CPU ILM's are 
 
 ### FILTERS
 
-### SEALS, MAINTENANCE
+### RACK AS CASE
+[[Mini Racks|Servers: Mini Racks]]<br>
 
 ### QUIET DATACENTER SERVERS
