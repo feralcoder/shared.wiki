@@ -16,6 +16,7 @@ Implicit in "generally useful" is "to anybody".  This build should sit in the sw
 
 Also to be "generally useful" the server units must be ready to connect to external SAS chassis.  A 'very nice' in this bucket would be to build ZFS hosts from MAAS / Terraform / Openstack to operate arrays from FreeNAS.
 
+
 ### DESIGN DECISIONS
 
 #### Microarchitecture
