@@ -1,4 +1,6 @@
 ### [[Resource Pool Servers]]
+
+### COOLING CONSIDERATIONS
 Cooling has been a driving concern from the beginning.  One reason to use Supermicro was my perception that it would allow the use of standard PC cases, which would allow large and quiet fans.
 
 ### CPU COOLERS
