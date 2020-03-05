@@ -1,3 +1,4 @@
+### [[Resource Pool Servers]]
 
 ### CABINETS REQUIRED
 Now that we're committed to datacenter servers, the only way to do this is with mini cabinets.
