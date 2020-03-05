@@ -29,8 +29,4 @@ I chose Ivy Bridge because that was one of the last chip lines from Intel which 
 
 
 ### COOLING
-Cooling has been a driving concern from the beginning.  One reason to use Supermicro was my perception that it would allow the use of standard PC cases, which would allow large and quiet fans.
-
-The reality has been that while the MoBo FF is home-standard, the CPU ILM's are still datacenter-standard, and getting quiet coolers has been hard.  Some of the large FF coolers simply cannot be made to fit, due to memory clearance issues.  Once a suitable radiator is found, the mounting brackets must be custom-made for the narrow ILM, or if wide ILM some cutting may be required.
-
 [[Cooling|Servers: Cooling]]
