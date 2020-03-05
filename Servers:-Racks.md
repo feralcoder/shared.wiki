@@ -10,7 +10,7 @@ Immediately, this arrangement will result in cooler and quieter operation.
 
 Additionally it will allow for open-case operation, addition of my custom narrow-ILM LFF CPU coolers, and removal of the array of small, loud hotplug system fans.  I expect this arrangement to work well, "silently" (in the closet), without any further modification.
 
-[[Servers: Cooling]]<br>
+### [[Servers: Cooling]]<br>
 
 ### NETWORK
 
