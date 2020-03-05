@@ -8,7 +8,7 @@ Design a generally useful DIY reference architecture which is suitable to any en
 
 Implicit in "generally useful" is "to anybody".  This build should sit in the sweet spot where prices have fallen considerably to age, yet performance is still much greater than all of the cheaper options.  In 2020 Ivy Bridge Xeon is the clear winner in this regard.
 
-Also to be "generally useful" the server units must be ready to connect to external SAS chassis.  A 'very nice' in this bucket would be to build ZFS hosts from MAAS / Terraform / Openstack to operate arrays from FreeNAS.
+Also to be "generally useful" the server units must be ready to connect to external SAS enclosures.  A 'very nice' in this bucket would be to build ZFS hosts from MAAS / Terraform / Openstack to operate arrays from FreeNAS.
 
 
 ### DESIGN DECISIONS
