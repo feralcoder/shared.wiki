@@ -12,8 +12,9 @@ Also to be "generally useful" the server units must be ready to connect to exter
 I chose Ivy Bridge because that was the last chip line from Intel which offered very core dense configurations in "lower-end" server CPUS - dual socket configurations, plenty for me.  An example of this sweet spot: the next chip family, Haswell, only offered this level of density in quad-socket-capable CPUs, some priced in tens of K's at release.  Ivy Bridge has this density in dual-socket chips, which released at a couple K.
 
 Current CPU Prices (2020-03-02):<br>
-Baseline CPU: E5-2650v2 x2 ($40ea): 20(40) cores, 70Wx2<br>
-Fast CPU: E5-2658v2 x2 ($65ea): 20(40) cores, 95Wx2
+Baseline: E5-2650Lv2 x2 ($40ea): 20(40) cores, 70Wx2<br>
+Faster: E5-2650v2 x2 ($40ea): 16(32) cores, 95Wx2<br>
+Fastest: E5-2658v2 x2 ($65ea): 20(40) cores, 95Wx2
 
 The Intel Chipset C602 is also more than enough for my toy / demonstration / NAS purposes:
 <pre>
