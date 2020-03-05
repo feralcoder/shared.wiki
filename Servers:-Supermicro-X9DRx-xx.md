@@ -1,6 +1,16 @@
 ### [[Resource Pool Servers]]
 
-### Such trash.  This board doesn't even deserve a wiki.
+## SuperMicro: Big Mistake
+I chose poorly, to start, choosing the SuperMicro X9DRx-xx line of boards.  The specs are great, when they work they're great, but here is why I will never use SuperMicro again:<br>
+- Fragile hardware.  More fragile than any home PC board. Believe.<br>
+- Memory compatibility stupidity.  Every board is super specific about its compatible memory list, and 'nearly identical' is sure to not work.
+- More memory insanity - to fill all slots you need LRDIMMs, but only a couple are listed for each MoBo...
+- Dishonest memory lists - Even if you get the listed memory, it may not work.
+- Memory inconsistency - Every mobo in the family is different WRT which memory they claim to support, and which of those claims are true.
+
+Some examples:
+- All of the boards have wafer-thin CPU jacks, which snap with the tiniest leverage.  I broke one, immediately learned my lesson, and then very carefully broke another.  My cat broke one laying down on the cable.  Once broken the machine won't boot.  I was planning to replace these with solder and cables, but I'm just moving off this platform.
+- Since you need LRDIMM's to use the largest DIMMs, and also to use any of the 2nd CPU memory slots on some of these boards, and since those LRDIMM's don't actually work as advertised, expect to be limited to 1/4 or 1/8 of max memory.
 
 ### CHIPSET
 The Intel Chipset C602 is more than enough for my toy / demonstration / NAS purposes:
