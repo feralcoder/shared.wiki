@@ -10,17 +10,14 @@ Design a generally useful DIY reference architecture which is suitable to any en
 - Silent without much extra modification;
 - Core dense primarily, memory expansive secondarily;
 
-Implicit in "generally useful" is "to everybody".  This build should sit in the sweet spot where prices have fallen considerably to age, yet performance is still much greater than all of the cheaper options.  In 2020 Ivy Bridge Xeon is the clear winner in this regard.
+Implicit in "generally useful" is "to anybody".  This build should sit in the sweet spot where prices have fallen considerably to age, yet performance is still much greater than all of the cheaper options.  In 2020 Ivy Bridge Xeon is the clear winner in this regard.
 
 Also to be "generally useful" the server units must be ready to connect to external SAS chassis.  A 'very nice' in this bucket would be to build ZFS hosts from MAAS / Terraform / Openstack to operate arrays from FreeNAS.
 
 ### DESIGN DECISIONS
 I chose Ivy Bridge because that was the last chip line from Intel which offered very core dense configurations in "lower-end" server CPUS - dual socket configurations, plenty for me.  An example of this sweet spot: the next chip family, Haswell, only offered this level of density in quad-socket-capable CPUs, some priced in tens of K's at release.  Ivy Bridge has this density in dual-socket chips, which released at a couple K.
 
-Current CPU Prices (2020-03-02):<br>
-Baseline: E5-2650Lv2 x2 ($40ea): 20(40) cores, 70Wx2<br>
-Faster: E5-2650v2 x2 ($40ea): 16(32) cores, 95Wx2<br>
-Fastest: E5-2658v2 x2 ($65ea): 20(40) cores, 95Wx2
+
 
 The Intel Chipset C602 is also more than enough for my toy / demonstration / NAS purposes:
 <pre>
