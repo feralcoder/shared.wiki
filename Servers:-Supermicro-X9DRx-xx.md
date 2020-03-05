@@ -14,7 +14,7 @@ Some examples:
 - For above reasons, only one of your CPUs may have its own memory.
 
 ### CHIPSET
-The Intel Chipset C602 is more than enough for my toy / demonstration / NAS purposes:
+The Intel Chipset C602 is more than enough for any home / small business / DIY needs:
 <pre>
   DMI interface to CPU at 20 GT/s
   8 PCIe 2.0 (5 GT/s) lanes, configurable by the board manufacturer as 8×1, 4×2, 2×4, or 1×8.
