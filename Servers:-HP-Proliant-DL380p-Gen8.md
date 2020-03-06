@@ -15,6 +15,9 @@ This server (the DL380p g8) has:
 - ILO 4
 The 128GB LRDIMMs are 10X the price of 64GB, so my max is 1.5TB @ ~$1K.
 
+### RESOURCES
+https://support.hpe.com/hpesc/public/km/product/5194969/Product?cc=us&lang=en#t=DriversandSoftware&sort=relevancy&layout=table&numberOfResults=25
+
 ### NOISE
 Yes they're loud.  But they're also quiet.  When I run lowest-CPU power and no drives, these are quiet enough for a closet in a home office.  This configuration is consistent with my reach goal to standardize external SAS connectivity - I'm ready for this now with perc h310 SAS controllers flashed into HBA mode.
 
