@@ -16,6 +16,7 @@ This server (the DL380p g8) has:
 The 128GB LRDIMMs are 10X the price of 64GB, so my max is 1.5TB @ ~$1K.
 
 ### RESOURCES
+Software Downloads:<br>
 https://support.hpe.com/hpesc/public/km/product/5194969/Product?cc=us&lang=en#t=DriversandSoftware&sort=relevancy&layout=table&numberOfResults=25
 
 ### NOISE
