@@ -28,4 +28,3 @@ I chose Ivy Bridge because that was one of the last chip lines from Intel which 
 [[Cooling|Servers: Cooling]]<br>
 [[Mini Cabinets|Servers: Mini Cabinets]]<br>
 [[Storage Chassis|Servers: Storage Chassis]]<br>
-[[IAAS Resource Pool Servers]]<br>
