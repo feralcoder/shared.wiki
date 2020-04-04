@@ -20,7 +20,7 @@ I chose Ivy Bridge because that was one of the last chip lines from Intel which 
 [[Ivy Bridge|Servers: Ivy Bridge]] - So much cores!<br>
 
 #### Server Platform
-<strikethrough>[[Supermicro X9DRx-xx|Servers: Supermicro X9DRx-xx]]</strikethrough> - This was a mistake.<br>
+~~[[Supermicro X9DRx-xx|Servers: Supermicro X9DRx-xx]]~~ - This was a mistake.<br>
 [[HP Proliant DL380p Gen8|Servers: HP Proliant DL380p Gen8]] - Like a bull in ballerina slippers.<br>
 
 ### STORAGE
