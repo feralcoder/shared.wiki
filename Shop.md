@@ -1,14 +1,13 @@
-### Top Level: [[feralcoder shared|Home]]
+Top Level Public Wiki: [[feralcoder shared|Home]]
 
 # [[Car Work]]
-They get their own page.
+It's practically illegal to work on your own car in the city.  That is, unless you have the privilege of access to a shop.
 
 # Shop Upgrade
-## Put a Base on It
+So much of the work in the shop is on the shop itself.  But all of the work invested in making it operate smoothly immediately pays off in faster better work down the road.
 
-# Wood Shop
+I spent my first 15 years just learning to [[Cut a Straight Line]], with increasing levels of precision.  I'm very much not yet satisfied here, but I can do well enough for all the projects on my radar right now.
 
-## Cut a Line
+[[Put a Base on It]].  Moving things around easily is such a simple but game-changing thing, in a shop...
 
-## Wood on Wood on Wheels
-
+Especially big heavy piles of things: [[Wood on Wood on Wheels]].
