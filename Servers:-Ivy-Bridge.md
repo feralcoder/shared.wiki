@@ -3,11 +3,11 @@
 # WHY IVY BRIDGE
 - Intel 'made a mistake' with Ivy Bridge and gave away too many cores for too cheap, in low-end models.
 - Ivy Bridge released ~2013, and now sits in the sweet spot where price has already dropped steeply and performance is still competitive.
-- AMD was never a consideration.
+- AMD was never a consideration.<br>
 https://en.wikipedia.org/wiki/Ivy_Bridge_(microarchitecture)
 
 # CPU OPTIONS
-I'm using only <100W CPU's in my own builds to drive down noise and power...
+I'm using only sub-100W CPU's in my own builds to drive down noise and power...
 <pre>
 MODEL cores watts memspeed passmarkCPU passmarkThread
 
