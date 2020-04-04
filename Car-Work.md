@@ -16,6 +16,8 @@ The dealer will use quality parts.  Some shops, too.  But you can't count on it.
 #### Awareness
 There's a lot of value in knowing your car in day-to-day driving.  Even after a shop tells you why something's happening, it's a different kind of real when you tear it apart and examine how it all works.  There's more of an intuition about what sounds and sensations mean, and checking out concerns is easier.
 
+Every time you work on one thing on your car, you see related and unrelated systems.  You can't help but become aware of important things, and with some regular quick checks you can spot many would-be problems early.
+
 # 2 Outbacks Are Better Than One
 #### Redundancy
 I work in infrastructure.
