@@ -1,9 +1,45 @@
-### Top Level: [[feralcoder shared|Home]]
+Top Level: [[feralcoder shared|Home]]
+
+# Car Work
+I like to work on my cars.  It's one of the reasons I have a shop.  I have lots of practical reasons to work on my car, beside joy, and saving money's not really one of them...  Anymore...
+#### Quality Work
+"Find a mechanic you trust" isn't a reliable option for everybody for all jobs.  Many shops do really shoddy work, I've discovered, in cross-threads, ill-prepped seized threads, uncentered racks, etc.  One of my cars is scarred all over by lazy work in corrosive conditions under the previous owner.   My work takes 10x as long as a professional's, but if we're talking "average shop worker", my money's on my own work.
+#### Quality Parts
+The dealer will use quality parts.  Some shops, too.  But you can't count on it.  I've learned that some parts are liabilities.  Eg, on I think all Subaru Outbacks, the thermostat AutoZone sells is actually sub-spec, and causes Outbacks to overheat.  They're famous for this, it's less famously known the reason is shitty aftermarket parts in America.  The same goes for headlamps - my Outback is famous for going through headlights, in weeks.  The reason is they're engineered for a wattage that AutozZone doesn't sell, in the "long life" category, but AZ lists the higher-power ones as the correct ones.  It's obvious why AZ doesn't sell Long Life parts, but Subaru has the black eye, not AutoZone, and I don't trust the average shop to do their research or go long on parts.
+#### Awareness
+There's a lot of value in knowing your car in day-to-day driving.  Even after a shop tells you why something's happening, it's a different kind of real when you tear it apart and examine how it all works.  There's more of an intuition about what sounds and sensations mean, and checking out concerns is easier.
+
+# 2 Outbacks Are Better Than One
+#### Redundancy
+I work in infrastructure.
+#### Hand-Me-Downs
+I do have a favorite car.  They're the same model, color, engine, and tranny, different years: 2005/2007 LLBean 3.0L H6 Outback.  When my old one needs cosmetic parts, I put the new parts on the new car, and trade down - the old car is my off-road toy.  If I crack a trim piece on my new car, I can just swap it with the beater and do an ugly epoxy fix on the broken piece.  All good, thank you boss can I have another!
+#### Different Tasks
+My old one's for beating up.  My new one's for road trips and hauling.  They get some specialization in struts, lifts, and wheels.
+#### Science!
+It's good to have a control to compare against.  If I have a vibration and suspect play in a shaft might be causing it, I can check the other car and see how much play is in that shaft.
+#### Scale
+Some work is good to batch out all at once, for efficiency, like all fluids and filters.  2 of the same is twice the miles for trivially more work.<br>
+Also, it makes a lot more sense to rebuild your own parts when they're feeding 2 cars instead of one.  I have a DIY-rebuilt stockpile of:
+- 1 rack (needs rebuild)
+- 1 power steering pump (needs rebuild)
+- 2 rebuilt heavy duty front axles
+- 1 rebuilt propeller shaft
+- 1 rebuilt heavy duty rear axle
+- 2 sets front / rear rotors (much life, need resurfacing)
+#### Rebuild Before Disassembly
+Some jobs are hard to do with one car, as you might need a professional's help after you begin, or a job where you plan to spend time rebuilding something before the job's done.  2 cars can help there, but having 2 of the same gives some real advantages.  For example: I'm upgrading the suspension bushings on my cars.  I will pull the rear control arms off my old car, restore them, and press in new bushings.  When they're ready, I'll swap them onto my new car in an afternoon, and keep on driving.  Then I'll do the same job on those control arms, and when done put them onto my old car.
+#### 
+
+
+#### 
 
 # [[SHOP]]
 I work on my cars in my shop.
 
 # Auto Shop
 ## Stiffening
+
+
 ## Struts and Lift
 ## Restore #2
