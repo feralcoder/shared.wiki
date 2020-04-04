@@ -1,10 +1,10 @@
 ### Top Level: [[feralcoder shared|Home]]
 
-# Shop Upgrade
-## Put a Base on It
-
 # [[Car Work]]
 They get their own page.
+
+# Shop Upgrade
+## Put a Base on It
 
 # Wood Shop
 
