@@ -2,9 +2,9 @@ Oh, wow.  A wiki.
 
 
 ### PROJECTS
-[[SHOP]]
-[[Car Work]]
-[[Infrastructure as a Service]]
+[[SHOP]]<br>
+[[Car Work]]<br>
+[[Infrastructure as a Service]]<br>
 
 ### Somebody Else's Stuff
 [[Mail Theft is Shitty]]
