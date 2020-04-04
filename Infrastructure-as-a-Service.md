@@ -20,8 +20,8 @@ I chose Ivy Bridge because that was one of the last chip lines from Intel which 
 [[Ivy Bridge|Servers: Ivy Bridge]] - So much cores!<br>
 
 #### Server Platform
-~~[[Supermicro X9DRx-xx|Servers: Supermicro X9DRx-xx]]~~ - This was a mistake.<br>
-[[HP Proliant DL380p Gen8|Servers: HP Proliant DL380p Gen8]] - Like a bull that's a really good ballet dancer.<br>
+[[IAAS Controllers]] - Undercloud and non-pool hosts - lower power / reliability / management requirements.<br>
+[[IAAS Resource Pool Servers]] - The Full Monty.
 
 ### STORAGE
 There will be no internal HDD's on the Proliants' i420 controllers, in the interest of minimal power and maximal quietude.  They do have an SD card on MoBo, that might be fun.
