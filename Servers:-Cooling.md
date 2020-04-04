@@ -11,7 +11,7 @@ My subsequent pivot to [[HP DL380p's|Servers: HP Proliant DL380p Gen8]] preclude
 ### CASE COOLING
 From the factory with 2x95W CPUs installed, the [[DL380p|Servers: HP Proliant DL380p Gen8]] is very loud on boot, and then reasonably quiet once idling in the OS, but far from silent.  Of course cooling is 100% adequate.
 
-My hope is that I can engineer the cooling in their cabinets so that their own fans can be removed.  This might involve a replacement cover shroud to accommodate my silent CPU coolers.  I believe this would requires disabling all graceful heat recoveries, and would resort to abrupt over-temp shutdown.  It would be SI. LENT.
+My hope is that I can engineer the cooling in their cabinets so that their own chassis fans can be removed.  This might involve a custom cover shroud to accommodate my silent CPU coolers.  I believe this would requires disabling all graceful heat recoveries, and would resort to abrupt over-temp shutdown.  It would be SI. LENT.
 
 ### CABINET AS CASE
 [[Mini Cabinets|Servers: Mini Cabinets]]<br>
