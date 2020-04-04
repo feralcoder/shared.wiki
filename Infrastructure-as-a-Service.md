@@ -23,7 +23,6 @@ I chose Ivy Bridge because that was one of the last chip lines from Intel which 
 [[IAAS Controllers]] - Undercloud and non-pool hosts - lower power / reliability / management requirements.<br>
 [[IAAS Resource Pool Servers]] - The Full Monty.
 
-
 ### PHYSICAL
 [[Cooling|Servers: Cooling]]<br>
 [[Mini Cabinets|Servers: Mini Cabinets]]<br>
