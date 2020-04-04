@@ -5,6 +5,10 @@ I like to work on my cars.  It's one of the reasons I have a shop.  Joy aside, I
 
 #### Quality Work
 "Find a mechanic you trust" isn't a reliable option for everybody for all jobs.  Many shops do really shoddy work, I've discovered, in cross-threads, ill-prepped seized threads, uncentered racks, etc.  One of my cars is scarred all over by lazy work in corrosive conditions under the previous owner.   My work takes 10x as long as a professional's, but if we're talking "average shop worker", my money's on my own work.
+
+One remarkable example: I've had 5 Outbacks, and they have all been a bit rougher to steer than other cars.  That is, until I did my first [[DIY Alignment]], after which I had the best-steering Outback I had ever driven.  I'd taken previous Subies in for alignments, and what seems to happen is mechanics assume rear wheels need zero toe.  This is wrong, my Outback needs rear toe-in, and suddenly I have a new car.
+
+
 #### Quality Parts
 The dealer will use quality parts.  Some shops, too.  But you can't count on it.  I've learned that some parts are liabilities.  Eg, on I think all Subaru Outbacks, the thermostat AutoZone sells is actually sub-spec, and causes Outbacks to overheat.  They're famous for this, it's less famously known the reason is shitty aftermarket parts in America.  The same goes for headlamps - my Outback is famous for going through headlights, in weeks.  The reason is they're engineered for a wattage that AutozZone doesn't sell, in the "long life" category, but AZ lists the higher-power ones as the correct ones.  It's obvious why AZ doesn't sell Long Life parts, but Subaru has the black eye, not AutoZone, and I don't trust the average shop to do their research or go long on parts.
 #### Awareness
