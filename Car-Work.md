@@ -30,7 +30,8 @@ Also, it makes even more sense to [[rebuild your own parts]] when they're feedin
 - 1 rebuilt heavy duty rear axle
 - 2 sets front / rear rotors (much life, need resurfacing)
 #### Rebuild Before Disassembly
-Some jobs are hard to do with one car, as you might need a professional's help after you begin, or where you plan to spend time rebuilding something before the job's done.  2 cars can help there, but having 2 of the same gives some real advantages.  For example: I'm upgrading the suspension bushings on my cars.  I will pull the rear control arms off my old car, restore them, and press in new bushings.  When they're ready, I'll swap them onto my new car in an afternoon, and keep on driving.  Then I'll do the same job on those control arms, and when done put them onto my old car.
+Some jobs are hard to do with one car, as you might need a professional's help after you begin, or where you plan to spend time rebuilding something before the job's done.  2 cars can help there, but having 2 of the same gives some real advantages.  For example: I'm upgrading the suspension bushings on my cars.  I will pull the rear control arms off my old car, restore them, and press in new bushings.  When they're ready, I'll swap them onto my new car in an afternoon, and keep on driving.  Then I'll do the same job on those control arms, and when done put them onto my old car.  Total downtime: 3 hours.
+
 #### 
 
 
