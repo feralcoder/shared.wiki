@@ -1,7 +1,7 @@
 ### [[Resource Pool Servers]]
 
 ### CABINETS REQUIRED
-Now that we're committed to datacenter servers, the only way to do this is with mini cabinets.
+Now that we're committed to datacenter servers, the only way to do this is with mini cabinets.  It brings many advantages, but has a setup hump...
 
 ### AIR FLOW
 [[Servers: Cooling]]<br>
