@@ -21,7 +21,8 @@ My old one's for beating up.  My new one's for road trips and hauling.  They get
 It's good to have a control to compare against.  If I have a vibration and suspect play in a shaft might be causing it, I can check the other car and see how much play is in that shaft.
 #### Scale
 Some work is good to batch out all at once, for efficiency, like all fluids and filters.  2 of the same is twice the miles for trivially more work.<br>
-Also, it makes a lot more sense to rebuild your own parts when they're feeding 2 cars instead of one.  I have a DIY-rebuilt stockpile of:
+<br>
+Also, it makes even more sense to rebuild your own parts when they're feeding 2 cars instead of one.  I have a DIY-rebuilt stockpile of:
 - 1 rack (needs rebuild)
 - 1 power steering pump (needs rebuild)
 - 2 rebuilt heavy duty front axles
