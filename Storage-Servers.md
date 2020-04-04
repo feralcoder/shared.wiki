@@ -1,4 +1,4 @@
-### Top Level: [[feralcoder shared|Home]]
+Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 
 ### PERSONAL, NOT INFRA
 I can afford to lose all of my other "infrastructure" systems (looking at you [[Resource Pool Servers]]), I cannot afford to lose this storage.
