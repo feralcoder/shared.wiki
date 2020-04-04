@@ -38,5 +38,5 @@ All storage is externally enclosed and powered, see below.  Each enclosure has, 
 ### PHYSICAL
 [[Cooling|Servers: Cooling]]<br>
 [[Mini Cabinets|Servers: Mini Cabinets]]<br>
-[[Storage Chassis|Servers: Storage Chassis]]
-[[Resource Pool Servers]]<br>
+[[Storage Chassis|Servers: Storage Chassis]]<br>
+[[IAAS Resource Pool Servers]]<br>
