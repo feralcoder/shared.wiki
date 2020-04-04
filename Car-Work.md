@@ -6,7 +6,7 @@ I like to work on my cars.  It's one of the reasons I have a shop.  Joy aside, I
 #### Quality Work
 "Find a mechanic you trust" isn't a reliable option for everybody for all jobs.  Many shops do really shoddy work, I've discovered, in cross-threads, ill-prepped seized threads, uncentered racks, etc.  One of my cars is scarred all over by lazy work in corrosive conditions under the previous owner.   My work takes 10x as long as a professional's, but if we're talking "average shop worker", my money's on my own work.
 
-One remarkable example: I've had 5 Outbacks, and they have all been a bit rougher to steer than other cars.  That is, until I did my first [[DIY Alignment]], after which I had the best-steering Outback I had ever driven.  I'd taken previous Subies in for alignments, and what seems to happen is mechanics assume rear wheels need zero toe.  This is wrong, my Outback needs rear toe-in, and suddenly I have a new car.
+One remarkable example: I've had 5 Outbacks, and they have all been a bit rougher to steer than other cars.  That is, until I did my first [[DIY Alignment]], after which I had the best-steering Outback I had ever driven.  I'd taken previous Subies in for alignments, and what seems to happen is mechanics assume rear wheels need zero toe.  This was wrong, my Outback needed rear toe-in, and suddenly I had a new car.
 
 
 #### Quality Parts
