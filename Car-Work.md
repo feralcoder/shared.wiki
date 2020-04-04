@@ -1,7 +1,8 @@
 Top Level: [[feralcoder shared|Home]]
 
 # Car Work
-I like to work on my cars.  It's one of the reasons I have a shop.  I have lots of practical reasons to work on my car, beside joy, and saving money's not really one of them...  Anymore...
+I like to work on my cars.  It's one of the reasons I have a shop.  Joy aside, I have lots of practical reasons to work on my cars, money's only one.
+
 #### Quality Work
 "Find a mechanic you trust" isn't a reliable option for everybody for all jobs.  Many shops do really shoddy work, I've discovered, in cross-threads, ill-prepped seized threads, uncentered racks, etc.  One of my cars is scarred all over by lazy work in corrosive conditions under the previous owner.   My work takes 10x as long as a professional's, but if we're talking "average shop worker", my money's on my own work.
 #### Quality Parts
