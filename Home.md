@@ -1,10 +1,10 @@
 Oh, wow.  A wiki.
 
-### My Projects
-[[Resource Pool Servers]]<br>
-[[Storage Servers]]<br>
-[[Shop]]<br>
-[[Cars]]
+
+### PROJECTS
+[[SHOP]]
+[[Car Work]]
+[[Infrastructure as a Service]]
 
 ### Somebody Else's Stuff
 [[Mail Theft is Shitty]]
