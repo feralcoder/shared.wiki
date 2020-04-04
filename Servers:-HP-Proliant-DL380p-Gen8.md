@@ -2,7 +2,7 @@ Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 [[Infrastructure as a Service]]<br>
 [[IAAS Resource Pool Servers]]
 
-### WHY NOT SERVERS IN THE FIRST PLACE?
+### I AVOIDED SERVERS
 Because they're loud AF.
 
 ### BUT
