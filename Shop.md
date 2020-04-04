@@ -3,10 +3,8 @@
 # Shop Upgrade
 ## Put a Base on It
 
-# Auto Shop
-## Stiffening
-## Struts and Lift
-## Restore #2
+# [[Car Work]]
+They get their own page.
 
 # Wood Shop
 
