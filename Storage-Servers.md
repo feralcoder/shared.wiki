@@ -8,10 +8,15 @@ While this storage might be exposed to my IAAS services, there should be no depe
 ### FreeNAS ZFS
 Based on Free BSD this is the real ZFS.
 
+I might also build ZFS on CentOS / Ubuntu down the road.  While those would be spun from IAAS, they would then need to stand alone.
+
 ### Truly Bulletproof
 I only build on ECC-RAM-based systems.
 
 ### Hardware Profile
-The current iteration is on HP Z600 machines.
+The current iteration is on HP Z600 machines.<br>
+I might also soon include the Ivy Bridge servers being spec'd for [[IAAS Resource Pool Servers]].
+
+
 
 ### Blah Blah.
