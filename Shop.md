@@ -8,6 +8,8 @@ So much of the work in the shop is on the shop itself.  But all of the work inve
 
 I spent my first 15 years just learning to [[Cut a Straight Line]], with increasing levels of precision.  I'm very much not yet satisfied here, but I can do well enough for all the projects on my radar right now.
 
+[[Level Multi Surface]]: Don't call them tables!
+
 [[Put a Base on It]].  Moving things around easily is such a simple but game-changing thing, in a shop...
 
 Especially big heavy piles of things: [[Wood on Wood on Wheels]].
