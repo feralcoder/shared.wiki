@@ -23,17 +23,6 @@ I chose Ivy Bridge because that was one of the last chip lines from Intel which 
 [[IAAS Controllers]] - Undercloud and non-pool hosts - lower power / reliability / management requirements.<br>
 [[IAAS Resource Pool Servers]] - The Full Monty.
 
-### STORAGE
-There will be no internal HDD's on the Proliants' i420 controllers, in the interest of minimal power and maximal quietude.  They do have an SD card on MoBo, that might be fun.
-
-Each server has a SAS controller on the PCI-E riser, usually a perc H310 in HBA mode.
-
-All storage is externally enclosed and powered, see below.  Each enclosure has, at least, one of the following SAS expanders:
-- Chenbro shittiest
-- Chenbro equal or lesser shittiest
-- Intel something sometimes shitty
-- ???
-
 
 ### PHYSICAL
 [[Cooling|Servers: Cooling]]<br>
