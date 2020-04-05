@@ -1,7 +1,7 @@
 Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 
 ### PERSONAL, NOT INFRA
-I can afford to lose all of my other "infrastructure" systems (looking at you [[Resource Pool Servers]]), I cannot afford to lose this storage.
+I can afford to lose all of my other "infrastructure" systems (looking at you [[IAAS Resource Pool Servers]]), I cannot afford to lose this storage.
 
 While this storage might be exposed to my IAAS services, there should be no dependency in either direction.
 
