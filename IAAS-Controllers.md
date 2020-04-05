@@ -7,7 +7,8 @@ The controllers have relaxed requirements from the [[IAAS Resource Pool Servers]
 
 As such, I've spec'd HP Elitedesk 800 G3 for this task, for these reasons:
 - Designed for low power, based on Kaby Lake
-- Small form factor, onboard minimal video
+- Small form factor, minimal video onboard
+- Excellent case design
 
 Other details:
 - NON-ECC RAM: not appropriate for storage nodes, some controller elements may even be risky...
