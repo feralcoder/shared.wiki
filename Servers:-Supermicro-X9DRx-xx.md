@@ -1,6 +1,6 @@
 Top Level Public Wiki: [[feralcoder shared|Home]]<br>
-[[Infrastructure as a Service]]<br>
-[[IAAS Resource Pool Servers]]
+One Level Up: [[Infrastructure as a Service]]<br>
+[[Openstack Pool Servers]]
 
 ## SuperMicro: Big Mistake
 I chose poorly to start, with the SuperMicro X9DRx-xx line of boards.  The specs are great, when they work they're great, but here is why I will never use SuperMicro again:<br>
