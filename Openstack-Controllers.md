@@ -1,9 +1,11 @@
 Top Level Public Wiki: [[feralcoder shared|Home]]<br>
-[[Infrastructure as a Service]]<br>
+
+One Level Up: [[Infrastructure as a Service]]<br>
+
 [[Openstack Pool Servers]]
 
-# Hardware
-The controllers have relaxed requirements from the [[IAAS Resource Pool Servers]].  They don't need the same level of OOB management, and they don't need nearly as many cores or as much RAM.
+# Controller Hardware
+The controllers have relaxed requirements from the [[Openstack Pool Servers]].  They don't need the same level of OOB management, and they don't need nearly as many cores or as much RAM.
 
 As such, I've spec'd HP Elitedesk 800 G3 for this task, for these reasons:
 - Designed for low power, based on Kaby Lake
