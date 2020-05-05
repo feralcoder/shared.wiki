@@ -1,6 +1,6 @@
 Top Level Public Wiki: [[feralcoder shared|Home]]<br>
-[[Infrastructure as a Service]]<br>
-[[IAAS Resource Pool Servers]]
+One level up: [[Infrastructure as a Service]]<br>
+[[Openstack Pool Servers]]
 
 # WHY IVY BRIDGE
 - Intel 'made a mistake' with Ivy Bridge and gave away too many cores for too cheap, in low-end models.
