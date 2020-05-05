@@ -1,6 +1,6 @@
 Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 I do car and other work in my [[SHOP]]<br>
-One level up:[[Industrial Sewing Machine]]<br>
+One level up: [[Industrial Sewing Machine]]<br>
 
 ### Initial Design
 My first effort was based on this popular design I found online:<br>
