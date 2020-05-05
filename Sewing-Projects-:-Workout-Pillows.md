@@ -1,6 +1,6 @@
 Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 I do car and other work in my [[SHOP]]<br>
-One level up:[[Industrial Sewing Machine]]<br>
+One level up: [[Industrial Sewing Machine]]<br>
 
 ### Workout Pillows!!!
 For stretching, to lift and access those really hard to reach muscles.<br>
