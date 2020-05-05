@@ -9,6 +9,9 @@ I dug this out of storage after years of decay, most urgently to sew facemasks f
 
 First I had to replace the table top, which was trickier than it sounds. I had to order it 3 times. First they sent the wrong one, then it was stolen after delivery, and finally I got this nice new one, made from plywood, not particleboard.  I did have to custom fit the machine's feet into the table with a router.
 
+
+Then I had some parts to replace - tension springs and nuts that got lost to time...
+
 Even after getting table and head seat up and doing basic tension tuning and thread timing, I could net get a reliable, or even good, stitch, under the simplest conditions.
 
 ### Tuning
@@ -29,3 +32,8 @@ Better machines will offer increasing combinations of these tuneables:
 * foot pressure, up height, down height
 * hook/needle timing
 * hook sweep distance
+
+### Sewing Projects
+I pulled this out of storage to make masks, but I've got bigger, or at least more numerous, plans.<br>
+[[Sewing Projects - Masks]]<br>
+[[Sewing Projects - Workout Pillows]]<br>
