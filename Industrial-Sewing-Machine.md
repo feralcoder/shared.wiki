@@ -1,3 +1,6 @@
+Top Level Public Wiki: [[feralcoder shared|Home]]<br>
+I do car and other work in my [[SHOP]]<br>
+
 
 ### History
 I  got this machine over 10 years ago, to sew many layers of polyethylene tarp together to make a dome cover.  It's a Mitsubishi LS2-210, and it punched that stack of tarps like a jackhammer.
