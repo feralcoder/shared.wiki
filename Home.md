@@ -4,6 +4,7 @@ Oh, wow.  A wiki.
 ### CLASSICAL HACKERY
 [[SHOP]]<br>
 [[Car Work]]<br>
+[[Industrial Sewing Machine]]
 
 ### IT PROJECTS
 [[Infrastructure as a Service]]<br>
