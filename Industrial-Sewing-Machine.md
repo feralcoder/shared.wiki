@@ -39,5 +39,5 @@ Better machines will offer increasing combinations of these tuneables:
 ### Sewing Projects
 I pulled this out of storage to make masks, but I've got bigger, or at least more numerous, plans.<br>
 [[Sewing Projects : Dome Cover]]<br>
-[[Sewing Projects - Masks]]<br>
+[[Sewing Projects : Masks]]<br>
 [[Sewing Projects - Workout Pillows]]<br>
