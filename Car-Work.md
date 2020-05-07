@@ -16,7 +16,7 @@ The dealer will use quality parts.  Some shops, too.  But you can't count on it.
 
 The same goes for headlamps - my Outback is famous for going through headlights, in weeks.  The reason is they're engineered for a wattage that AutozZone doesn't sell, in the "long life" category, but AZ lists the higher-power ones as the correct ones.  It's obvious why AZ doesn't sell Long Life parts, but Subaru has the black eye, not AutoZone, and I don't trust the average shop to do their research or go long on parts.
 #### Awareness
-There's a lot of value in knowing your car in day-to-day driving.  Even after a shop tells you why something's happening, it's a different kind of real when you tear it apart and examine how it all works.  There's more of an intuition about what sounds and sensations mean, and checking out concerns is easier.
+There's a lot of value in knowing your car in day-to-day driving.  Even after a shop tells you why something's happening, it's a different kind of real when you tear it apart and examine how it all works.  There's more of an intuition about what sounds and sensations mean, and checking out concerns is easier when you know your way around.
 
 Every time you work on one thing on your car, you see related and unrelated systems.  You can't help but become aware of important things, and with some regular quick checks you can spot many would-be problems early.
 
