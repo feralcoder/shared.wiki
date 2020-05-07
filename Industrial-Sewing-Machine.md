@@ -3,7 +3,7 @@ I do car and other work in my [[SHOP]]<br>
 
 
 ### History
-I  got this machine over 10 years ago, to sew many layers of polyethylene tarp together to make a dome cover.  It's a Mitsubishi LS2-210, and it punched that stack of tarps like a jackhammer.
+I  got this machine over 10 years ago, to sew many layers of polyethylene tarp together to make a geodesic dome cover.  It's a Mitsubishi LS2-210, and it punched that stack of tarps like a jackhammer.
 
 ### Rehabilitation
 The table was always in bad shape, and the sewing head only ever got a rough tuning.  This was good enough, when handling thicker, predictable nylon thread and a huge needle.
