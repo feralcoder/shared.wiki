@@ -18,15 +18,15 @@ Then I had some parts to replace - tension springs and nuts that got lost to tim
 Even after getting table and head seat up and doing basic tension tuning and thread timing, I could net get a reliable, or even good, stitch, under the simplest conditions.
 
 ### Tuning
-One thing  I love about industrial equipment is this: when things go out of alignment, there are ways to dial alignment back into true.  With home-grade gear you often have to resort to bending and flexing things that get sloppy.  This is handy to keep the machine true as it wears, but it's also crucial to adjust for different fabric and thread conditions.  Here are some of the tunables I dialed in:
+One thing  I love about industrial equipment is this: when things go out of alignment, there are ways to dial alignment back into true.  With home-grade gear you often have to resort to bending and flexing things that get sloppy.  Tuneability  is crucial for initial high precision and to keep the machine true as it wears.  But it's also handy to adjust for different fabric and thread conditions, and can extend the very usability of the machine.  Here are some of the tunables I dialed in:
 
 All single-stitch sewing machines should allow the tuning of or control of:
 * top thread tension
 * bobbin tension
 * stitch length
-* fwd / reverse
+* forward / reverse stitching
 
-Better machines will offer increasing combinations of these tuneables:
+Better machines will offer combinations of these tuneables, too:
 * Feed dog inclination
 * feed dog elevation
 * feed dog / needle timing
@@ -34,10 +34,10 @@ Better machines will offer increasing combinations of these tuneables:
 * feed dog / needle travel ratio
 * foot pressure, up height, down height
 * hook/needle timing
-* hook sweep distance
+* hook/needle sweep distance
 
 ### Sewing Projects
-I pulled this out of storage to make masks, but I've got bigger, or at least more numerous, plans.<br>
+I pulled this out of storage to make masks, but I've got many other plans...<br>
 [[Sewing Projects : Dome Cover]]<br>
 [[Sewing Projects : Masks]]<br>
 [[Sewing Projects : Workout Pillows]]<br>
