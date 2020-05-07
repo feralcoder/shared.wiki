@@ -6,7 +6,7 @@ I do car and other work in my [[SHOP]]<br>
 I  got this machine over 10 years ago, to sew many layers of polyethylene tarp together to make a geodesic dome cover.  It's a Mitsubishi LS2-210, and it punched that stack of tarps like a jackhammer in butter.
 
 ### Rehabilitation
-The table was always in bad shape, and the sewing head only ever got a rough tuning.  This was good enough, when handling thicker, predictable nylon thread and a huge needle.
+The table was always in bad shape, and the sewing head only ever got a rough tuning.  This was good enough when handling thicker, predictable nylon thread and a huge needle.
 
 I dug this out of storage after years of decay, most urgently to sew facemasks for CV-19, and I have plenty of other projects stacked after that.  Definitely not ready for service.
 
