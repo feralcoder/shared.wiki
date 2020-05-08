@@ -1,5 +1,5 @@
 ### BEFORE
-![](https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/cart_001.JPG =100x)<br>
+![](https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/cart_001.JPG =100x100)<br>
 ![](https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/cart_012.JPG)<br>
 ![](https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/cart_002.JPG)<br>
 ![](https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/cart_003.JPG)<br>
