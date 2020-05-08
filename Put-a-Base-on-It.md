@@ -1,6 +1,12 @@
 ### BEFORE
 ![](https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/cart_001.JPG)<br>
-<img src="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/cart_001.JPG" width="100"/><br>
+<img src="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/cart_001.JPG" width="100"/>
+
+<img src="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/cart_012.JPG" width="100"/>
+<img src="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/cart_002.JPG" width="100"/>
+
+<img src="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/cart_003.JPG" width="100"/>
+
 ![](https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/cart_012.JPG)<br>
 ![](https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/cart_002.JPG)<br>
 ![](https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/cart_003.JPG)<br>
