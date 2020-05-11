@@ -19,6 +19,8 @@ My design improves on theirs:
 
 By putting ideal surfaces on my boards I get a much stronger and a bit lighter table.  The joint strength of surfaced wood vs 'raw' framing lumber is categorically different.  The glue strength between well-mated surfaces is much better at immobilizing a joint, keeping fasteners stronger for longer also.
 
+<A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/tables_books_finger_002.JPG">
+<IMG WIDTH='25%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/tables_books_finger_002.JPG"></A>
 <A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/shopTables_2020-05-08_021.JPG">
 <IMG WIDTH='25%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/shopTables_2020-05-08_021.JPG"></A>
 <A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/shopTables_2020-05-08_011.JPG">
@@ -31,8 +33,7 @@ By having some range of adjustment in the feet, tables can be levelled themselve
 ### THE BUILD
 For some time I used this project partially completed - the square and level tabletops were an improvement to working on concrete.  This usage allowed me to move a lot of other projects forward, especially ones requiring cut panels ([[Put a Base on It]], [[Cut a Straight Line]]).
 
-<A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/tables_books_finger_002.JPG">
-<IMG WIDTH='25%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/tables_books_finger_002.JPG"></A>
+
 
 <A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/ventBox_tableTops_chileVerde_2020-04-13_003.JPG">
 <IMG WIDTH='50%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/ventBox_tableTops_chileVerde_2020-04-13_003.JPG"></A>
