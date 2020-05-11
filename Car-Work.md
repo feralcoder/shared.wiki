@@ -32,7 +32,8 @@ Every time you work on one thing on your car, you see related and unrelated syst
 #### Redundancy
 I work in infrastructure.
 #### Hand-Me-Downs
-I do have a favorite car.  They're the same model, color, engine, and tranny, different years: 2005/2007 LLBean 3.0L H6 Outback.  When my old one needs cosmetic parts, I put the new parts on the new car, and trade down - the old car is my off-road toy.  If I crack a trim piece on my new car, I can just swap it with the beater and do an ugly epoxy fix on the broken piece.  All good, thank you boss can I have another!
+I do have a favorite car.  They're the same model, color, engine, and tranny, different years:
+2005 and 2007 LLBean 3.0L H6 Outback, Champagne Gold Opal.  When my old one needs cosmetic parts, I put the new parts on the new car, and trade down - the old car is my off-road toy.  If I crack a trim piece on my new car, I can just swap it with the beater and do an ugly epoxy fix on the broken piece.  All good, thank you boss can I have another!
 #### Different Tasks
 My old one's for beating up.  My new one's for road trips and hauling.  They get some specialization in struts, lifts, and wheels.
 #### Science!
