@@ -16,5 +16,5 @@ By putting ideal surfaces on my boards I get a much stronger and a bit lighter t
 By having some range of adjustment in the feet, tables can be levelled themselves, and then brought level with other tables, to create an extended level work surface.
 
 !!! PHOTOS
-For some time I used this project partially completed - the square and level tabletops were an improvement to working on concrete.  This usage allowed me to move a lot of other projects forward, especially ones requiring cut panels ([Put a Base on It], [Cut a Straight Line]).
+For some time I used this project partially completed - the square and level tabletops were an improvement to working on concrete.  This usage allowed me to move a lot of other projects forward, especially ones requiring cut panels ([[Put a Base on It]], [[Cut a Straight Line]]).
 
