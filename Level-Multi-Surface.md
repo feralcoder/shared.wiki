@@ -1,7 +1,10 @@
-Don't call them tables!
+Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 
+I do car and other work in my [[SHOP]]<br>
 
 ### ORIGINS AND DESIGN
+Don't call them tables!
+
 This design comes from a small aircraft fabrication forum, I'll get the link later...
 
 The primary goals of their design being:
