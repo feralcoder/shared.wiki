@@ -10,3 +10,4 @@ Cheaper.
 [[Subarus: Suspension Overhaul]]<br>
 [[Subarus: Control Arms]]<br>
 [[Subarus: Steering System Overhaul]]<br>
+[[Subarus: Rotor Resurfacing]]<br>
