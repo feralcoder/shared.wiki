@@ -53,6 +53,3 @@ I'm not quite done with the tables here, but that hasn't stopped me from putting
 
 ### TO DO
 They're not yet done - I still need to add the leveling feet.  In fact, it's not a level multi-surface until then,they're just tables.
-
-<A HREF="XXX">
-<IMG WIDTH='20%' SRC="XXX"></A>
