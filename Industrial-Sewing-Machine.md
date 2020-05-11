@@ -24,21 +24,23 @@ Then I had some parts to replace - tension springs and nuts that got lost to tim
 Even after getting table and head seat up and doing basic tension tuning and thread timing, I could net get a reliable, or even good, stitch, under the simplest conditions.
 
 # Tuning
-One thing  I love about industrial equipment is this: when things go out of alignment, there are ways to dial alignment back into true.  With home-grade gear you often have to resort to bending and flexing things that get sloppy.  Tuneability  is crucial for initial high precision and to keep the machine true as it wears.  But it's also handy to adjust for different fabric and thread conditions, and can extend the very usability of the machine.  Here are some of the tunables I dialed in:
+One thing  I love about industrial equipment is this: when things go out of alignment, there are ways to dial alignment back into true.  With home-grade gear you often have to resort to bending and flexing things that get sloppy.  Design for adjustment is crucial for initial high precision and to keep the machine true as it wears.  But it's also handy to adjust for different fabric and thread conditions, and can extend the very usability of the machine.
 
-All single-stitch sewing machines should allow the tuning of or control of:
+Basics:
 * top thread tension
 * bobbin tension
 * stitch length
-* forward / reverse stitching
+* forward / reverse
 
-Better machines will offer combinations of these tuneables, too:
-* Feed dog inclination
+Nice tuneables:
+* fwd / reverse gradient
+* feed dog inclination
 * feed dog elevation
 * feed dog / needle timing
 * feed dog / needle alignment on 2 axis
 * feed dog / needle travel ratio
-* foot pressure, up height, down height
+* foot pressure
+* foot height (up and down)
 * hook/needle timing
 * hook/needle sweep distance
 
