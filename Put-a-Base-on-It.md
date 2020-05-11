@@ -53,4 +53,9 @@ The casters also lock, allowing me to stretch out the hose without the machine f
 <A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/dustCollector/dustCollector_020.JPG">
 <IMG WIDTH='100%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/dustCollector/dustCollector_020.JPG"></A>
 
+The vortex stage is on its own custom casters, too:
+<A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/dustCollector/IMG_7646.JPG">
+<IMG WIDTH='100%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/dustCollector/IMG_7646.JPG"></A>
+
+
 ### UNSORTED
