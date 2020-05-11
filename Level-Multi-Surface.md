@@ -28,7 +28,7 @@ By having some range of adjustment in the feet, tables can be levelled themselve
 For some time I used this project partially completed - the square and level tabletops were an improvement to working on concrete.  This usage allowed me to move a lot of other projects forward, especially ones requiring cut panels ([[Put a Base on It]], [[Cut a Straight Line]]).
 
 <A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/ventBox_tableTops_chileVerde_2020-04-13_003.JPG">
-<IMG WIDTH='40%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/ventBox_tableTops_chileVerde_2020-04-13_003.JPG"></A>
+<IMG WIDTH='50%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/ventBox_tableTops_chileVerde_2020-04-13_003.JPG"></A>
 <A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/tables_2020-05-06_014.JPG">
 <IMG WIDTH='40%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/tables_2020-05-06_014.JPG"></A><br>
 
