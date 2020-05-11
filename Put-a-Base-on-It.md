@@ -27,7 +27,7 @@ Hard to get good stability in a small base, put 4 locking feet on this one.  Sti
 ### PLANERS
 Both get a cart, eventually.
 
-### SEWING MACHINE
+### [[SEWING MACHINE|Industrial Sewing Machine]]
 On a shitty harbor freight cart raft.  Needs an upgrade, lower-sitting would be nice.
 
 ### [[SHOP TABLES|Level Multi Surface]]
