@@ -1,6 +1,6 @@
 Top Level Public Wiki: [[feralcoder shared|Home]]<br>
-
-I do car and other work in my [[SHOP]]<br>
+I do car, sewing, wood, and other work in my [[SHOP]]<br>
+One level up: [[Wood Shop]]<br>
 
 ### ORIGINS AND DESIGN
 Don't call them tables!
