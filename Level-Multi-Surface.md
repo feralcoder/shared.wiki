@@ -13,23 +13,32 @@ My design improves on theirs:
 
 By putting ideal surfaces on my boards I get a much stronger and a bit lighter table.  The joint strength of surfaced wood vs 'raw' framing lumber is categorically different.  The glue strength between well-mated surfaces is much better at immobilizing a joint, keeping fasteners stronger for longer also.
 
-<IMG WIDTH='40%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopTables_2020-05-08_021.JPG"><br>
+<IMG WIDTH='40%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopTables_2020-05-08_021.JPG">
+<IMG WIDTH='40%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopTables_2020-05-08_011.JPG"><br>
+
 
 
 By having some range of adjustment in the feet, tables can be levelled themselves, and then brought level with other tables, to create an extended level work surface.
 
-### PHOTOS
+### THE BUILD
 For some time I used this project partially completed - the square and level tabletops were an improvement to working on concrete.  This usage allowed me to move a lot of other projects forward, especially ones requiring cut panels ([[Put a Base on It]], [[Cut a Straight Line]]).
 
 <IMG WIDTH='20%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/ventBox_tableTops_chileVerde_2020-04-13_003.JPG"><br>
 <IMG WIDTH='20%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/tables_2020-05-06_014.JPG"><br>
 
+Building the first table on the ground was OK, but building the 2nd one on a table was much better.
+
+<IMG WIDTH='20%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopTables_2020-05-08_004.JPG"><br>
+<IMG WIDTH='20%' SRC="XXX"><br>
+<IMG WIDTH='20%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopTables_2020-05-08_015.JPG"><br>
+<IMG WIDTH='20%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopTables_2020-05-08_019.JPG"><br>
+<IMG WIDTH='20%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopTables_2020-05-08_020.JPG"><br>
+
+
+
 ### IN USE
 <IMG WIDTH='20%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopTables_2020-05-09_015.JPG"><br>
 <IMG WIDTH='20%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopTables_2020-05-09_022.JPG"><br>
-<IMG WIDTH='20%' SRC="XXX"><br>
-<IMG WIDTH='20%' SRC="XXX"><br>
-<IMG WIDTH='20%' SRC="XXX"><br>
 <IMG WIDTH='20%' SRC="XXX"><br>
 <IMG WIDTH='20%' SRC="XXX"><br>
 <IMG WIDTH='20%' SRC="XXX"><br>
