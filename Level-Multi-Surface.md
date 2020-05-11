@@ -28,17 +28,18 @@ For some time I used this project partially completed - the square and level tab
 
 Building the first table on the ground was OK, but building the 2nd one on a table was much better.
 
-<IMG WIDTH='20%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopTables_2020-05-08_004.JPG"><br>
-<IMG WIDTH='20%' SRC="XXX"><br>
-<IMG WIDTH='20%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopTables_2020-05-08_015.JPG"><br>
-<IMG WIDTH='20%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopTables_2020-05-08_019.JPG"><br>
-<IMG WIDTH='20%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopTables_2020-05-08_020.JPG"><br>
+<IMG WIDTH='50%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopTables_2020-05-08_004.JPG"><br>
+<IMG WIDTH='40%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopTables_2020-05-08_015.JPG">
+<IMG WIDTH='40%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopTables_2020-05-08_019.JPG">
+<IMG WIDTH='40%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopTables_2020-05-08_020.JPG">
 
 
 
 ### IN USE
-<IMG WIDTH='20%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopTables_2020-05-09_015.JPG"><br>
-<IMG WIDTH='20%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopTables_2020-05-09_022.JPG"><br>
+<IMG WIDTH='40%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopTables_2020-05-09_015.JPG">
+<IMG WIDTH='40%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopTables_2020-05-09_022.JPG"><br>
+
+
 <IMG WIDTH='20%' SRC="XXX"><br>
 <IMG WIDTH='20%' SRC="XXX"><br>
 <IMG WIDTH='20%' SRC="XXX"><br>
