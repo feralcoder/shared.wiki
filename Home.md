@@ -7,7 +7,12 @@ Oh, wow.  A wiki.
 
 ### IT PROJECTS
 [[Infrastructure as a Service]]<br>
+[[Server Cabinets]]<br>
 [[Storage Servers]]<br>
+
+
+### CODE & ELECTRONICS
+[[Automation Everywhere]]<br>
 
 ### Somebody Else's Stuff
 [[Mail Theft is Shitty]]
