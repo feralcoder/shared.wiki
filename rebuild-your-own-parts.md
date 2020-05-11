@@ -7,6 +7,6 @@ One level up: [[Car Work]]<br>
 Cheaper.
 
 ### WHEN?
-[[Subarus: Suspension Overaul]]<br>
+[[Subarus: Suspension Overhaul]]<br>
 [[Subarus: Control Arms]]<br>
-[[Subarus: Steering Overhaul]]<br>
+[[Subarus: Steering System Overhaul]]<br>
