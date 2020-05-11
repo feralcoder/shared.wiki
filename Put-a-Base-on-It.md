@@ -29,6 +29,9 @@ Both get a cart, eventually.
 
 ### [[SEWING MACHINE|Industrial Sewing Machine]]
 On a shitty harbor freight cart raft.  Needs an upgrade, lower-sitting would be nice.
+<A https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/sewing/sewingMachine/sewing_tape_2020-04-15_003.JPG">
+<IMG WIDTH='100%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/sewing/sewingMachine/sewing_tape_2020-04-15_003.JPG"></A>
+
 
 ### [[SHOP TABLES|Level Multi Surface]]
 Table dollies or kick-down wheels would be nice...
