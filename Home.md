@@ -1,8 +1,7 @@
 Oh, wow.  A wiki.
 
 
-### CLASSICAL HACKERY
-[[SHOP]]<br>
+### [[CLASSICAL HACKERY|Shop]]
 [[Car Work]]<br>
 [[Industrial Sewing Machine]]
 
