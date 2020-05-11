@@ -10,6 +10,7 @@ I do car, sewing, wood, and other work in my [[SHOP]]<br>
 Dust Collector<br>
 Panel Cutting Frame (incomplete)<br>
 [[Lumber Cart|Wood on Wood on Wheels]] (incomplete)<br>
+[[Electrical Notes|Shop Electrical Notes]]<br>
 
 ### 'STATION' TOOLS
 Table Saw<br>
