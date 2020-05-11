@@ -8,7 +8,7 @@ I do car, sewing, wood, and other work in my [[SHOP]]<br>
 
 ### 'STATION' TOOLS
 Table Saw<br>
-Compound Mitre Saw on stand<br>
+Compound Mitre Saw<br>
 Jointer<br>
 Bulk Planer<br>
 Fine Planer<br>
