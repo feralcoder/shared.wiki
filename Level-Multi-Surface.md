@@ -17,7 +17,7 @@ My design improves on theirs:
 * redimensioned for improved straightness, joint strength;
 * individually-levelling feet, with 3" range of adjustment;
 
-These boards are all parts for 2 tables, minus tops and shelves.  They've been dimensioned and are cut to near-final length.<br>
+These boards are all the parts for 2 tables, minus tops and shelves.  They've been dimensioned and are cut to near-final length.<br>
 <A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/tables_books_finger_002.JPG">
 <IMG WIDTH='25%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/tables_books_finger_002.JPG"></A>
 
