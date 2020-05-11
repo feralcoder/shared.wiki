@@ -5,14 +5,14 @@ Don't call them tables!
 This design comes from a small aircraft fabrication forum, I'll get the link later...
 
 The primary goals of their design being:
-* cheap framing lumber construction
-* focused on modularity
+* cheap framing lumber construction;
+* focused on modularity;
 
 My design improves on theirs:
-* only kiln-dried lumber
-* choicest 10% of those
-* redimensioned for improved straightness, joint strength
-* individually-levelling feet, with 3" range of adjustment
+* only kiln-dried lumber;
+* choicest 10% of those, wrt grain density, low-defects, and dimensional stability;
+* redimensioned for improved straightness, joint strength;
+* individually-levelling feet, with 3" range of adjustment;
 
 By putting ideal surfaces on my boards I get a much stronger and a bit lighter table.  The joint strength of surfaced wood vs 'raw' framing lumber is categorically different.  The glue strength between well-mated surfaces is much better at immobilizing a joint, keeping fasteners stronger for longer also.
 <A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopTables_2020-05-08_021.JPG">
