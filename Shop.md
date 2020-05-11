@@ -21,9 +21,3 @@ I spent my first 15 years just learning to [[Cut a Straight Line]], with increas
 [[Put a Base on It]].  Moving things around easily is such a simple but game-changing thing, in a shop...
 
 ...especially big, heavy piles of things: [[Wood on Wood on Wheels]].
-
-# The Wood Shop
-## Dust Collection
-## Squaring
-## Cutting Lines
-## Chopping
