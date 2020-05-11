@@ -6,13 +6,17 @@ I do car, sewing, wood, and other work in my [[SHOP]]<br>
 [[Put a Base on It]]<br>
 [[Level Multi Surface]]<br>
 
+### INFRASTRUCTURE
+Dust Collector<br>
+Panel Cutting Frame (incomplete)<br>
+[[Lumber Cart|Wood on Wood on Wheels]] (incomplete)<br>
+
 ### 'STATION' TOOLS
 Table Saw<br>
 Compound Mitre Saw<br>
 Jointer<br>
 Bulk Planer<br>
 Fine Planer<br>
-Dust Collector<br>
 Bandsaw<br>
 Grinder + Wire wheel<br>
 Tormek Sharpener<br>
