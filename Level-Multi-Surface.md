@@ -1,4 +1,7 @@
-### ORIGINS
+Don't call them tables!
+
+
+### ORIGINS AND DESIGN
 This design comes from a small aircraft fabrication forum, I'll get the link later...
 
 The primary goals of their design being:
@@ -36,6 +39,7 @@ Building the first table on the ground was OK, but building the 2nd one on a tab
 
 
 ### IN USE
+I'm not quite done with the tables here, but that hasn't stopped me from putting them to use.
 <IMG WIDTH='40%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopTables_2020-05-09_015.JPG">
 <IMG WIDTH='40%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopTables_2020-05-09_022.JPG"><br>
 
