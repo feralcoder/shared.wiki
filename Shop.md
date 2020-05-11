@@ -1,5 +1,8 @@
 Top Level Public Wiki: [[feralcoder shared|Home]]
 
+# [[Electrical Notes|Shop Electrical Notes]]
+It's 3-phase.  Each phase is ideal 120V, but the 240V is aspirational at best.
+
 # [[Car Work]]
 It's practically illegal to work on your own car in the city.  That is, unless you have the privilege of access to a shop.
 
