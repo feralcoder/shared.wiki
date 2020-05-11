@@ -1,6 +1,12 @@
 Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 
-I do car and other work in my [[SHOP]]<br>
+I do car, sewing, wood, and other work in my [[SHOP]]<br>
+
+# Projects
+[[Subarus: Suspension Overhaul]]<br>
+[[Subarus: Control Arms]]<br>
+[[Subarus: Steering System Overhaul]]<br>
+
 
 # Why DIY
 I like to work on my cars.  It's one of the reasons I have a shop.  Joy aside, I have lots of practical reasons to work on my cars, money's only one.
