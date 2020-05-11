@@ -13,7 +13,7 @@ My design improves on theirs:
 
 By putting ideal surfaces on my boards I get a much stronger and a bit lighter table.  The joint strength of surfaced wood vs 'raw' framing lumber is categorically different.  The glue strength between well-mated surfaces is much better at immobilizing a joint, keeping fasteners stronger for longer also.
 
-<IMG WIDTH='10%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopTables_2020-05-08_021.JPG"><br>
+<IMG WIDTH='20%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopTables_2020-05-08_021.JPG"><br>
 
 
 By having some range of adjustment in the feet, tables can be levelled themselves, and then brought level with other tables, to create an extended level work surface.
