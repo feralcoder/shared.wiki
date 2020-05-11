@@ -1,0 +1,22 @@
+### FUCKING BURNERS
+What part of "the playa will destroy your car" don't you understand?  Wrap your car!
+
+### WRAP YOUR CAR!
+
+### EVERYTHING CAKED IN PLAYA
+Maybe it was a multi-year burn vehicle, or maybe it just lived in an alkali desert, but I literally scooped cups-full of caustic mud out of my doors.  That's right, I had to completely disassemble all my doors' internals, including removing all window, sound, motor, all internal assemblies.  And I hosed out the doors, with a garden hose, and the bottom drains were clogged with hardened clay, so I was scooping thick mud out of my doors with a plastic cup.  All of my doors.
+
+I disassembled every interior panel to remove ridiculous amounts of dust, including the ceiling.
+
+### ELECTROMECHANICAL DAMAGE
+All exposed electrical components have corroded and failed, including every window motor, door switches, and multiple door lock servos.
+
+Engine electronics and mechanics have had high failure rate: I've replaced all coils, lower emissions sensors, and a couple under-hood connectors, due to corrosion.  The coils were all ruptured, some spectacularly, and I think that's why I now need a new cat.
+
+Internal electronics have also been glitchy to broken - window and lock controls which could not be activated or which would not turn off.  Windows which would sometimes work - leaving you stranded in the Tenderloin with a down window, or driving highway 80 in a blizzard with your window down.
+
+Even center console button/control issues.  I've sprayed cleaners and chems into my dash trying to make problems go away, and they have...?
+
+Grease everywhere was compromised by clay intrusion.  Multiple windows would not roll down, for example, because their slides were full of hardened bentonite clay.   I dismantled every door component for thorough cleaning and greasing with appropriate lubes, and while everything worked better, all of the motors were flaky, failing at different points.
+
+As with the window scissors and slides, the lock mechanics were fully seized, contributing to a couple servo failures, too.
