@@ -16,5 +16,5 @@ Near the office door is a 3-phase NEMA-20xxx...  The only tool making use of thi
 
 Near the far corner from the office, under the stairs, is a '240V' outlet providing nonideal power.  Be careful with motor ratings.  The only tool on this supply is the [[Grizzly Dust Collector|Woodshop: Dust Collector]], which I've verified is compatible.
 
-### MAP
+### CIRCUIT MAP
 Put a drawing here.
