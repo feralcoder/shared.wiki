@@ -2,8 +2,8 @@
 This design comes from a small aircraft fabrication forum, I'll get the link later...
 
 The primary goals of their design being:
-a) cheap framing lumber design
-b) focused on modularity
+a. cheap framing lumber design
+b. focused on modularity
 
 My design improves on theirs:
 a) only kiln-dried lumber
