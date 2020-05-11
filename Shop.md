@@ -15,6 +15,5 @@ So much of the work in the shop is on the shop itself.  But all of the work inve
 EG, cutting on legless tabletops was an upgrade from using the floor...
 <A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopBody_2020-04-04_039.JPG"><IMG WIDTH='100%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopBody_2020-04-04_039.JPG"></A>
 
-These tables still aren't finished but they've changed everything...
-<A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/shopTables_2020-05-09_005.JPG"><IMG WIDTH='49%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/shopTables_2020-05-09_005.JPG"></A>
-<A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/shopTables_2020-05-09_015.JPG"><IMG WIDTH='49%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/shopTables_2020-05-09_015.JPG"></A>
+These tables still aren't finished but they've changed everything...<br>
+<A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/shopTables_2020-05-09_015.JPG"><IMG WIDTH='100%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/shopTables_2020-05-09_015.JPG"></A>
