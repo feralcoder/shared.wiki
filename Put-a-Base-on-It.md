@@ -48,7 +48,7 @@ By just adding a bar and swivel casters in place of wheels the whole assembly ca
 <A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/dustCollector/dustCollector_027.JPG">
 <IMG WIDTH='49%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/dustCollector/dustCollector_027.JPG"></A>
 
-The casters also lock, allowin me to stretch out the hose without the machine following.
+The casters also lock, allowing me to stretch out the hose without the machine following.
 
 <A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/ventBox_tableTops_chileVerde_2020-04-13_003.JPG">
 <IMG WIDTH='50%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/ventBox_tableTops_chileVerde_2020-04-13_003.JPG"></A>
