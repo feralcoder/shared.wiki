@@ -2,7 +2,7 @@ Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 I do car, sewing, wood, and other work in my [[SHOP]]<br>
 
 ### SHOP MAINS
-This shop is on 3-phase _ _ GATHER PHASE DETAILS _ _:
+This shop is on 3-phase _ _ GATHER PHASE DETAILS _ _:<br>
 120V AC: nominal, 3 phases delivered<br>
 240V AC: NA: 208V non-sine-form<br>
 3-phase: GATHER DETAILS<br>
