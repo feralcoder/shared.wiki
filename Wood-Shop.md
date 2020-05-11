@@ -7,7 +7,7 @@ I do car, sewing, wood, and other work in my [[SHOP]]<br>
 [[Level Multi Surface]]<br>
 
 ### INFRASTRUCTURE
-Dust Collector<br>
+[[Dust Collector|Woodshop: Dust Collector]]<br>
 Panel Cutting Frame (incomplete)<br>
 [[Lumber Cart|Wood on Wood on Wheels]] (incomplete)<br>
 [[Electrical Notes|Shop Electrical Notes]]<br>
