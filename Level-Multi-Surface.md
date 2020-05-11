@@ -48,9 +48,9 @@ Building the first table on the ground was OK, but building the 2nd one on a tab
 ### IN USE
 I'm not quite done with the tables here, but that hasn't stopped me from putting them to use.
 <A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopTables_2020-05-09_015.JPG">
-<IMG WIDTH='40%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopTables_2020-05-09_015.JPG"></A>
+<IMG WIDTH='49%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopTables_2020-05-09_015.JPG"></A>
 <A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopTables_2020-05-09_022.JPG">
-<IMG WIDTH='40%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopTables_2020-05-09_022.JPG"></A><br>
+<IMG WIDTH='49%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopTables_2020-05-09_022.JPG"></A><br>
 
 <A HREF="XXX">
 <IMG WIDTH='20%' SRC="XXX"></A>
