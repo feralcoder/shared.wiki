@@ -38,7 +38,7 @@ I do have a favorite car.  They're the same model, color, engine, and tranny, di
 
 <A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/tools_car_015.JPG">
 <IMG WIDTH='100%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/tools_car_015.JPG"></A><br>
-The aged headlights above got handed down to my old car, whose assemblies melted and burned, thank you [[AutoZone|AutoZone Considered Harmful]].
+The aged headlights above got handed down to my old car, whose assemblies melted and burned thanks to [[AutoZone|AutoZone Considered Harmful]].
 
 
 #### Different Tasks
