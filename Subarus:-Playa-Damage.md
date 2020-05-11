@@ -4,9 +4,11 @@ What part of "the playa will destroy your car" don't you understand?  Wrap your 
 ### WRAP YOUR CAR!
 
 ### EVERYTHING CAKED IN PLAYA
-Maybe it was a multi-year burn vehicle, or maybe it just lived in an alkali desert, but I literally scooped cups-full of caustic mud out of my doors.  That's right, I had to completely disassemble all my doors' internals, including removing all window, sound, motor, all internal assemblies.  And I hosed out the doors, with a garden hose, and the bottom drains were clogged with hardened clay, so I was scooping thick mud out of my doors with a plastic cup.  All of my doors.
+My old Subie, the 2005 Outback.  This is why it's my "beater", my "off road toy".  Because all of its plastic is already shot, it smells like dust, and because I expect to be underneath it a lot anyway.
 
-I disassembled every interior panel to remove ridiculous amounts of dust, including the ceiling.
+Maybe it was a multi-year burn vehicle, or maybe it just lived in an alkali desert, but I literally scooped cups-full of caustic mud out of my doors. I had to completely disassemble all my doors' internals, including removing all window, sound, motor, all internal assemblies.  And I hosed out the doors, with a garden hose, and the bottom drains were clogged with hardened clay, so I was scooping thick mud out of my doors with a plastic cup.  All of my doors.  Same idea behind all my panels, everywhere, inside and out.
+
+Every time I removed a suspension component for the first time, flip a coin, a bolt may have been previously cross-threaded or otherwise neglected.  I've dismantled everything, recovered or replaced all the threads, except for 1 which I need to rebuild somehow in the middle of my crossmember.  It's in a sheet metal suspension component with limited backing nut, so my options are limited...  There's another bolt, and the assembly's not at risk of coming apart, but I can hear it creaking underneath me.
 
 ### ELECTROMECHANICAL DAMAGE
 All exposed electrical components have corroded and failed, including every window motor, door switches, and multiple door lock servos.
