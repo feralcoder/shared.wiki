@@ -22,3 +22,8 @@ Even center console button/control issues.  I've sprayed cleaners and chems into
 Grease everywhere was compromised by clay intrusion.  Multiple windows would not roll down, for example, because their slides were full of hardened bentonite clay.   I dismantled every door component for thorough cleaning and greasing with appropriate lubes, and while everything worked better, all of the motors were flaky, failing at different points.
 
 As with the window scissors and slides, the lock mechanics were fully seized, contributing to a couple servo failures, too.
+
+### HEAT DESTRUCTION
+Plastic and rubber everywhere, as well as all under-hood insulation, were destroyed.
+
+All suspension bushings were shot.
