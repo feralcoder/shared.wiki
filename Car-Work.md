@@ -23,6 +23,7 @@ One remarkable example: I've had 5 Outbacks, and they have all been a bit roughe
 The dealer will use quality parts.  Some shops, too.  But you can't count on it.  I've learned that some parts are liabilities.  Eg, on I think all Subaru Outbacks, the thermostat AutoZone sells is actually sub-spec, and causes Outbacks to overheat.  They're famous for this, it's less famously known the reason is shitty aftermarket parts in America.
 
 The same goes for headlamps - my Outback is famous for going through headlights, in weeks.  The reason is they're engineered for a wattage that AutozZone doesn't sell, in the "long life" category, but AZ lists the higher-power ones as the correct ones.  It's obvious why AZ doesn't sell Long Life parts, but Subaru has the black eye, not AutoZone, and I don't trust the average shop to do their research or go long on parts.
+
 #### Awareness
 There's a lot of value in knowing your car in day-to-day driving.  Even after a shop tells you why something's happening, it's a different kind of real when you tear it apart and examine how it all works.  There's more of an intuition about what sounds and sensations mean, and checking out concerns is easier when you know your way around.
 
@@ -34,10 +35,16 @@ I work in infrastructure.
 #### Hand-Me-Downs
 I do have a favorite car.  They're the same model, color, engine, and tranny, different years:
 2005 and 2007 LLBean 3.0L H6 Outback, Champagne Gold Opal.  When my old one needs cosmetic parts, I put the new parts on the new car, and trade down - the old car is my off-road toy.  If I crack a trim piece on my new car, I can just swap it with the beater and do an ugly epoxy fix on the broken piece.  All good, thank you boss can I have another!
+
+<A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/tools_car_015.JPG">
+<IMG WIDTH='100%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/tools_car_015.JPG"></A>
+
+
 #### Different Tasks
 My old one's for beating up.  My new one's for road trips and hauling.  They get some specialization in struts, lifts, and wheels.
 #### Science!
 It's good to have a control to compare against.  If I have a vibration and suspect play in a shaft might be causing it, I can check the other car and see how much play is in that shaft.
+
 #### Scale
 Some work is good to batch out all at once, for efficiency, like all fluids and filters.  2 of the same is twice the miles for trivially more work.<br>
 <br>
