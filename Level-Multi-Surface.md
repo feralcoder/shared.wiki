@@ -2,7 +2,7 @@
 This design comes from a small aircraft fabrication forum, I'll get the link later...
 
 The primary goals of their design being:
-* cheap framing lumber design
+* cheap framing lumber construction
 * focused on modularity
 
 My design improves on theirs:
