@@ -18,7 +18,7 @@ By putting ideal surfaces on my boards I get a much stronger and a bit lighter t
 <A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopTables_2020-05-08_021.JPG">
 <IMG WIDTH='25%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopTables_2020-05-08_021.JPG"></A>
 <A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopTables_2020-05-08_011.JPG">
-<IMG WIDTH='70%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopTables_2020-05-08_011.JPG"></A><br>
+<IMG WIDTH='75%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/shopTables_2020-05-08_011.JPG"></A><br>
 
 
 
