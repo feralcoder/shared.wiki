@@ -7,7 +7,7 @@ Oh, wow.  A wiki.
 
 ### IT PROJECTS
 [[Infrastructure as a Service]]<br>
-[[Server Cabinets]]<br>
+[[Server Cabinets|Servers: Mini Cabinets]]<br>
 [[Storage Servers]]<br>
 
 
