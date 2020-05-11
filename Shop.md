@@ -10,7 +10,7 @@ Right now most of my "wood work" is stuff to serve other projects, ie [[carts|Pu
 I've had this thing for 10 years.  I got it to sew a [[dome cover|Sewing Projects : Dome Cover]] for Burning Man.  I restored it to sew [[face masks|Sewing Projects : Masks]] for CovidClusterfuck2020.
 
 # [[Electrical Notes|Shop Electrical Notes]]
-It's 3-phase.  Each phase is ideal 120V, but the 240V is aspirational at best.
+It's 3-phase, 4-wire 120/208 Wye.  Each phase is ideal 120V, but '240V' is aspirational at best.  3-phase loads yes please.
 
 # Shop Upgrades
 So much of the work in the shop is on the shop itself.  But all of the work invested in making it operate smoothly immediately pays off in faster, better work down the road.
