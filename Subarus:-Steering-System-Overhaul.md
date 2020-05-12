@@ -3,7 +3,7 @@ I do car, sewing, wood, and other work in my [[SHOP]]<br>
 One level up: [[Car Work]]<br>
 
 ### WHY EVERYTHING?
-The first time I replaced my steering rack (on my old car) I made a mistake - I didn't also replace the pressure and return lines.  The decomposing hoses immediately fouled my system. I immediately began experiencing pump noise and rack leakage, within a few thousand miles, and near-total system failure within 30K.
+The first time I replaced my steering rack (on my older 2005 Subie) I made a mistake - I didn't also replace the pressure and return lines.  The decomposing hoses immediately fouled my system. I immediately began experiencing pump noise and rack leakage, within a few thousand miles, and near-total system failure within 30K.
 
 I've done the "everything" job on that older 2005 Subie and we've been great for a few K miles.  At first "everything" meant rack and hoses.  I ordered a new rack, since I intend to do my own remans and thus want to both keep my current core and start with a reliable new core also.  I received a reman, but I was in a crunch without cars so I let it go.
 
