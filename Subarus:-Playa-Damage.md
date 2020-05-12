@@ -4,7 +4,7 @@ What part of "the playa will destroy your car" don't you understand?  Wrap your 
 ### WRAP YOUR CAR!
 
 ### EVERYTHING CAKED IN PLAYA
-My old Subie, the 2005 Outback.  This is why it's my "beater", my "off road toy".  Because all of its plastic is already shot, it smells like dust, and because I expect to be underneath it a lot anyway.
+My old Subie, the 2005 Outback.  This is why it's my "beater", my "off road toy".  Because all of its plastic is already shot, it smells like dust, and because I expect to have every bolt out at some point.
 
 Maybe it was a multi-year burn vehicle, or maybe it just lived in an alkali desert, but I literally scooped cups-full of caustic mud out of my doors. I had to completely disassemble all my doors' internals, including removing all window, sound, motor, all internal assemblies.  And I hosed out the doors, with a garden hose, and the bottom drains were clogged with hardened clay, so I was scooping thick mud out of my doors with a plastic cup.  All of my doors.  Same idea behind all my panels, everywhere, inside and out.
 
