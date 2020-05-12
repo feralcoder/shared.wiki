@@ -18,13 +18,15 @@ After I began I realized I also needed to replace the reservoir, because it's mu
 <A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/steering/steering_005.JPG">
 <IMG WIDTH='100%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/steering/steering_005.JPG"></A>
 
-Little things, like immobilizing the steering wheel, can save a lot of frustration!
+
 <A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/steering/steering_001b.JPG">
 <IMG WIDTH='50%' ALIGN='RIGHT' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/steering/steering_001b.JPG"></A>
+Little things, like immobilizing the steering wheel, can save a lot of frustration!
 
-Each time I do this I have to drop the exhaust manifolds.
 <A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/steering/tools_steering_008.JPG">
-<IMG WIDTH='100%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/steering/tools_steering_008.JPG"></A>
+<IMG WIDTH='50%' ALIGN='LEFT' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/steering/tools_steering_008.JPG"></A>
+Each time I do this I have to drop the exhaust manifolds.
+
 
 I have that extra rack, newish but leaking, and a pump to rebuild.  Once those are done, I've got the remaining parts to repeat this whole job on my newer 2007 Subie!
 
