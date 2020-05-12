@@ -2,7 +2,7 @@ Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 I do car, sewing, wood, and other work in my [[SHOP]]<br>
 One level up: [[Car Work]]<br>
 
-### WHY EVERYTHING?
+# WHY EVERYTHING?
 The first time I replaced my steering rack (on my older 2005 Subie) I made a mistake - I didn't also replace the pressure and return lines.  The decomposing hoses continued fouling my system, and I immediately began experiencing pump noise and rack leakage, within a few thousand miles, then near-total system failure within 30K.
 
 I've done the "everything" job on that older 2005 Subie and we've been great for a few K miles.  At first "everything" meant rack and hoses, but by the end it of the job it really meant everything.  Except for the fluid cooler.
@@ -23,9 +23,8 @@ I have that extra rack, newish but leaking, and a pump to rebuild.  Once those a
 
 
 
-### WHY BOTH?
-Shrug.
-
+# WHY BOTH CARS?
+My newer 2007 has failed boots on both sides and is leaking some.  I have to assume it's been contaminated and the leaking will only increase.  Plus, I know the hoses are old, and I know what can happen with that.  Better safe than sorry, already working up in there.  Plus I'll be doing the [[suspension|Subarus: Suspension Overhaul]].
 
 <A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/steering/steering_001.JPG">
 <IMG WIDTH='100%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/steering/steering_001.JPG"></A>
