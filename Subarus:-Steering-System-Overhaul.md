@@ -24,11 +24,5 @@ Shrug.
 <IMG WIDTH='100%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/steering/steering_005.JPG"></A>
 <A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/steering/steering_006.JPG">
 <IMG WIDTH='100%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/steering/steering_006.JPG"></A>
-<A HREF="XXX">
-<IMG WIDTH='100%' SRC="XXX"></A>
-<A HREF="XXX">
-<IMG WIDTH='100%' SRC="XXX"></A>
-<A HREF="XXX">
-<IMG WIDTH='100%' SRC="XXX"></A>
-<A HREF="XXX">
-<IMG WIDTH='100%' SRC="XXX"></A>
+<A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/steering/tools_steering_008.JPG">
+<IMG WIDTH='100%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/steering/tools_steering_008.JPG"></A>
