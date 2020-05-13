@@ -2,5 +2,47 @@ Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 I do car, sewing, wood, and other work in my [[SHOP]]<br>
 One level up: [[Car Work]]<br>
 
+
+### BOTH NEED IT
+My older 2005 has newish control arms and front bushings, but they're degrading in the rear.  My newer 2007 just needs bushings all around, they're decomposing, so this is happening.
+
+This model also ships with sad springs.  The unloaded handling sucks, which is disappointing because the H6 engine's great.  And hauling also sucks, this thing drags badly, quickly.  This is the upgrade to give me most mileage and really the motivator for all the rest.  Both cars get this one, in different forms.
+
+This model also ships with sad struts, at best.  I have mid-range aftermarket struts on my older Subie, which quickly became bouncy.  I assume I have dealer struts on my newer car which may or may not be degraded, but they're insufficient.  
+
+And finally, one or both cars will also get stiffer anti-sway bars...
+
+### ROLES
+
+My older 2005 will be built toward off-road ability and less toward comfort / speed.  As such, it gets:
+* off-road springs (1" lift front and rear, higher load rear for hauling)
+* track/trail struts
+* poly bushings all over
+* LATER: 1" spacer lift
+* LATER: wheel / tire upgrades
+* LATER: stiffer anti-sway bars
+Even though this one won't be targeted toward "cruising", per se, handling's already bad enough, that if I eventually raise this 2" plus more for wheels, I'm going to have to stiffen it.
+
+My newer 2007 will be the one I take cornering, and will always lean more toward road performance.
+* performance springs (no lift, high load rear for hauling)
+* track/trail struts
+* poly bushings all over
+* stiffer front and rear anti-sway bars
+* LATER: 1" - 2" spacer lift
+* LATER: wheel / tire upgrades
+* LATER: stiffening between struts
+Even this one won't be "the off-road one", it may get some lift down the road to allow it to take more interesting tire options.  Especially if I can swap those with my other car.
+
+Both will be expected to haul trailers, both will be driven off road, and both will be taken on road trips.
+
+
+
+
+<A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/steering/steering_001b.JPG">
+<IMG WIDTH='80%' ALIGN='RIGHT' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/steering/steering_001b.JPG"></A>
+Little things, like immobilizing the steering wheel, can save a lot of frustration!
+<BR CLEAR='RIGHT'>
+
+
 ### SUSPEND THIS
 Here, and here.  There.
