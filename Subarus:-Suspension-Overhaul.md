@@ -14,6 +14,7 @@ And finally, one or both cars will also get stiffer anti-sway bars...
 
 ### ROLES
 
+#### Off-Road Beater (2005)
 My older 2005 will be built toward off-road ability and less toward comfort / speed.  As such, it gets:
 * off-road springs (1" lift front and rear, higher load rear for hauling)
 * track/trail struts
@@ -27,7 +28,7 @@ My older 2005 will be built toward off-road ability and less toward comfort / sp
 Even though this one won't be targeted toward "cruising", per se, handling's already bad enough, that if I eventually raise this 2", plus more from wheels, I'm going to have to stiffen it.
 <BR CLEAR='RIGHT'>
 
-
+#### Road-Trip Cruiser (2007)
 My newer 2007 will be the one I take cornering, and will always lean more toward road performance.
 * performance springs (no lift, high load rear for hauling)
 * track/trail struts
@@ -41,6 +42,7 @@ My newer 2007 will be the one I take cornering, and will always lean more toward
 Even this one won't be "the off-road one", it may get some lift down the road to allow it to take more interesting tire options.  Especially if I can swap those with my other car.
 <BR CLEAR='RIGHT'>
 
+#### Mostly Same Upgrades
 Both will be expected to haul trailers, both will be driven off road, and both will be taken on road trips.
 
 
