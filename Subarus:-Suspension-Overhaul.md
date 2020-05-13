@@ -39,7 +39,7 @@ My newer 2007 will be the one I take cornering, and will always lean more toward
 * LATER: stiffening between struts
 <A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/struts/struts_003_-_Copy.JPG">
 <IMG WIDTH='60%' ALIGN='RIGHT' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/struts/struts_003_-_Copy.JPG"></A>
-Even this one won't be "the off-road one", it may get some lift down the road to allow it to take more interesting tire options.  Especially if I can swap those with my other car.
+Even though this one won't be "the off-road one", it may get some lift down the road to allow it to take more interesting tire options.  Especially if I can swap those with my other car.
 <BR CLEAR='RIGHT'>
 
 #### Mostly Same Upgrades
