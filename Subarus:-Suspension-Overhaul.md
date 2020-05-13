@@ -12,6 +12,11 @@ This model also ships with sad struts, at best.  I have mid-range aftermarket st
 
 And finally, one or both cars will also get stiffer anti-sway bars...
 
+### [[CONTROL ARMS|Subarus: Control Arms]]
+These things get their own page.
+<A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/controlArms/bushings/controlArms_2020-03-29_005.JPG">
+<IMG WIDTH='100%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/controlArms/bushings/controlArms_2020-03-29_005.JPG"></A>
+
 ### ROLES
 
 #### Off-Road Beater (2005)
@@ -47,5 +52,3 @@ Both will be expected to haul trailers, both will be driven off road, and both w
 <A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/struts/struts_004.JPG">
 <IMG WIDTH='100%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/struts/struts_004.JPG"></A>
 
-<A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/controlArms/bushings/controlArms_2020-03-29_005.JPG">
-<IMG WIDTH='100%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/controlArms/bushings/controlArms_2020-03-29_005.JPG"></A>
