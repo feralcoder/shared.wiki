@@ -7,7 +7,7 @@ I do car, sewing, wood, and other work in my [[SHOP]]<br>
 [[Subarus: Control Arms]]<br>
 [[Subarus: Steering System Overhaul]]<br>
 [[Subarus: Rotor Resurfacing]]<br>
-[[Subarus: Electrical Issues]]<br>
+[[Subarus: Playa Damage]]<br>
 
 
 # Why DIY
