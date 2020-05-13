@@ -23,12 +23,12 @@ After I began I realized I also needed to replace the reservoir, because it's mu
 
 
 <A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/steering/steering_001b.JPG">
-<IMG WIDTH='50%' ALIGN='RIGHT' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/steering/steering_001b.JPG"></A>
+<IMG WIDTH='80%' ALIGN='RIGHT' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/steering/steering_001b.JPG"></A>
 Little things, like immobilizing the steering wheel, can save a lot of frustration!
 <BR CLEAR='RIGHT'>
 
 <A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/steering/tools_steering_008.JPG">
-<IMG WIDTH='50%' ALIGN='RIGHT' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/steering/tools_steering_008.JPG"></A>
+<IMG WIDTH='80%' ALIGN='RIGHT' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/steering/tools_steering_008.JPG"></A>
 Each time I do this I have to drop the exhaust manifolds.
 <BR CLEAR='RIGHT'>
 
