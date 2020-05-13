@@ -10,7 +10,9 @@ This model also ships with sad springs.  The unloaded handling sucks, which is d
 
 This model has insufficient struts, at best.  I have mid-range aftermarket struts on my older Subie, which quickly became bouncy.  I assume I have dealer struts on my newer car which may or may not be degraded, but they're a less bouncy bad.  
 
-And finally, at least one car is getting stiffer anti-sway bars.
+Finally, at least one car is getting stiffer anti-sway bars.
+
+There may also eventually be spacer lifting or additional stiffening, but let's not get too excited.
 
 
 ### ROLES
