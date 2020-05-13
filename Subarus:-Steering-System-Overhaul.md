@@ -12,7 +12,7 @@ I've done the "everything" job on that older 2005 Subie and we've been great for
 
 <A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/steering/tools_steering_005.JPG">
 <IMG WIDTH='80%' ALIGN='RIGHT' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/steering/tools_steering_005.JPG"></A>
-I ordered a new rack, since I intend to do my own remans and thus want to both keep my current core and start with a reliable new core also.  I received a reman, but I was in a crunch without cars so I let it go.
+I ordered a new rack, since I intend to do my own remans and thus want to both keep my current core to rebuild myself, and start with a reliable new core in this car right now.  I received a reman, but I was in a crunch without cars so I let it go.
 <BR CLEAR='RIGHT'>
 
 
