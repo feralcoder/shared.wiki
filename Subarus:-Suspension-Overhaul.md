@@ -21,7 +21,12 @@ My older 2005 will be built toward off-road ability and less toward comfort / sp
 * LATER: 1" spacer lift
 * LATER: wheel / tire upgrades
 * LATER: stiffer anti-sway bars
-Even though this one won't be targeted toward "cruising", per se, handling's already bad enough, that if I eventually raise this 2" plus more for wheels, I'm going to have to stiffen it.
+
+<A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/struts/struts_003.JPG">
+<IMG WIDTH='80%' ALIGN='RIGHT' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/struts/struts_003.JPG"></A>
+Even though this one won't be targeted toward "cruising", per se, handling's already bad enough, that if I eventually raise this 2", plus more from wheels, I'm going to have to stiffen it.
+<BR CLEAR='RIGHT'>
+
 
 My newer 2007 will be the one I take cornering, and will always lean more toward road performance.
 * performance springs (no lift, high load rear for hauling)
@@ -31,17 +36,16 @@ My newer 2007 will be the one I take cornering, and will always lean more toward
 * LATER: 1" - 2" spacer lift
 * LATER: wheel / tire upgrades
 * LATER: stiffening between struts
+<A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/struts/struts_003_-_Copy.JPG">
+<IMG WIDTH='80%' ALIGN='RIGHT' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/struts/struts_003_-_Copy.JPG"></A>
 Even this one won't be "the off-road one", it may get some lift down the road to allow it to take more interesting tire options.  Especially if I can swap those with my other car.
+<BR CLEAR='RIGHT'>
 
 Both will be expected to haul trailers, both will be driven off road, and both will be taken on road trips.
 
 
 
 
-<A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/steering/steering_001b.JPG">
-<IMG WIDTH='80%' ALIGN='RIGHT' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/steering/steering_001b.JPG"></A>
-Little things, like immobilizing the steering wheel, can save a lot of frustration!
-<BR CLEAR='RIGHT'>
 
 
 ### SUSPEND THIS
