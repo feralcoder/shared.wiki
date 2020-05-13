@@ -6,7 +6,7 @@ One level up: [[Car Work]]<br>
 ### BOTH NEED IT
 My older 2005 has newish control arms and front bushings, but they're degrading in the rear.  My newer 2007 just needs bushings all around, they're decomposing, so this is happening.
 
-This model also ships with sad springs.  The unloaded handling sucks, which is disappointing because the H6 engine's great.  And hauling also sucks, this thing drags badly, quickly.  This is the upgrade to give me most mileage and really the motivator for all the rest.  Both cars get this one, in different forms.
+This model also ships with sad springs.  The unloaded handling sucks, which is disappointing because the H6 engine's great.  And hauling also sucks, this thing drags badly, quickly.  Both cars get this upgrade, in different forms.
 
 This model also ships with sad struts, at best.  I have mid-range aftermarket struts on my older Subie, which quickly became bouncy.  I assume I have dealer struts on my newer car which may or may not be degraded, but they're insufficient.  
 
