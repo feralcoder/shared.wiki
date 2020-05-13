@@ -12,10 +12,6 @@ This model also ships with sad struts, at best.  I have mid-range aftermarket st
 
 And finally, one or both cars will also get stiffer anti-sway bars...
 
-### [[CONTROL ARMS|Subarus: Control Arms]]
-These things get their own page.
-<A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/controlArms/bushings/controlArms_2020-03-29_005.JPG">
-<IMG WIDTH='100%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/controlArms/bushings/controlArms_2020-03-29_005.JPG"></A>
 
 ### ROLES
 
@@ -47,8 +43,13 @@ My newer 2007 will be the one I take cornering, and will always lean more toward
 Even though this one won't be "the off-road one", it may get some lift down the road to allow it to take more interesting tire options.  Especially if I can swap those with my other car.
 <BR CLEAR='RIGHT'>
 
-#### Mostly Same Upgrades
+### THE UPGRADES
 Both will be expected to haul trailers, both will be driven off road, and both will be taken on road trips.  Here's the parts lineup for my 2007, minus rear anti-sway bar and some engine / tranny mount stiffeners.
 <A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/struts/struts_004.JPG">
 <IMG WIDTH='100%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/struts/struts_004.JPG"></A>
+
+#### [[CONTROL ARM BUSHINGS|Subarus: Control Arms]]
+These things get their own page.
+<A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/controlArms/bushings/controlArms_2020-03-29_005.JPG">
+<IMG WIDTH='100%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/controlArms/bushings/controlArms_2020-03-29_005.JPG"></A>
 
