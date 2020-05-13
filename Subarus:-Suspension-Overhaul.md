@@ -8,9 +8,9 @@ My older 2005 has newish control arms and front bushings, but they're degrading 
 
 This model also ships with sad springs.  The unloaded handling sucks, which is disappointing because the H6 engine's great.  And hauling also sucks, this thing drags badly, quickly.  Both cars get this upgrade, in different forms.
 
-This model also ships with sad struts, at best.  I have mid-range aftermarket struts on my older Subie, which quickly became bouncy.  I assume I have dealer struts on my newer car which may or may not be degraded, but they're insufficient.  
+This model has insufficient struts, at best.  I have mid-range aftermarket struts on my older Subie, which quickly became bouncy.  I assume I have dealer struts on my newer car which may or may not be degraded, but they're a less bouncy bad.  
 
-And finally, one or both cars will also get stiffer anti-sway bars...
+And finally, at least one car is getting stiffer anti-sway bars.
 
 
 ### ROLES
