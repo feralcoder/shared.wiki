@@ -12,15 +12,16 @@ Thank you Bob Waldmiller and Russ Erb!
 The primary goals of their design being:
 * cheap framing lumber construction;
 * focused on modularity, useful in sets;
+* targeted toward assembly: waist-level work height;
 
 My design improves on theirs:
 * only kiln-dried lumber;
-* choicest 10% of those, wrt grain density, low-defects, and dimensional stability;
+* choicest 10% of those, wrt grain density, defects, and dimensional stability;
 * redimensioned for improved straightness, joint strength;
-* individually-levelling feet, with 3" range of adjustment;
+* individually-leveling feet, with 3" range of adjustment;
 
 
-By putting ideal surfaces on my boards I get a much stronger and a bit lighter table.  The joint strength of surfaced wood vs 'raw' framing lumber is categorically different.  The glue strength between well-mated surfaces is much better at immobilizing a joint, improving fastener strength and durability also.
+By putting ideal surfaces on my boards I get a much stronger and slightly lighter table.  The joint strength of surfaced wood vs 'raw' framing lumber is categorically different.  The glue strength between well-mated surfaces is much better at immobilizing a joint, improving fastener strength and durability also.
 
 <A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/tables_books_finger_002.JPG">
 <IMG WIDTH='49%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/tables_books_finger_002.JPG"></A>
