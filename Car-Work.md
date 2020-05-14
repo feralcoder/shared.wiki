@@ -3,11 +3,11 @@ I do car, sewing, wood, and other work in my [[SHOP]]<br>
 
 
 # Projects
-[[Subarus: Suspension Overhaul]]<br>
-[[Subarus: Control Arms]] (empty)<br>
+[[Subarus: Suspension Overhaul]] (incomplete) (under construction)<br>
+[[Subarus: Control Arms]] (under construction)<br>
 [[Subarus: Steering System Overhaul]]<br>
-[[Subarus: Rotor Resurfacing]] (empty)<br>
-[[Subarus: Playa Damage]]<br>
+[[Subarus: Rotor Resurfacing]] (under construction)<br>
+[[Subarus: Playa Damage]] (under construction)<br>
 
 
 # Why DIY
