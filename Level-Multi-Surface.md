@@ -5,7 +5,9 @@ One level up: [[Wood Shop]]<br>
 ### ORIGINS AND DESIGN
 Don't call them tables!
 
-This design comes from a small aircraft fabrication forum, I'll get the link later...
+This design comes from a small aircraft fabrication forum:<br>
+http://www.eaa1000.av.org/technicl/worktabl/worktabl.htm<br>
+Thank you Bob Waldmiller and Russ Erb!
 
 The primary goals of their design being:
 * cheap framing lumber construction;
