@@ -8,7 +8,7 @@ I got mine on crazy sale.  I received a unit with a badly bent cowling, to the p
 The expense to prepare for is in hoses and adapters.  Expect to pay $10/joint, $3/foot, and to buy a lot of parts you'll never use to trial and error.  "Standards", hah!
 
 ### YES YOU NEED IT
-I can't believe I ever tried to run a planer on my shopvac, much less the jointer.  I kind of knew when I bought the jointer I was forcing a dust collection upgrade.  In fact, it might have influenced my decision to drive to Oregon for a [[jointer|Woodshop: Jointer]]...
+I can't believe I ever tried to run a planer on my shopvac, much less the jointer.  I kind of knew when I bought the jointer I was forcing a dust collection upgrade.  In fact, that might have motivated me to drive to Oregon for a [[jointer|Woodshop: Jointer]]...
 
 All of my tools perform better on this.  Vision is clearer with dust pulled away, and work stops less frequently to clear port obstructions.  Tool beds remain more chip-free, leading to fewer alignment errors.  This is one of my most worthwhile upgrades.
 
