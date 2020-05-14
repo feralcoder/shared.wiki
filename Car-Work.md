@@ -4,9 +4,9 @@ I do car, sewing, wood, and other work in my [[SHOP]]<br>
 
 # Projects
 [[Subarus: Suspension Overhaul]]<br>
-[[Subarus: Control Arms]]<br>
+[[Subarus: Control Arms]] (empty)<br>
 [[Subarus: Steering System Overhaul]]<br>
-[[Subarus: Rotor Resurfacing]]<br>
+[[Subarus: Rotor Resurfacing]] (empty)<br>
 [[Subarus: Playa Damage]]<br>
 
 
