@@ -11,7 +11,7 @@ Thank you Bob Waldmiller and Russ Erb!
 
 The primary goals of their design being:
 * cheap framing lumber construction;
-* focused on modularity;
+* focused on modularity, useful in sets;
 
 My design improves on theirs:
 * only kiln-dried lumber;
