@@ -64,4 +64,4 @@ I'm not quite done with the tables here, but that hasn't stopped me from putting
 <IMG WIDTH='100%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/shopTables_2020-05-09_022.JPG"></A><br>
 
 ### TO DO
-They're not yet done - I still need to add the leveling feet.  In fact, it's not a level multi-surface until then,they're just tables.
+They're not yet done - I still need to add the leveling feet.  In fact, it's not a level multi-surface until then - they're just tables.
