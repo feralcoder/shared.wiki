@@ -6,7 +6,7 @@ It's practically illegal to work on your own car in the city.  That is, unless y
 # [[Wood Shop]]
 Right now most of my "wood work" is stuff to serve other projects, ie [[carts|Put a Base on It]] and [[tables|level multi surface]] for the shop and a vent box for my [[server racks|Servers: Mini Cabinets]].
 
-# [[Sewing|Industrial Sewing Machine]]
+# [[Sewing|Industrial Sewing Machine]] (under construction)
 I've had this thing for 10 years.  I got it to sew a [[dome cover|Sewing Projects : Dome Cover]] for Burning Man.  I restored it to sew [[face masks|Sewing Projects : Masks]] for CovidClusterfuck2020.
 
 # [[Electrical Notes|Shop Electrical Notes]]
