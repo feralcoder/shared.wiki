@@ -4,9 +4,9 @@ I do car, sewing, wood, and other work in my [[SHOP]]<br>
 
 # Projects
 I pulled this out of storage to make masks, but I've got many other plans...<br>
-[[Sewing Projects : Masks]]<br>
-[[Sewing Projects : Workout Pillows]]<br>
-[[Sewing Projects : Dome Cover]]<br>
+[[Sewing Projects : Masks]] (under construction)<br>
+[[Sewing Projects : Workout Pillows]] (under construction)<br>
+[[Sewing Projects : Dome Cover]] (under construction)<br>
 
 # History
 I  got this machine over 10 years ago, to sew many layers of polyethylene tarp together to make a geodesic dome cover.  It's a Mitsubishi LS2-210, and it punched that stack of tarps like a jackhammer in butter.
