@@ -37,7 +37,7 @@ I have that extra rack, newish but leaking, and a pump to rebuild.  Once those a
 
 
 # WHY BOTH CARS?
-My newer 2007 has failed boots on both sides and is leaking some.  I have to assume it's been contaminated and the leaking will only increase.  Plus, I know the hoses are old, and I know what can happen with that.  Better safe than sorry, already working up in there.  Plus I'll be doing the [[suspension|Subarus: Suspension Overhaul]].
+My newer 2007 has failed boots on both sides and is leaking some.  I have to assume it's been contaminated and the leaking will only increase.  Plus, I know the hoses are old, and I know what can happen with that.  Better safe than sorry, for a bit more work.  Plus I'll be doing the [[suspension|Subarus: Suspension Overhaul]], so things are going to get torn apart already...
 
 
 
