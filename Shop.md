@@ -3,13 +3,13 @@ Top Level Public Wiki: [[feralcoder shared|Home]]
 ## [[Car Work]]
 It's practically illegal to work on your own car in the city.  That is, unless you have the privilege of access to a shop.
 
-## [[Wood Shop]] (under construction)
+## [[Wood Shop]]
 Right now most of my "wood work" is stuff to serve other projects, ie [[carts|Put a Base on It]] and [[tables|level multi surface]] for the shop and a vent box for my [[server racks|Servers: Mini Cabinets]].
 
 ## [[Sewing Shop]]
 I've had this [[Industrial Sewing Machine]] for 10 years.  I got it to sew a [[dome cover|Sewing Projects : Dome Cover]] for Burning Man.  I restored it to sew [[face masks|Sewing Projects : Masks]] for CovidClusterfuck2020.  I just added this [[Brother Industrial Serger]] to the team, because *magic*.
 
-## [[Electrical Notes|Shop Electrical Notes]]
+## [[Electrical Notes (under construction)|Shop Electrical Notes]]
 It's 3-phase, 4-wire 120/208 Wye.  Each phase is ideal 120V, but '240V' is aspirational at best.  3-phase loads yes please.
 
 ## Shop Upgrades
