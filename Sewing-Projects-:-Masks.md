@@ -4,7 +4,7 @@ One level up: [[Sewing Shop]]<br>
 
 ### Initial Design
 My first effort was based on this popular design I found online:<br>
-https://www.joann.com/on/demandware.static/-/Library-Sites-LibraryJoAnnShared/default/dw4148ae36/static/landingpage/assets/MaskInstructions_V2.pdf
+https://www.joann.com/on/demandware.static/-/Library-Sites-LibraryJoAnnShared/default/dw4148ae36/static/landingpage/assets/MaskInstructions_V2.pdf<br>
 
 After some wear-testing I discovered this design to be fairly unusable.  But I already had a couple-dozen masks cut and started, so it was worth it to redesign them mid-way to address some shortcomings.
 
