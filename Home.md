@@ -6,7 +6,7 @@ Oh, wow.  A wiki.
 [[Wood Shop]] (under construction)<br>
 [[Sewing Shop]]<br>
 
-### [[IT]]
+### [[IT]] (under construction)
 [[Infrastructure as a Service]] (under construction)<br>
 [[Server Cabinets (under construction)|Servers: Mini Cabinets]]<br>
 [[Storage Servers (under construction)|Servers: Storage]]<br>
