@@ -21,11 +21,11 @@ I chose Ivy Bridge because that was one of the last chip lines from Intel which 
 
 #### Openstack On Openstack
 I'm using Stein which seems to have most mature OOO offering.
-[[IAAS - OOO]]<br>
+[[IAAS: Openstack Stein]]<br>
 
 #### Server Platform
-[[Openstack Controllers]] - Undercloud and non-pool hosts - lower power / reliability / management requirements.<br>
-[[Openstack Pool Servers]] - The Full Monty.
+[[Openstack Controllers (under construction)|IAAS: Openstack Controllers]] - Undercloud and non-pool hosts - lower power / reliability / management requirements.<br>
+[[Openstack Pool Servers (under construction)|IAAS: Openstack Pool Servers]] - The Full Monty.
 
 ### PHYSICAL
 [[Cooling|Servers: Cooling]]<br>
