@@ -8,7 +8,7 @@ I do car, sewing, wood, and other work in my [[SHOP]]<br>
 [[Subarus: Steering System Overhaul]]<br>
 [[Subarus: Rotor Resurfacing]] (placeholder)<br>
 [[Subarus: Playa Damage]] (under construction)<br>
-[[Subarus: DIY Alignment]]
+[[Subarus: DIY Alignment]] (placeholder)<br>
 
 # Why DIY
 I like to work on my cars.  It's one of the reasons I have a shop.  Joy aside, I have lots of practical reasons to work on my cars, money's only one.
