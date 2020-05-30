@@ -1,7 +1,7 @@
 Oh, wow.  A wiki.
 
 
-### [[CLASSICAL HACKERY|Shop]]
+### [[THE SHOP|Shop]]
 [[Car Work]]<br>
 [[Wood Shop]]<br>
 [[Sewing Shop]]<br>
