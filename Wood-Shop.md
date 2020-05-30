@@ -3,7 +3,7 @@ I do car, sewing, wood, and other work in my [[SHOP]]<br>
 
 ### PROJECTS
 [[Lumber Cart (placeholder)|Wood on Wood on Wheels]]<br>
-[[Put a Base on It (under construction)Woodshop: Put a Base on It]]<br>
+[[Put a Base on It (under construction)|Woodshop: Put a Base on It]]<br>
 [[Panel Cutting Frame (placeholder)|Woodshop: Panel Cutting Frame]]<br>
 [[Level Multi Surface|Woodshop: Level Multi Surface]]<br>
 
