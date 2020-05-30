@@ -25,6 +25,7 @@ This new design sewed up in ~1hr on my [[single-stitch sewer|Sewing: Industrial 
 * stitches, notches, ironing...
 * flip inside out
 * iron again
+
 You know, the normal "blindstitch shuffle".
 
 ### Second Point Five Design
