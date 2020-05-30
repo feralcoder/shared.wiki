@@ -21,7 +21,7 @@ This new design sewed up in ~1hr on my [[single-stitch sewer|Sewing: Industrial 
 * notch curves
 * iron seams for folding/flattening
 * faces together again
-* notches, ironing...
+* stitches, notches, ironing...
 * flip inside out
 * iron again
 You know, the normal "blindstitch shuffle".
