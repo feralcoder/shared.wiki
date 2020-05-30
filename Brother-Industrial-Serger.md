@@ -15,4 +15,7 @@ Ultimately this thing was in great shape.  I'm glad I did the restore before fig
 I bought this with other projects in mind, even while I as working on [[CoFucked-19 masks|Sewing Projects : Masks]].  But as I started working with this it became clear I could do the work I needed to do much faster, by relaxing some constraints.  Embrace the visible seam!  This cuts my facemask build time from about 60 minutes to about 15.
 
 #### Other Projects
-[[Sewing Projects : Mesh Tarps]]<br>
+[[Sewing Projects : Mesh Tarps]] (placeholder)<br>
+[[Sewing Projects : Workout Pillows]] (placeholder)<br>
+[[Sewing Projects : Buckwheat Pillows]] (placeholder)<br>
+[[Sewing Projects : Dome Cover]] (placeholder)<br>
