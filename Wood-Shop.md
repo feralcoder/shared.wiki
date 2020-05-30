@@ -8,6 +8,7 @@ I do car, sewing, wood, and other work in my [[SHOP]]<br>
 
 ### INFRASTRUCTURE
 [[Dust Collector (under construction)|Woodshop: Dust Collector]]<br>
+[[Woodshop: Panel Cutting Frame]]<br>
 Panel Cutting Frame (placeholder)<br>
 [[Lumber Cart (placeholder)|Wood on Wood on Wheels]]<br>
 [[Electrical Notes (under construction)|Shop Electrical Notes]]<br>
