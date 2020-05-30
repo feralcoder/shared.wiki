@@ -2,6 +2,9 @@ Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 I do car, sewing, wood, and other work in my [[SHOP]]<br>
 One level up: [[Wood Shop]]<br>
 
+### [[SERVER CABINET|Servers: Mini Cabinets]]
+A sealed and vented base on 4 dual-wheel swivels, with locks.  Wheels pivot easily on my office carpet.  Vented base part of silent airflow and filtration system.
+
 ### JOINTER
 This ones's getting an upgrade, not done yet.
 
