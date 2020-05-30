@@ -9,5 +9,7 @@ I do car, sewing, wood, and other work in my [[SHOP]]<br>
 [[Sewing Projects : Mesh Tarps]] (placeholder)<br>
 
 ### THE GLADIATORS
-[[Single-Stitch Sewer: Mitsubishi LS2-210 (under construction)|Industrial Sewing Machine]]<br>
+[[Single-Stitch Sewer: Mitsubishi LS2-210 (under construction)|Industrial Sewing Machine]]
+This will punch through anything.  Seriously.  The diversity of available needles, simple mechanics, and raw punching power make this insanely useful.  I can punch holes into shoe sole leather.  I even have different cut styles to choose from for leather.  The hard stuff on the bottom.  I can also do the fine materials.
+
 [[Safety-Stitch Serger: Brother MA4-B972-5 (under construction)|Brother Industrial Serger]]
