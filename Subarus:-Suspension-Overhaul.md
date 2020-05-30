@@ -50,7 +50,7 @@ Both will be expected to haul trailers, both will be driven off road, and both w
 <A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/struts/struts_004.JPG">
 <IMG WIDTH='100%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/struts/struts_004.JPG"></A>
 
-#### [[Control Arms|Subarus: Control Arms]]: Restoration and Poly Bushings
+#### [[Control Arms|Subarus: Control Arms]] (placeholder): Restoration and Poly Bushings
 These things get their own page.
 <A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/controlArms/bushings/controlArms_2020-03-29_005.JPG">
 <IMG WIDTH='100%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/car/controlArms/bushings/controlArms_2020-03-29_005.JPG"></A>
