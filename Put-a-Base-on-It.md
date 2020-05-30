@@ -42,7 +42,7 @@ On no cart, but on a sled at least.  Sits lower than my sewer, is more stable.  
 ### [[SHOP TABLES|Level Multi Surface]]
 Table dollies or kick-down wheels would be nice...
 
-### Dust Collector
+### [[Dust Collector (under construction)|Dust Collection]]
 The dust collector with vortex collection stage is moved around as a unit, like a train.  The wheels on the dust collector wound up in the middle of the train, making the whole thing very tricky to move.  You'd think you could just lift the handle and scoot it sideways, but the handle's cheap and most of the dust collector's weight is right over those wheels and handle.  I only did it a couple times, carefully, and it was noticibly degrading the handle stability.
 
 <A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/dustCollector/dustMask_dustCollector_010.JPG">
