@@ -60,7 +60,7 @@ Also, it makes even more sense to [[rebuild your own parts]] when they're feedin
 #### Rebuild Before Disassembly
 Some jobs are hard to do with one car, as you might need a professional's help after you begin, or where you plan to spend time rebuilding something before the job's done.  2 cars can help there, but having 2 of the same gives some real advantages.
 
-For example: I'm upgrading the suspension bushings on my cars.  I will pull the rear control arms off my old car, restore them, and press in new bushings.  When they're ready, I'll swap them onto my new car in an afternoon, and keep on driving.  Then I'll do the same job on the pulled control arms, and when done put them onto my old car.  Calendar time: 2 months. Total downtime: 3 hours.
+For example: I'm upgrading the suspension bushings on my cars.  I will pull the rear [[control arms|Subarus: Control Arms]] off my old car, restore them, and press in new bushings.  When they're ready, I'll swap them onto my new car in an afternoon, and keep on driving.  Then I'll do the same job on the pulled control arms, and when done put them onto my old car.  Calendar time: 2 months. Total downtime: 3 hours.
 
 #### Bay Area Insanity
 Not a maintenance reason, but the most practical.  When it takes me 2 hours to commute to work on a bus, and 2 hours to come home again on a bus, it's nice to have a car at both ends.  They don't need to be the same car, but yeah.
