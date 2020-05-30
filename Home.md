@@ -4,7 +4,7 @@ Oh, wow.  A wiki.
 ### [[THE SHOP|Shop]]
 [[Car Work]]<br>
 [[Wood Shop]] (under construction)<br>
-[[Sewing Shop]]<br>
+[[Sewing]]<br>
 
 ### [[IT]] (under construction)
 [[Infrastructure as a Service]] (under construction)<br>
