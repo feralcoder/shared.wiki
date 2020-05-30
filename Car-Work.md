@@ -55,7 +55,7 @@ Also, it makes even more sense to [[rebuild your own parts]] when they're feedin
 - 2 rebuilt heavy duty front axles
 - 1 rebuilt propeller shaft
 - 1 rebuilt heavy duty rear axle
-- 2 sets front / rear rotors (much life, need [[resurfacing|rotor resurfacing]])
+- 2 sets front / rear rotors (much life, need [[resurfacing|Subarus: Rotor Resurfacing]])
 
 #### Rebuild Before Disassembly
 Some jobs are hard to do with one car, as you might need a professional's help after you begin, or where you plan to spend time rebuilding something before the job's done.  2 cars can help there, but having 2 of the same gives some real advantages.
