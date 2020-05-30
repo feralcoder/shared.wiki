@@ -30,4 +30,4 @@ I'm using Stein which seems to have most mature OOO offering.<br>
 ### PHYSICAL
 [[Cooling|Servers: Cooling]]<br>
 [[Mini Cabinets|Servers: Mini Cabinets]]<br>
-[[Storage Chassis|Servers: Storage Chassis]]<br>
+[[Storage Chassis|Servers: External Storage Chassis]]<br>
