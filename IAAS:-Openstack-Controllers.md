@@ -1,8 +1,6 @@
 Top Level Public Wiki: [[feralcoder shared|Home]]<br>
-
 One Level Up: [[Infrastructure as a Service]]<br>
-
-[[Openstack Pool Servers]]
+[[IAAS: Openstack Pool Servers]]
 
 # Controller Hardware
 The controllers have relaxed requirements from the [[Openstack Pool Servers]].  They don't need the same level of OOB management, and they don't need nearly as many cores or as much RAM.
