@@ -3,7 +3,7 @@ Oh, wow.  A wiki.
 
 ### [[THE SHOP|Shop]]
 [[Car Work]]<br>
-[[Wood Shop]]<br>
+[[Wood Shop]] (under construction)<br>
 [[Sewing Shop]]<br>
 
 ### [[IT]]
