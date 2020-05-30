@@ -3,10 +3,10 @@ I do car, sewing, wood, and other work in my [[SHOP]]<br>
 
 
 # Projects
-[[Subarus: Suspension Overhaul]] (incomplete)<br>
-[[Subarus: Control Arms]] (under construction)<br>
+[[Subarus: Suspension Overhaul]] (under construction)<br>
+[[Subarus: Control Arms]] (placeholder)<br>
 [[Subarus: Steering System Overhaul]]<br>
-[[Subarus: Rotor Resurfacing]] (under construction)<br>
+[[Subarus: Rotor Resurfacing]] (placeholder)<br>
 [[Subarus: Playa Damage]] (under construction)<br>
 
 
