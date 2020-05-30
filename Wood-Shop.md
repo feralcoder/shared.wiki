@@ -7,10 +7,10 @@ I do car, sewing, wood, and other work in my [[SHOP]]<br>
 [[Level Multi Surface]]<br>
 
 ### INFRASTRUCTURE
-[[Dust Collector|Woodshop: Dust Collector]]<br>
-Panel Cutting Frame (incomplete)<br>
-[[Lumber Cart|Wood on Wood on Wheels]] (incomplete)<br>
-[[Electrical Notes|Shop Electrical Notes]]<br>
+[[Dust Collector (under construction)|Woodshop: Dust Collector]]<br>
+Panel Cutting Frame (placeholder)<br>
+[[Lumber Cart (placeholder)|Wood on Wood on Wheels]]<br>
+[[Electrical Notes (under construction)|Shop Electrical Notes]]<br>
 
 ### 'STATION' TOOLS
 Table Saw<br>
