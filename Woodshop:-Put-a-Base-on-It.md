@@ -39,10 +39,10 @@ On a shitty harbor freight cart raft.  Needs an upgrade, lower-sitting would be 
 ### [[INDUSTRIAL SERGER (under construction)|Sewing: Brother Industrial Serger]]
 On no cart, but on a sled at least.  Sits lower than my sewer, is more stable.  Wondering how to approach this - the wobble in swivels may be muy no bueno con el rytmo del machino maximo.  I might prefer 2 non-swivels, or flip-down casters...
 
-### [[SHOP TABLES|Level Multi Surface]]
+### [[SHOP TABLES|Woodshop: Level Multi Surface]]
 Table dollies or kick-down wheels would be nice...
 
-### [[DUST COLLECTOR (under construction)|Woodshop: Dust Collection]]
+### [[DUST COLLECTOR (under construction)|Woodshop: Dust Collector]]
 The dust collector with vortex collection stage is moved around as a unit, like a train.  The wheels on the dust collector wound up in the middle of the train, making the whole thing very tricky to move.  You'd think you could just lift the handle and scoot it sideways, but the handle's cheap and most of the dust collector's weight is right over those wheels and handle.  I only did it a couple times, carefully, and it was noticibly degrading the handle stability.
 
 <A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/dustCollector/dustMask_dustCollector_010.JPG">
