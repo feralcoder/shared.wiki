@@ -16,7 +16,7 @@ I like to work on my cars.  It's one of the reasons I have a shop.  Joy aside, I
 #### Quality Work
 "Find a mechanic you trust" isn't a reliable option for everybody for all jobs.  Many shops do really shoddy work, I've discovered, in cross-threads, ill-prepped seized threads, uncentered steering racks, etc.  One of my cars is scarred all over by lazy work in corrosive conditions under the previous owner.   My work takes 10x as long as a professional's, but if we're comparing work with the "average shop worker", my money's on my own.
 
-One remarkable example: I've had 5 Outbacks, and they have all been a bit rougher to steer than other cars.  That is, until I did my first [[DIY Alignment]], after which I had the best-steering Outback I had ever driven.  I'd taken previous Subies in for alignments, and what seems to happen is mechanics assume rear wheels need zero toe.  This was wrong, my Outback needed rear toe-in, and suddenly I had a new car.
+One remarkable example: I've had 5 Outbacks, and they have all been a bit rougher to steer than other cars.  That is, until I did my first [[DIY Alignment (placeholder)|DIY Alignment]], after which I had the best-steering Outback I had ever driven.  I'd taken previous Subies in for alignments, and what seems to happen is mechanics assume rear wheels need zero toe.  This was wrong, my Outback needed rear toe-in, and suddenly I had a new car.
 
 
 #### Quality Parts
@@ -49,13 +49,13 @@ It's good to have a control to compare against.  If I have a vibration and suspe
 #### Scale
 Some work is good to batch out all at once, for efficiency, like all fluids and filters.  2 of the same is twice the miles for trivially more work.<br>
 <br>
-Also, it makes even more sense to [[rebuild your own parts]] when they're feeding 2 cars instead of one.  I have a DIY-(pre)rebuilt stockpile of:
+Also, it makes even more sense to [[rebuild your own parts (under construction)|rebuild your own parts]] when they're feeding 2 cars instead of one.  I have a DIY-(pre)rebuilt stockpile of:
 - 1 rack (needs rebuild)
 - 1 power steering pump (needs rebuild)
 - 2 rebuilt heavy duty front axles
 - 1 rebuilt propeller shaft
 - 1 rebuilt heavy duty rear axle
-- 2 sets front / rear rotors (much life, need [[resurfacing|Subarus: Rotor Resurfacing]])
+- 2 sets front / rear rotors (much life, need [[resurfacing (placeholder)|Subarus: Rotor Resurfacing]])
 
 #### Rebuild Before Disassembly
 Some jobs are hard to do with one car, as you might need a professional's help after you begin, or where you plan to spend time rebuilding something before the job's done.  2 cars can help there, but having 2 of the same gives some real advantages.
