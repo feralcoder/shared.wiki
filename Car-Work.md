@@ -3,7 +3,7 @@ I do car, sewing, wood, and other work in my [[SHOP]]<br>
 
 
 # Projects
-[[Subarus: Suspension Overhaul]] (under construction)<br>
+[[Subarus: Suspension Overhaul]]<br>
 [[Subarus: Control Arms]] (placeholder)<br>
 [[Subarus: Steering System Overhaul]]<br>
 [[Subarus: Rotor Resurfacing]] (placeholder)<br>
