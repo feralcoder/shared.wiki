@@ -9,7 +9,7 @@ Oh, wow.  A wiki.
 ### [[IT]]
 [[Infrastructure as a Service]]<br>
 [[Server Cabinets|Servers: Mini Cabinets]]<br>
-[[Servers: Storage Servers]]<br>
+[[Servers: Storage]]<br>
 
 
 ### CODE & ELECTRONICS
