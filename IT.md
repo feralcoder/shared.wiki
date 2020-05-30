@@ -7,7 +7,13 @@ Spoiler alert: I went with Openstack-On-Openstack, Stein release.  Resource pool
 For the above.  But, maybe, also, for the below.
 
 ## [[Storage Servers|Servers: Storage]]<br>
-It has taken a long time to arrive at a build that's reliable and high quality.  My performance requirements are lax enough that I can use old workstation-grade servers.  HP Z600's provide just enough ECC RAM to run ZFS, and just enough core count.  The rest is about quality - case, power supply, fans, etc, which HP delivers.   HP.
+It has taken a long time to arrive at a build that's reliable and high quality.  My performance requirements are lax enough that I can use old workstation-grade servers.  HP Z600 towers provide just enough ECC RAM to run ZFS, and just enough core count.  The rest is about reliability - case quality, power supply, fans, etc, which HP delivers.   HP.
+
+I'm also working on standardizing a silent storage server build for the cabinets.  This would be a hardware spec, to hopefully do both:
+* Run FreeNAS ZFS to replace / support current Z600's
+* Run as storage servers in OpenStack deployment
+
+I believe this can be done with my current hardware, once the OS cluster is operating.
 
 ## [[Servers: Cooling]]
 yyy
