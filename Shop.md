@@ -3,7 +3,7 @@ Top Level Public Wiki: [[feralcoder shared|Home]]
 ## [[Car Work]]
 It's practically illegal to work on your own car in the city.  That is, unless you have the privilege of access to a shop.
 
-## [[Wood Shop]]
+## [[Wood Shop]] (under construction)
 Right now most of my "wood work" is stuff to serve other projects, ie [[carts|Put a Base on It]] and [[tables|level multi surface]] for the shop and a vent box for my [[server racks|Servers: Mini Cabinets]].
 
 ## [[Sewing Shop]]
