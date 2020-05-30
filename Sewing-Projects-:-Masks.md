@@ -11,10 +11,11 @@ After some wear-testing I discovered this design to be fairly unusable.  But I a
 I added a patch to expand the face a bit, a chin pocket or mouth-bulge.  And I added a padded brow with nose-wire.
 
 ### Second Design
-That first design, after redesign elements, took 1.5hrs / mask.  Another design had to be more time/results efficient.  
+That first design, after redesign elements, took 1.5hrs / mask.  Another design had to be more time/results efficient.<br>
 
 This one proved to be better, easier, and faster:<br>
 https://staging.joann.com/on/demandware.static/-/Library-Sites-LibraryJoAnnShared/default/dw4148ae36/static/landingpage/assets/Combined-Wright-Patterns.pdf<br>
+
 This new design sewed up in ~1hr on my [[single-stitch sewer|Sewing: Industrial Sewing Machine]].  It's your standard:
 * faces together
 * lockstitch together
