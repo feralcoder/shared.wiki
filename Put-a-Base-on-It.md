@@ -30,11 +30,14 @@ Hard to get good stability in a small base, put 4 locking feet on this one.  Sti
 ### PLANERS
 Both get a cart, eventually.
 
-### [[SEWING MACHINE|Industrial Sewing Machine]]
+### [[IDUSTRIAL SEWING MACHINE|Industrial Sewing Machine]]
 On a shitty harbor freight cart raft.  Needs an upgrade, lower-sitting would be nice.
+
 <A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/sewing/sewingMachine/sewing_tape_2020-04-15_003.JPG">
 <IMG WIDTH='100%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/sewing/sewingMachine/sewing_tape_2020-04-15_003.JPG"></A>
 
+### [[INDUSTRIAL SERGER|Brother Industrial Serger]]
+On no cart, but on a sled at least.  Sits lower than my sewer, is more stable.  Wondering how to approach this - the wobble in swivels may be muy no bueno con el rytmo del machino maximo.  I might prefer 2 non-swivels, or flip-down casters...
 
 ### [[SHOP TABLES|Level Multi Surface]]
 Table dollies or kick-down wheels would be nice...
@@ -60,6 +63,3 @@ The casters also lock, allowing me to stretch out the hose without the machine f
 The vortex stage is on its own custom casters, too:
 <A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/dustCollector/IMG_7646.JPG">
 <IMG WIDTH='100%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/dustCollector/IMG_7646.JPG"></A>
-
-
-### UNSORTED
