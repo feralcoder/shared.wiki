@@ -1,7 +1,7 @@
 Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 [[Infrastructure as a Service]] (under construction)<br>
-[[IAAS Resource Pool Servers]] (under construction)<br>
-[[IAAS Controllers]] (under construction)
+[[IAAS: Resource Pool Servers]] (under construction)<br>
+[[IAAS: Controllers]] (under construction)
 
 
 ### CABINETS REQUIRED
