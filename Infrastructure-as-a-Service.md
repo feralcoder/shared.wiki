@@ -20,7 +20,7 @@ I chose Ivy Bridge because that was one of the last chip lines from Intel which 
 [[Ivy Bridge|Servers: Ivy Bridge]] - So much cores!<br>
 
 #### Openstack On Openstack
-I'm using Stein which seems to have most mature OOO offering.
+I'm using Stein which seems to have most mature OOO offering.<br>
 [[IAAS: Openstack Stein]]<br>
 
 #### Server Platform
