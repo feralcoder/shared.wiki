@@ -15,7 +15,7 @@ First I had to replace the table top, which was trickier than it sounds. I had t
 
 Then I had some parts to replace - tension springs and nuts that got lost to time...
 
-Even after getting table and head seat up and doing basic tension tuning and thread timing, I could net get a reliable, or even good, stitch, under the simplest conditions.
+Even after getting table and head set up and doing basic tension tuning and thread timing, I could not get a reliable, or even good, stitch, under the simplest conditions.
 
 # Tuning
 One thing  I love about industrial equipment is this: when things go out of alignment, there are ways to dial alignment back into true.  With home-grade gear you often have to resort to bending and flexing things that get sloppy.  Design for adjustment is crucial for initial high precision and to keep the machine true as it wears.  But it's also handy to adjust for different fabric and thread conditions, and can extend the very usability of the machine.
