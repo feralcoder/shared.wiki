@@ -5,7 +5,7 @@ One level up: [[Wood Shop]]<br>
 ### GREAT DEAL!  Some reassembly required.
 I got mine on crazy sale.  I received a unit with a badly bent cowling, to the point where sheet metal joints had popped apart.  The problem is they attach the very heavy motor to the cowling pre-ship, so even with the best packaging a big tin shell is carrying a really massive inertia.  I contacted Grizzly, they asked if I was willing to do the repair myself (definitely), and they shipped me a new cowling.  They're still shipping me the various stickers which are supposed to go all over the thing, cancer warnings and such.
 
-The expense to prepare for is in hoses and adapters.  Expect to pay $10/joint, $3/foot, and to buy a lot of parts you'll never use to trial and error.  "Standards", hah!
+The maybe unexpected expense is in hoses and adapters.  Expect to pay $10/joint, $3/foot, and to buy a lot of parts you'll never use to trial and error.  "Standards", hah!
 
 ### YES YOU NEED IT
 I can't believe I ever tried to run a planer on my shopvac, much less the jointer.  I kind of knew when I bought the jointer I was forcing a dust collection upgrade.  In fact, that might have motivated me to drive to Oregon for a [[jointer|Woodshop: Jointer]]...
