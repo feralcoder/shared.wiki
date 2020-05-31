@@ -1,8 +1,14 @@
 Top Level Public Wiki: [[feralcoder shared|Home]]<br>
-[[Infrastructure as a Service]] (under construction)<br>
+Top level for IAAS, networking, compute, and storage hardware [[Feralcoder IT|IT]]<br>
+
+### [[Infrastructure as a Service]] (under construction)
+A bunch of HP gear supporting my openstack will live within.<br>
 [[IAAS: Openstack Pool Servers]] (under construction)<br>
 [[IAAS: Openstack Controllers]] (under construction)
 
+### [[Storage Servers (under construction)|Servers: Storage]]
+I may eventually house ZFS storage servers and their external enclosures within.<br>
+[[External Storage Chassis (under construction)|Servers: External Storage]]<br>
 
 ### [[CABINETS REQUIRED (under construction)|Servers: Mini Cabinets]]
 Now that we're committed to datacenter servers, the only way to do this is with mini cabinets.  It brings many advantages, but has a setup hump...<br>
