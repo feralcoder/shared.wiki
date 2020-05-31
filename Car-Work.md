@@ -43,9 +43,11 @@ The aged headlights above got handed down to my old car, whose assemblies melted
 
 
 #### Different Tasks
-My old one's for beating up.  My new one's for road trips and hauling.  They get some specialization in struts, lifts, and wheels.
+My old one's for beating up.  My new one's for road trips and hauling.  They get some specialization in struts, lifts, and wheels.<br>
+[[Subarus: Suspension Overhaul]]<br>
+
 #### Science!
-It's good to have a control to compare against.  If I have a vibration and suspect play in a shaft might be causing it, I can check the other car and see how much play is in that shaft.
+It's good to have a control to compare against.  If I have a vibration and suspect play in a shaft might be causing it, I can check the other car and see how much play is in that shaft.  If I don't know whether my alternator is the source of a problem, I can swap alternators.
 
 #### Scale
 Some work is good to batch out all at once, for efficiency, like all fluids and filters.  2 of the same is twice the miles for trivially more work.<br>
