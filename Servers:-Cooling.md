@@ -7,14 +7,11 @@ My [[mini cabinets (under construction)|Servers: Mini Cabinets]] each have redun
 
 
 
-### COOLING CONSIDERATIONS
+### CUSTOM CPU COOLERS FOR OPENSTACK
 Cooling has been a driving concern from the beginning, for everything.  I want the possibility of running a silent machine, and generally for all machines to run quietly.  One reason to use ~~[[Supermicro (sucks)|Servers: Supermicro X9DRx-xx]]~~ for enterprise boards was my perception that it would allow the use of standard PC cases, which would allow large and quiet fans all over...
 
-
-### CUSTOM CPU COOLERS FOR OPENSTACK
 The [[Xeons|Servers: Ivy Bridge]] in the [[Openstack pool servers (under construction)|IAAS: Openstack Pool Servers]], by my selection, are all between 65W and 90W.  I currently run them in [[HP ProLiant Servers|Servers: HP ProLiant]], with stock cooling.  They're sometimes very loud, but can be made "quiet enough" for a home office closet with time-appropriate usage.  They can be made even quieter with the fans and venting of the [[Mini Cabinets (under construction)|Servers: Mini Cabinets]] they live in.
 
-I built custom coolers for the Supermicro motherboard, which is DC ILM, but home case form factor. the CPU ILM's are still datacenter-standard, and getting quiet coolers has been hard.  Some of the large coolers simply cannot be made to fit, due to memory clearance issues.  Once a suitable radiator model was found, I still had to cut fins away to clear the memory.  The mounting brackets also had to be custom-made from scratch for the narrow ILM.
 
 My subsequent pivot to [[HP DL380p's|Servers: HP Proliant DL380p Gen8]] precludes use of these silent coolers, at least without modification of the HP cases.
 
