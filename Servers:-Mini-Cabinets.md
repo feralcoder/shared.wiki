@@ -1,6 +1,6 @@
 Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 [[Infrastructure as a Service]] (under construction)<br>
-[[IAAS: Openstack Resource Pool Servers]] (under construction)<br>
+[[IAAS: Openstack Pool Servers]] (under construction)<br>
 [[IAAS: Openstack Controllers]] (under construction)
 
 
