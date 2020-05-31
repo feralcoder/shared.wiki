@@ -24,7 +24,7 @@ A bunch of HP gear supporting my openstack will live within.<br>
 
 ### [[Storage Servers (under construction)|Servers: Storage]]
 I may eventually house ZFS storage servers and their external enclosures within.<br>
-[[External Storage Chassis (under construction)|Servers: External Storage]]<br>
+[[External Storage Chassis (under construction)|Servers: External Storage Chassis]]<br>
 
 
 ### NETWORK
