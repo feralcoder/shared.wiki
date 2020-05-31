@@ -1,2 +1,9 @@
-### Array Boxes
-stnheosuathn
+### HARDWARE
+These come in 2 flavors:
+* Improvised standalone cases, with DELL / Chenbro expanders (these exist now)
+* Rack-mounted (no viable build ATM)
+
+### TASKING
+Again, 2 potential tasks:
+* Host ZFS arrays, attached to a [[ZFS server|Servers: Storage]] (these exist now)
+* Host disks attached to [[Openstack Pool Servers (under construction)|IAAS: Openstack Pool Servers]]
