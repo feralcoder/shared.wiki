@@ -10,15 +10,15 @@ My [[mini cabinets (under construction)|Servers: Mini Cabinets]] each have redun
 ### CUSTOM CPU COOLERS FOR OPENSTACK
 Cooling has been a driving concern from the beginning, for everything.  I want the possibility of running a silent machine, and generally for all machines to run quietly.  One reason to use ~~[[Supermicro (sucks)|Servers: Supermicro X9DRx-xx]]~~ for enterprise boards was my perception that it would allow the use of standard PC cases, which would allow large and quiet fans all over...
 
-The [[Xeons|Servers: Ivy Bridge]] in the [[Openstack pool servers (under construction)|IAAS: Openstack Pool Servers]], by my selection, are all between 65W and 90W.  I currently run them in [[HP ProLiant Servers|Servers: HP ProLiant]], with stock cooling.  They're sometimes very loud, but can be made "quiet enough" for a home office closet with time-appropriate usage.  They can be made even quieter with the fans and venting of the [[Mini Cabinets (under construction)|Servers: Mini Cabinets]] they live in.
-
+I built custom coolers for the Supermicro motherboard, which uses a DC ILM, for which there are no large-configuration sinks!  It's been surprisingly difficult to get large sinks to fit into the enterprise-ILM layout, and even after much searching I still had to cut the radiators to clear memory.  Even when made to fit, I had to fabricate custom brackets to put them on the enterprise ILM.
 
 My subsequent pivot to [[HP DL380p's|Servers: HP Proliant DL380p Gen8]] precludes use of these silent coolers, at least without modification of the HP cases.
 
-### CASE COOLING
-From the factory with 2x95W CPUs installed, the [[DL380p|Servers: HP Proliant DL380p Gen8]] is very loud on boot, and then reasonably quiet once idling in the OS, but far from silent.  Of course cooling is 100% adequate.
+### OPENSTACK COOLING ISSUES
+The [[Xeons|Servers: Ivy Bridge]] in the [[Openstack pool servers (under construction)|IAAS: Openstack Pool Servers]], by my selection, are all between 65W and 90W.  I currently run them in [[HP ProLiant DL380p's|Servers: HP ProLiant DL380p Gen8]], with stock cooling.  From the factory with 2x95W CPUs installed, it is very loud on boot, and then reasonably quiet once idling in the OS, but far from silent.  Of course cooling is 100% adequate.
 
-My hope is that I can engineer the cooling in their cabinets so that their own chassis fans can be removed.  This might involve a custom cover shroud to accommodate my silent CPU coolers.  I believe this would requires disabling all graceful heat recoveries, and would resort to abrupt over-temp shutdown.  It would be SI. LENT.
+My hope is that I can engineer the cooling in their cabinets so that their own chassis fans can be removed.  This might involve a custom cover shroud to accommodate my silent CPU coolers, described above.  I believe this would requires disabling all graceful heat recoveries related to fan detection, leaving only abrupt over-temp shutdown.  It would be SI. LENT.  It might not be made reliable enough...
+
 
 ### CABINET AS CASE
 [[Mini Cabinets|Servers: Mini Cabinets]]<br>
