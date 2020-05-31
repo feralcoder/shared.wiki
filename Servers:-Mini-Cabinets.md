@@ -4,8 +4,8 @@ Top level for IAAS, networking, compute, and storage hardware [[Feralcoder IT|IT
 ### Cabinets Required
 Now that we're committed to datacenter servers, the only way to do this is with mini cabinets.  It brings many advantages, but has a setup hump...<br>
 
-### [[AIR FLOW (under construction)|Servers: Cooling]]
-This cabinet filters, controls, and pressurizes air, nearly silently.  This goes a long way to address most of my [[cooling (under construction)|Servers Cooling]] issues.
+### AIR FLOW
+This cabinet filters, controls, and pressurizes air, nearly silently.  This goes a long way to address most of my [[cooling (under construction)|Servers: Cooling]] issues.
 
 
 
