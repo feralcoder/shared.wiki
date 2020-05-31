@@ -52,7 +52,7 @@ It's good to have a control to compare against.  If I have a vibration and suspe
 #### Scale
 Some work is good to batch out all at once, for efficiency, like all fluids and filters.  2 of the same is twice the miles for trivially more work.<br>
 <br>
-Also, it makes even more sense to [[rebuild your own parts (under construction)|Subarus: Rebuild Your Own Parts]] when they're feeding 2 cars instead of one.  I have a DIY-(pre)rebuilt stockpile of:
+Also, it makes even more sense to [[rebuild your own parts (placeholder)|Subarus: Rebuild Your Own Parts]] when they're feeding 2 cars instead of one.  I have a DIY-(pre)rebuilt stockpile of:
 - 1 rack (needs rebuild)
 - 1 power steering pump (needs rebuild)
 - 2 rebuilt heavy duty front axles
