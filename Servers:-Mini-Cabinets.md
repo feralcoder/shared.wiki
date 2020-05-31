@@ -4,11 +4,14 @@ Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 [[IAAS: Openstack Controllers]] (under construction)
 
 
-### CABINETS REQUIRED
-Now that we're committed to datacenter servers, the only way to do this is with mini cabinets.  It brings many advantages, but has a setup hump...
+### [[CABINETS REQUIRED (under construction)|Servers: Mini Cabinets]]
+Now that we're committed to datacenter servers, the only way to do this is with mini cabinets.  It brings many advantages, but has a setup hump...<br>
 
-### AIR FLOW
-[[Servers: Cooling]]<br>
+### [[AIR FLOW (under construction)|Servers: Cooling]]
+These servers are loud by nature.  My house is dusty, greasy, and hairy, both fluffy and coarse.  Those machines, with their high speed and small fans and sinks, are perfect accumulators for grime blockage, decreasing their efficiency and increasing their speed and noise.  So my solution needs to accomplish a few main things:
+* filter all air into the system;
+* assist airflow to decrease required operating speed of the server fans;
+* the above basically require control of airflow, in terms of blocking and tunneling;
 
 Going DC-grade gives us everything else we want.  Noise is the only consideration now.  The chosen cabinets will be sealed with 6 120mm fans on the front.  All air passage through the cabinet will be sealed and directed through wind tunnels.  The Proliant servers will slide in and out of these sealed tunnels, and drive arrays will fit in them tightly.
 
