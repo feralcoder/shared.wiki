@@ -14,3 +14,5 @@ This will punch through anything.  Seriously.  The diversity of available needle
 
 [[Safety-Stitch Serger: Brother MA4-B972-5 (under construction)|Sewing: Brother Industrial Serger]]<br>
 This does so much at once. I can make it roll edges for a quick finished edge.  It safety-stitches for a strong and reliable edge.  The stitches have been _very_ reliable, wrt to tension, skips, and breakage, compared to the sewers and serger I've used.  This machine is said to do 6,000 stitches per minute...
+
+We will be probing its limits very soon: [[mesh shade tarps (placeholder)|Sewing Projects : Mesh Tarps]].
