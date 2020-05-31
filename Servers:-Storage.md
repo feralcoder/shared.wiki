@@ -15,9 +15,9 @@ I only build on ECC-RAM-based systems.
 
 ### Hardware Profile
 The current iteration is on HP Z600 machines.<br>
-I might also soon include the Ivy Bridge servers being spec'd for [[Openstack Pool Servers]].
+I might also soon include the Ivy Bridge servers being spec'd for [[Openstack Pool Servers (under construction)|IAAS: Openstack Pool Servers]].
 
-### [[Storage Servers : External Chassis]] (under construction)
+### [[External Storage Chassis (under construction)|Servers: External Storage Chassis]]
 I keep my server heads light, with only a perc controller to support externally attached drives.  I could put internal drives into these servers, but by keeping heat and power to a minimum I can drive down noise on the proprietary HP fans.  Additionally, it's easier to use front fans and filters if there are no internal disks to maintain.
 
 ### Instances
