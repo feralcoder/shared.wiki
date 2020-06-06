@@ -1,5 +1,7 @@
 Oh, wow.  A wiki.
 
+### [[BLACK LIVES MATTER]]
+Collection of resources for my racism-smashing friends.
 
 ### [[THE SHOP|Shop]]
 [[Car Work]]<br>
