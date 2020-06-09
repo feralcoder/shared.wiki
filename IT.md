@@ -17,15 +17,3 @@ I believe this can be done with my current hardware, once the OS cluster is oper
 
 ## [[Servers: Cooling]]
 yyy
-
-## [[Servers: Networking]]
-yyy
-
-## [[xxx]]
-yyy
-
-## [[xxx]]
-yyy
-
-## [[xxx]]
-yyy
