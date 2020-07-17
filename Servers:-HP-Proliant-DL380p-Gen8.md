@@ -1,6 +1,6 @@
 Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 [[Infrastructure as a Service]]<br>
-[[IAAS: Resource Pool Servers]]
+[[IAAS: Openstack Pool Servers]]
 
 ### I AVOIDED SERVERS
 Because they're loud AF.
