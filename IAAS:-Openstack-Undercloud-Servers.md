@@ -11,7 +11,7 @@ I'm using a ~~[[Supermicro X9DRx-xx|Servers: Supermicro X9DRx-xx]]~~ to get by. 
 
 The first solution ([[HP Elitedesk 800 G3|Servers: HP Elitedesk 800 G3]]) was insufficient - I started getting corruption, most likely due to memory, but possibly disk.  Supermicro has ECC RAM, solving the first possibility.  A Proliant server solves both.
 
-# Long Term Fix - [[HP Proliant DL380p G8|Servers: HP Proliant DL380p G8]]
+# Long Term Fix - [[HP Proliant DL380p G8|Servers: HP Proliant DL380p Gen8]]
 ECC RAM plus hardware RAID1 should settle this reliability problem.
 
 # WRONG - EARLY ASSUMPTIONS FOLLOW
