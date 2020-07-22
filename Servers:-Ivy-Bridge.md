@@ -2,6 +2,8 @@ Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 One level up: [[Infrastructure as a Service]]
 
 # Where Used
+[[Servers: HP Proliant DL380p Gen8]]<br>
+[[Servers: Supermicro X9DRXX]]
 [[IAAS: Openstack Undercloud Servers]]<br>
 [[IAAS: Openstack Overcloud Servers]]
 
