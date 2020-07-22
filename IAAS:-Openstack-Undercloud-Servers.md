@@ -2,8 +2,8 @@ Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 One Level Up: [[Infrastructure as a Service]]<br>
 [[IAAS: Openstack Overcloud Servers]]
 
-# Temporary Solution
-I'm using a ~~[[Supermicro X9DRx-xx|Servers: Supermicro X9DRx-xx]]~~ to get by.  These servers are abominable, but their shortcomings don't matter here:
+# Temporary Server Platform - ~~[[Supermicro X9DRx-xx|Servers: Supermicro X9DRx-xx]]~~
+I'm using an abominable SuperMicro to get by.  The shortcomings don't matter in this moment:
 - Reliability: short term need
 - IPMI problems: undercloud doesn't need management
 - Limited Network / Cards: undercloud needs are minimal
@@ -13,10 +13,10 @@ The first solution ([[HP Elitedesk 800 G3|Servers: HP Elitedesk 800 G3]]) was in
 
 A Proliant server solves all problems, at the cost of noise.
 
-# Long Term Fix - [[HP Proliant DL380p G8|Servers: HP Proliant DL380p Gen8]]
+# Future Correct Server Platform - [[HP Proliant DL380p G8|Servers: HP Proliant DL380p Gen8]]
 ECC RAM plus hardware RAID1 should settle this reliability problem.  Based on [[Ivy Bridge|Servers: Ivy Bridge]].
 
-# WRONG - EARLY ASSUMPTIONS FOLLOW
+# Wrong Server Platform - [[HP Elitedesk 800 G3|Servers: HP Elitedesk 800 G3]]
 The controllers have relaxed requirements from the [[IAAS: Openstack Pool Servers]].  They don't need the same level of OOB management, and they don't need nearly as many cores or as much RAM.
 
 As such, I've spec'd HP Elitedesk 800 G3 for this task, for these reasons:
