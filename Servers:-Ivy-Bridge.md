@@ -2,10 +2,10 @@ Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 One level up: [[Infrastructure as a Service]]
 
 # Where Used
+[[IAAS: Openstack Undercloud Servers]]<br>
+[[IAAS: Openstack Overcloud Servers]]<br>
 [[Servers: HP Proliant DL380p Gen8]]<br>
 ~~[[Supermicro X9DRx-xx|Servers: Supermicro X9DRx-xx]]~~<br>
-[[IAAS: Openstack Undercloud Servers]]<br>
-[[IAAS: Openstack Overcloud Servers]]
 
 # WHY IVY BRIDGE
 - Intel 'made a mistake' with Ivy Bridge and gave away too many cores for too cheap, in low-end models.
