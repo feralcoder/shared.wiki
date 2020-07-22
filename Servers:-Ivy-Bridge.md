@@ -18,7 +18,7 @@ I'm using only sub-100W CPU's in my own builds to drive down noise and power...
 <pre>
 MODEL cores watts memspeed passmarkCPU passmarkThread
 
-E5-2618Lv2 NOT AVAILABLE FOR SALE?
+E5-2618Lv2 50w NOT AVAILABLE FOR SALE?
 
 E5-2630Lv2 6c 60w 1600 10380 (1570)
 E5-2650Lv2 10c 70w 1600 9880 (1127)
