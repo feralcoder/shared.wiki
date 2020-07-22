@@ -3,7 +3,7 @@ One Level Up: [[Infrastructure as a Service]]<br>
 [[IAAS: Openstack Overcloud Servers]]
 
 # Temporary Solution
-I'm using a SuperMicro to get by.  These servers are abominable but, their shortcomings don't matter here:
+I'm using a ~~[[Supermicro X9DRx-xx|Servers: Supermicro X9DRx-xx]]~~ to get by.  These servers are abominable, but their shortcomings don't matter here:
 - Reliability: short term need
 - IPMI problems: undercloud doesn't need management
 - Limited Network / Cards: undercloud needs are minimal
