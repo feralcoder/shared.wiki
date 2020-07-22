@@ -14,15 +14,14 @@ Also to be "generally useful" the server units must be ready to be reliable stan
 
 
 ### Design Decisions
+#### Openstack On Openstack
+I'm using Stein which seems to have most mature OOO offering.  I've already specifically tried and given up on MAAS and especially Ubuntu.<br>
+[[IAAS: Openstack Stein]]<br>
 
 #### Microarchitecture
 I chose Ivy Bridge because that was one of the last chip lines from Intel which offered very core-dense configurations in "lower-end" server CPUS - dual socket configurations.
 
 [[Ivy Bridge|Servers: Ivy Bridge]] - So much cores!<br>
-
-#### Openstack On Openstack
-I'm using Stein which seems to have most mature OOO offering.<br>
-[[IAAS: Openstack Stein]]<br>
 
 #### Server Platform
 [[Openstack Undercloud (under construction)|IAAS: Openstack Undercloud Servers]] - Lower reliability and management requirements. EDIT: Nope.<br>
