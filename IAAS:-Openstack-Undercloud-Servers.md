@@ -1,5 +1,10 @@
-Top Level Public Wiki: [[feralcoder shared|Home]]<br>
-One Level Up: [[Infrastructure as a Service]]<br>
+### LINKS
+[[top level wiki|Home]]<br>
+[[feralcoder IAAS]]<br>
+[[Infrastructure as a Service]]<br>
+[[OpenStack On OpenStack]]<br>
+
+
 [[IAAS: Openstack Overcloud Servers]]
 
 # Server Platforms
