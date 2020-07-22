@@ -34,6 +34,7 @@ This platform has a lot of headroom if I start feeling a little Texan, up to ~15
 
 
 # MY BUILDS
+QUIETEST (Very Few Fast): SINGLE E5-2630Lv2 6c 60w 1600 10380 (1570)<br>
 QUIET (Few Fast): Dual E5-2630Lv2 6c 60w 1600 15935 (1607)<br>
 BASELINE (Very Many Slow): Dual E5-2650Lv2 10c 70w 1600 13788 (1051)<br>
 FASTER (Many Fastest): Dual E5-2650v2 8c 95w 1866 18814 (1686)<br>
