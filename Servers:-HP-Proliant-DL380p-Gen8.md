@@ -32,7 +32,7 @@ This server (the DL380p g8) has:
 - 2 PCI risers each supporting (2x1? + 1x8?) PCI-E
 - 4 GB eth ports
 - ILO 4
-The 128GB LRDIMMs are 10X the price of 64GB, so my max is 1.5TB @ ~$1K.
+The 64GB LRDIMMs are 10X the price of 32GB, so my max is 1.5TB @ ~$10K.  Or .75TB @ $1K (prepandemic - $2K 2020 pricing).<br>
 
 ## The Bads
 #### Noise
