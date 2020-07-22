@@ -13,6 +13,8 @@ Because they're loud AF.
 Here we are.
 
 ### The Goods
+Based on [[Ivy Bridge|Servers: Ivy Bridge]].
+
 This server (the DL380p g8) has:
 - 2 LGA-2011 sockets supporting any E5-26XXv2 CPU
 - 24 DDR3 slots supporting up to 3TB LRDIMMs
