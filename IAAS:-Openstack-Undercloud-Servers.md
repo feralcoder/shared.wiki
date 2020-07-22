@@ -7,11 +7,11 @@ I'm using a ~~[[Supermicro X9DRx-xx|Servers: Supermicro X9DRx-xx]]~~ to get by. 
 - Reliability: short term need
 - IPMI problems: undercloud doesn't need management
 - Limited Network / Cards: undercloud needs are minimal
-- Memory problems: already provisioned, limited need
+- Memory problems: I own mobo and sticks, already proven
 
 The first solution ([[HP Elitedesk 800 G3]]) was insufficient - I started getting corruption, most likely due to memory, but possibly disk.  Supermicro has ECC RAM, solving the first possibility.  A Proliant server solves both.
 
-# BEST - [[HP Proliant DL380p G8]]
+# Long Term Fix - [[HP Proliant DL380p G8]]
 ECC RAM plus hardware RAID1 should settle this reliability problem.
 
 # WRONG - EARLY ASSUMPTIONS FOLLOW
