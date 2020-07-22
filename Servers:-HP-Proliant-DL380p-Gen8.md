@@ -1,24 +1,26 @@
-### PUBLIC LINKS
+#### PUBLIC LINKS
 [[feralcoder Shared Top Level|Home]]<br>
 [[feralcoder IT|IT]]<br>
 [[Infrastructure as a Service]]<br>
 
-### PRIVATE LINKS
+#### PRIVATE LINKS
 [[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
 [[(private) Top Level Wiki|https://github.com/feralcoder/workstation/wiki]]<br>
 [[(private) Feralcoder IAAS|https://github.com/feralcoder/workstation/wiki/feralcoder-IAAS]]<br>
 
+### I Avoided Servers At Home
+Because they're loud AF.
 
+
+
+
+### But
+Here we are.
 
 ### Where Used
 [[IAAS: Openstack Undercloud Servers]]<br>
 [[IAAS: Openstack Overcloud Servers]]
 
-### I Avoided Servers At Home
-Because they're loud AF.
-
-### But
-Here we are.
 
 ### The Goods
 Based on [[Ivy Bridge|Servers: Ivy Bridge]].
