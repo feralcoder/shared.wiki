@@ -5,7 +5,7 @@ One level up: [[Infrastructure as a Service]]
 [[IAAS: Openstack Undercloud Servers]]<br>
 [[IAAS: Openstack Overcloud Servers]]<br>
 [[Servers: HP Proliant DL380p Gen8]]<br>
-~~[[Servers: Supermicro X9DRx-xx]]~~<br>
+~~[[Servers: Supermicro X9DRx-xx]]~~ (hack boxes, not approved for infrastructure)<br>
 
 # WHY IVY BRIDGE
 - Intel 'made a mistake' with Ivy Bridge and gave away too many cores for too cheap, in low-end models.
