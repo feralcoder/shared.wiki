@@ -18,7 +18,7 @@ A Proliant server solves all problems, at the cost of noise.
 ECC RAM plus hardware RAID1 should settle this reliability problem.  Based on [[Ivy Bridge|Servers: Ivy Bridge]].
 
 ## Wrong 'Server' - [[HP Elitedesk 800 G3|Servers: HP Elitedesk 800 G3]]
-The controllers have relaxed requirements from the [[IAAS: Openstack Pool Servers]].  They don't need the same level of OOB management, and they don't need nearly as many cores or as much RAM.
+The controllers have relaxed requirements from the [[IAAS: Openstack Overcloud Servers]].  They don't need the same level of OOB management, and they don't need nearly as many cores or as much RAM.  But the reliability difference has been a major issue, and the management, too.
 
 As such, I've spec'd HP Elitedesk 800 G3 for this task, for these reasons:
 - Designed for low power, based on Kaby Lake
