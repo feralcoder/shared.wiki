@@ -3,7 +3,7 @@ One level up: [[Infrastructure as a Service]]
 
 # Where Used
 [[Servers: HP Proliant DL380p Gen8]]<br>
-[[Servers: Supermicro X9DRXX]]
+~~[[Supermicro X9DRx-xx|Servers: Supermicro X9DRx-xx]]~~<br>
 [[IAAS: Openstack Undercloud Servers]]<br>
 [[IAAS: Openstack Overcloud Servers]]
 
