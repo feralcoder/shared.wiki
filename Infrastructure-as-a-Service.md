@@ -1,5 +1,13 @@
-Top Level Public Wiki: [[feralcoder shared|Home]]<br>
-One Level Up: [[Feralcoder IT|IT]]<br>
+## LINKS
+#### PUBLIC
+[[feralcoder Shared Top Level|Home]]<br>
+[[feralcoder IT|IT]]<br>
+
+#### PRIVATE
+[[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
+[[(private) Top Level Wiki|https://github.com/feralcoder/workstation/wiki]]<br>
+[[(private) Feralcoder IAAS|https://github.com/feralcoder/workstation/wiki/feralcoder-IAAS]]<br>
+
 
 ### IAAS Mission / Requirements
 Design a generally useful DIY reference architecture which is suitable to any environment.  To do this it must be:
