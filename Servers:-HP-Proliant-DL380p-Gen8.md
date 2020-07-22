@@ -46,7 +46,7 @@ The front drive bays, by default, require HP SAS drives - small and expensive.  
 We already have:
 - sealed cabinets (to develop pressure and vacuum)
 - front fans and filters on the cabinets
-- rear exhaust barrel fan on exhaust vent
+- rear exhaust barrel fan on cabinet exhaust vent
 - 90F cabinet temp trigger to max exhaust pressure and alarm
 
 These make a big difference, but not enough.  More options I'm exploring include:
