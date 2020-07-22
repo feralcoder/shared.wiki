@@ -1,6 +1,5 @@
 ### LINKS
 [[top level wiki|Home]]<br>
-[[feralcoder IAAS]]<br>
 [[Infrastructure as a Service]]<br>
 [[OpenStack On OpenStack]]<br>
 
