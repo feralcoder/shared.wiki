@@ -12,7 +12,7 @@
 
 
 ## Background
-#### I Avoided Servers At Home
+#### I Avoided Enterprise Servers At Home
 Because they're loud AF.
 
 #### But
