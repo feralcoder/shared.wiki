@@ -1,7 +1,7 @@
 Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 One Level Up: [[Feralcoder IT|IT]]<br>
 
-### MISSION / REQUIREMENTS
+### IAAS Mission / Requirements
 Design a generally useful DIY reference architecture which is suitable to any environment.  To do this it must be:
 - Enterprise-grade hardware WRT containerization, virtualization, and OOB support;
 - Silent without much extra modification;
@@ -13,7 +13,7 @@ Implicit in "generally useful" is "to anybody".  This build should sit in the sw
 Also to be "generally useful" the server units must be ready to be reliable stand-alone storage units.  A reach goal is to build ZFS hosts from IAAS to inter-operate arrays from FreeNAS.
 
 
-### DESIGN DECISIONS
+### Design Decisions
 
 #### Microarchitecture
 I chose Ivy Bridge because that was one of the last chip lines from Intel which offered very core-dense configurations in "lower-end" server CPUS - dual socket configurations.
@@ -28,7 +28,7 @@ I'm using Stein which seems to have most mature OOO offering.<br>
 [[Openstack Undercloud (under construction)|IAAS: Openstack Undercloud Servers]] - Lower reliability and management requirements. EDIT: Nope.<br>
 [[Openstack Overcloud (under construction)|IAAS: Openstack Overcloud Servers]] - The Full Monty.
 
-### PHYSICAL
+### Physical
 [[Cooling|Servers: Cooling]]<br>
 [[Mini Cabinets|Servers: Mini Cabinets]]<br>
 [[Storage Chassis|Servers: External Storage Chassis]]<br>
