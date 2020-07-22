@@ -1,7 +1,6 @@
 ### LINKS
 [[top level wiki|Home]]<br>
 [[Infrastructure as a Service]]<br>
-[[OpenStack On OpenStack]]<br>
 
 
 [[IAAS: Openstack Overcloud Servers]]
