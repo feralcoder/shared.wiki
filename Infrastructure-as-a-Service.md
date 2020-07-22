@@ -25,7 +25,7 @@ I'm using Stein which seems to have most mature OOO offering.<br>
 [[IAAS: Openstack Stein]]<br>
 
 #### Server Platform
-[[Openstack Undercloud (under construction)|IAAS: Openstack Undercloud Servers]] - Undercloud and non-pool hosts - lower power / reliability / management requirements.<br>
+[[Openstack Undercloud (under construction)|IAAS: Openstack Undercloud Servers]] - Lower reliability and management requirements. EDIT: Nope.<br>
 [[Openstack Overcloud (under construction)|IAAS: Openstack Overcloud Servers]] - The Full Monty.
 
 ### PHYSICAL
