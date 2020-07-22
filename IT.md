@@ -1,4 +1,13 @@
-Top Level Public Wiki: [[feralcoder shared|Home]]
+## LINKS
+#### PUBLIC
+[[feralcoder Shared Top Level|Home]]<br>
+
+#### PRIVATE
+[[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
+[[(private) Top Level Wiki|https://github.com/feralcoder/workstation/wiki]]<br>
+[[(private) Feralcoder IAAS|https://github.com/feralcoder/workstation/wiki/feralcoder-IAAS]]<br>
+
+
 
 ## [[Infrastructure as a Service]]
 Spoiler alert: I went with Openstack-On-Openstack, Stein release.  Resource pools on HP ProLiant.Yeah.  Went there, hardcore.  Undercloud on HP EliteDesk, because much lower performance / control requirements.  HP.
