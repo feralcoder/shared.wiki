@@ -2,7 +2,19 @@ Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 One Level Up: [[Infrastructure as a Service]]<br>
 [[IAAS: Openstack Pool Servers]]
 
-# Controller Hardware
+# Temporary Solution
+I'm using a SuperMicro to get by.  These servers are abominable but, their shortcomings don't matter here:
+- Reliability: short term need
+- IPMI problems: undercloud doesn't need management
+- Limited Network / Cards: undercloud needs are minimal
+- Memory problems: already provisioned, limited need
+
+The first solution ([[HP Elitedesk 800 G3]]) was insufficient - I started getting corruption, most likely due to memory, but possibly disk.  Supermicro has ECC RAM, solving the first possibility.  A Proliant server solves both.
+
+# BEST - [[HP Proliant DL380p G8]]
+ECC RAM plus hardware RAID1 should settle this reliability problem.
+
+# WRONG - EARLY ASSUMPTIONS FOLLOW
 The controllers have relaxed requirements from the [[IAAS: Openstack Pool Servers]].  They don't need the same level of OOB management, and they don't need nearly as many cores or as much RAM.
 
 As such, I've spec'd HP Elitedesk 800 G3 for this task, for these reasons:
