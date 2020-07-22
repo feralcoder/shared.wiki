@@ -33,8 +33,8 @@ This server (the DL380p g8) has:
 - 4 GB eth ports
 - ILO 4
 
-The 64GB LRDIMMs are 10X the price of 32GB, so my max is 1.5TB @ ~$10K.<br>
-Or 3/4TB @ $1K (prepandemic - $2K 2020 pricing).<br>
+The 64GB LRDIMMs are 10X the price of 32GB, so my max is 3/4TB @ $1K.<br>
+$2K in 2020<br>
 
 ## The Bads
 #### Noise
