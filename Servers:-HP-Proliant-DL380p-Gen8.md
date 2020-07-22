@@ -40,7 +40,17 @@ Yes they're loud.  But they're also quiet, as far as datacenter servers go.  Sti
 The front drive bays, by default, require HP SAS drives - small and expensive.  If we use cheaper options, the fans go to max and scream.  We can add external array storage via HBA-mode perc H310 cards.  This is tested, and required for any large storage expansion.
 
 #### Assisted Cooling Required
-If I have to quiet these down more, I can run them open-case with my modified narrow-ILM CPU coolers.  The server racks they live in will have forced air in the front and sealed air tunnels around the servers.  I should be able to remove the stock hot-swap fans which can make so much noise.  Add a fiberglass air shroud for fun and learning.
+We already have:
+- sealed cabinets (to develop pressure and vacuum)
+- front fans and filters on the cabinets
+- rear exhaust barrel fan on exhaust vent
+- 90F cabinet temp trigger to max exhaust pressure and alarm
+
+These make a big difference, but not enough.  More options I'm exploring include:
+- sealing air flow around servers within cabinet (required)
+- sound-deadening screens
+
+If I have to quiet these servers more, I can run them open-case with my modified narrow-ILM CPU coolers.  I should then be able to remove the stock hot-swap fans which can make so much noise.  Add a fiberglass air shroud for fun, learning, and efficiency.
 
 
 ## Resources
