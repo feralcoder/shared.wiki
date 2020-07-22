@@ -8,21 +8,21 @@
 [[(private) Top Level Wiki|https://github.com/feralcoder/workstation/wiki]]<br>
 [[(private) Feralcoder IAAS|https://github.com/feralcoder/workstation/wiki/feralcoder-IAAS]]<br>
 
-### I Avoided Servers At Home
+## I Avoided Servers At Home
 Because they're loud AF.
 
 
 
 
-### But
+## But
 Here we are.
 
-### Where Used
+## Where Used
 [[IAAS: Openstack Undercloud Servers]]<br>
 [[IAAS: Openstack Overcloud Servers]]
 
 
-### The Goods
+## The Goods
 Based on [[Ivy Bridge|Servers: Ivy Bridge]].
 
 This server (the DL380p g8) has:
@@ -33,15 +33,19 @@ This server (the DL380p g8) has:
 - ILO 4
 The 128GB LRDIMMs are 10X the price of 64GB, so my max is 1.5TB @ ~$1K.
 
-### Resources
+## The Bads
+#### Noise
+Yes they're loud.  But they're also quiet, as far as datacenter servers go.  Still not quiet enough.
+
+The front drive bays, by default, require HP SAS drives - small and expensive.  If we use cheaper options, the fans go to max and scream.  We can add external array storage via HBA-mode perc H310 cards.  This is tested, and required for any large storage expansion.
+
+#### Assisted Cooling Required
+If I have to quiet these down more, I can run them open-case with my modified narrow-ILM CPU coolers.  The server racks they live in will have forced air in the front and sealed air tunnels around the servers.  I should be able to remove the stock hot-swap fans which can make so much noise.  Add a fiberglass air shroud for fun and learning.
+
+
+## Resources
 Software Downloads:<br>
 https://support.hpe.com/hpesc/public/km/product/5194969/Product?cc=us&lang=en#t=DriversandSoftware&sort=relevancy&layout=table&numberOfResults=25
-
-### Noise
-Yes they're loud.  But they're also quiet.  When I run lowest-CPU power and no drives, these are quiet enough for a closet in a home office.  This configuration is consistent with my reach goal to standardize external SAS connectivity - I'm ready for this now with perc h310 SAS controllers flashed into HBA mode.
-
-#### DIY Mod Cooling
-If I have to quiet these down more, I can run them open-case with my modified narrow-ILM CPU coolers.  The server racks they live in will have forced air in the front and sealed air tunnels around the servers.  I should be able to remove the stock hot-swap fans which can make so much noise.  Add a fiberglass air shroud for fun and learning.
 
 
 ### DOCS
