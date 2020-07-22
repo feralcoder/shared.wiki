@@ -25,4 +25,5 @@ I'm also working on standardizing a silent storage server build for the cabinets
 I believe this can be done with my current hardware, once the OS cluster is operating.
 
 ## [[Servers: Cooling]]
-yyy
+I've been forced to use enterprise servers (XXXXXX).<br>
+I need to really work to move heat out of that system, because those 2u fans are screamers.
