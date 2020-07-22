@@ -4,14 +4,9 @@ Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 [[Infrastructure as a Service]]<br>
 
 ### PRIVATE LINKS
+[[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
 [[Top Level Private Wiki|https://github.com/feralcoder/workstation/wiki]]<br>
 [[Private Feralcoder IAAS|https://github.com/feralcoder/workstation/wiki/feralcoder-IAAS]]<br>
-
-### WHERE USED
-[[OpenStack On OpenStack]]<br>
-[[IAAS: Openstack Overcloud Servers]]<br>
-[[IAAS: Openstack UnderCloud Servers]]
-
 
 
 
