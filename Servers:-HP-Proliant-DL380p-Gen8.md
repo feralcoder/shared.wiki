@@ -20,7 +20,8 @@ Here we are.
 
 ## Where Used
 [[IAAS: Openstack Undercloud Servers]]<br>
-[[IAAS: Openstack Overcloud Servers]]
+[[IAAS: Openstack Overcloud Servers]]<br>
+[[Servers: External Storage Chassis]] - Gut the insides, keep the drive backplane, add more drive cages?<br>
 
 
 ## The Goods
