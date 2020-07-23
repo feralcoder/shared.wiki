@@ -1,5 +1,18 @@
-Top Level Public Wiki: [[feralcoder shared|Home]]<br>
-Top level for IAAS, networking, compute, and storage hardware [[Feralcoder IT|IT]]<br>
+## Links
+#### Public
+[[feralcoder Shared Top Level|Home]]<br>
+[[feralcoder IT|IT]]<br>
+[[Infrastructure as a Service]]<br>
+
+#### Private
+[[(private) Top Level Wiki|https://github.com/feralcoder/workstation/wiki]]<br>
+[[(private) Feralcoder IAAS|https://github.com/feralcoder/workstation/wiki/feralcoder-IAAS]]<br>
+
+## Related
+[[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
+[[IAAS: Openstack Undercloud Servers]]<br>
+[[IAAS: Openstack Overcloud Servers]]
+
 
 ### Cabinets Required
 Now that we're committed to datacenter servers, the only way to do this is with mini cabinets.  It brings many advantages, but has a setup hump...<br>
