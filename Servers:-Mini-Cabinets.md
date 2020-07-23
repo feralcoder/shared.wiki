@@ -41,7 +41,7 @@ All venting on the cabinets is sealed, save for the bottom rear exit in the bott
 
 
 
-## NETWORK
+## Network
 So many BCD's are brought to rack ATM, I need real switching.
 
 ## Jerky Drying Rack
