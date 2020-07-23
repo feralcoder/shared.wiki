@@ -15,4 +15,4 @@ These come in 2 flavors:
 ## TASKING
 Again, 2 potential tasks:
 * Host ZFS arrays, attached to a [[ZFS server|Servers: Storage]] (these exist now)
-* Host disks attached to [[Openstack Pool Servers (under construction)|IAAS: Openstack Pool Servers]]
+* Host disks attached to [[IAAS: Openstack Overcloud Servers]] or [[IAAS: Openstack Undercloud Servers]]
