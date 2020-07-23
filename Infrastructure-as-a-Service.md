@@ -31,7 +31,7 @@ I chose Ivy Bridge because that was one of the last chip lines from Intel which 
 
 #### Server Platform
 [[Openstack Overcloud|IAAS: Openstack Overcloud Servers]] - The Full Monty.<br>
-[[Openstack Undercloud|IAAS: Openstack Undercloud Servers]] - Lower reliability and management requirements?  Haha, no, Monty this.<br>
+[[Openstack Undercloud|IAAS: Openstack Undercloud Servers]] - Lower reliability and management requirements?  Haha, no, Monty this, too.<br>
 
 
 ### Physical
