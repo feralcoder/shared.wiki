@@ -4,7 +4,6 @@
 [[feralcoder IT|IT]]<br>
 
 #### Private
-[[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
 [[(private) Top Level Wiki|https://github.com/feralcoder/workstation/wiki]]<br>
 [[(private) Feralcoder IAAS|https://github.com/feralcoder/workstation/wiki/feralcoder-IAAS]]<br>
 
@@ -24,10 +23,10 @@ Also to be "generally useful" the server units must be ready to be reliable stan
 ### Design Decisions
 #### Openstack On Openstack
 I'm using Stein which seems to have most mature OOO offering.  I've already specifically tried and given up on MAAS and especially Ubuntu.<br>
+[[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
 
 #### Microarchitecture
-I chose Ivy Bridge because that was one of the last chip lines from Intel which offered very core-dense configurations in "lower-end" server CPUS - dual socket configurations.
-
+I chose Ivy Bridge because that was one of the last chip lines from Intel which offered very core-dense configurations in "lower-end" server CPUS - dual socket configurations.<br>
 [[Ivy Bridge|Servers: Ivy Bridge]] - So much cores!<br>
 
 #### Server Platform
