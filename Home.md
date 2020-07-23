@@ -4,7 +4,7 @@ Oh, wow.  A wiki.
 Collection of resources for my racism-smashing friends.
 
 ## [[The Shop|Shop]]
-[Car Work]]<br>
+[[Car Work]]<br>
 [[Wood Shop]] (under construction)<br>
 [[Sewing]]<br>
 
