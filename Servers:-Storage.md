@@ -11,8 +11,8 @@
 
 ## Principles
 
-#### PERSONAL, NOT INFRA
-I can afford to lose all of my other "infrastructure" systems (looking at you [[IAAS: Openstack Overcloud Servers]]), I cannot afford to lose this storage.
+#### Personal, Not Infrastructure
+That is, irreplaceable, not disposable.  I can afford to lose all of my other "infrastructure" systems (looking at you [[IAAS: Openstack Overcloud Servers]]), I cannot afford to lose this storage.
 
 While this storage might be exposed to my IAAS services, there should be no dependency in either direction.
 
