@@ -1,8 +1,8 @@
 ## Links
-#### PUBLIC
+#### Public
 [[feralcoder Shared Top Level|Home]]<br>
 
-#### PRIVATE
+#### Private
 [[(private) Top Level Wiki|https://github.com/feralcoder/workstation/wiki]]<br>
 
 
