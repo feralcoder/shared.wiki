@@ -17,14 +17,7 @@
 ~~[[HP Elitedesk 800 G3|Servers: HP Elitedesk 800 G3]]~~ - Corruption.  I need ECC, hardware RAID.<br>
 [[HP Proliant DL380p Gen8|Servers: HP Proliant DL380p Gen8]] - Like a bull that's also really good at ballet.<br>
 
-## Storage
-Only HP drives will be attached to the Proliants' i420 controllers, in the interest of quietude.  These will be kept to a minimum, in the interest of power.
-
-Each server has a SAS controller on the PCI-E riser a perc H310 crossflashed into HBA mode.<br>
-[[Servers: External Storage Chassis]] - These might also be Proliant chassis.  All hail HP.<br>
-
-# Server Platforms
-## Temporary Server - ~~[[Supermicro X9DRx-xx|Servers: Supermicro X9DRx-xx]]~~
+### Temporary Server - ~~[[Supermicro X9DRx-xx|Servers: Supermicro X9DRx-xx]]~~
 I'm using an abominable SuperMicro to get by.  The shortcomings don't matter in this moment:
 - Reliability: short term need
 - IPMI problems: undercloud doesn't need management
@@ -35,10 +28,10 @@ The first solution ([[HP Elitedesk 800 G3|Servers: HP Elitedesk 800 G3]]) was in
 
 A Proliant server solves all problems, at the cost of noise.
 
-## Future Correct Hardware- [[HP Proliant DL380p G8|Servers: HP Proliant DL380p Gen8]]
+### Future Correct Hardware- [[HP Proliant DL380p G8|Servers: HP Proliant DL380p Gen8]]
 ECC RAM plus hardware RAID1 should settle this reliability problem.  Based on [[Ivy Bridge|Servers: Ivy Bridge]].
 
-## Wrong 'Server' - [[HP Elitedesk 800 G3|Servers: HP Elitedesk 800 G3]]
+### Wrong 'Server' - [[HP Elitedesk 800 G3|Servers: HP Elitedesk 800 G3]]
 The controllers have relaxed requirements from the [[IAAS: Openstack Overcloud Servers]].  They don't need the same level of OOB management, and they don't need nearly as many cores or as much RAM.  But the reliability difference has been a major issue, and the management, too.
 
 As such, I've spec'd HP Elitedesk 800 G3 for this task, for these reasons:
@@ -54,3 +47,12 @@ Other details:
 
 CPU Options:
 - i5-7500T: 35W TDP
+
+
+## Storage
+Only HP drives will be attached to the Proliants' i420 controllers, in the interest of quietude.  These will be kept to a minimum, in the interest of power.
+
+Each server has a SAS controller on the PCI-E riser a perc H310 crossflashed into HBA mode.<br>
+[[Servers: External Storage Chassis]] - These might also be Proliant chassis.  All hail HP.<br>
+
+# Server Platforms
