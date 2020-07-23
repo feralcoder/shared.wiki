@@ -1,4 +1,24 @@
-Top Level Public Wiki: [[feralcoder shared|Home]]<br>
+## Links
+#### Public
+[[feralcoder Shared Top Level|Home]]<br>
+[[feralcoder IT|IT]]<br>
+[[Infrastructure as a Service]]<br>
+
+#### Private
+[[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
+[[(private) Top Level Wiki|https://github.com/feralcoder/workstation/wiki]]<br>
+[[(private) Feralcoder IAAS|https://github.com/feralcoder/workstation/wiki/feralcoder-IAAS]]<br>
+
+## Related
+[[IAAS: Openstack Overcloud Servers]]
+
+
+## Server Platform
+[[HP Z600|Servers: HP Z600]] - The old pro.  ECC, great case, can be quieted.<br>
+~~[[Supermicro X9DRx-xx|Servers: Supermicro X9DRx-xx]]~~ - A beefy, fragile workaround.<br>
+[[HP Proliant DL380p Gen8|Servers: HP Proliant DL380p Gen8]] - But for real, yo.<br>
+
+
 
 ### PERSONAL, NOT INFRA
 I can afford to lose all of my other "infrastructure" systems (looking at you [[IAAS: Openstack Pool Servers]]), I cannot afford to lose this storage.
