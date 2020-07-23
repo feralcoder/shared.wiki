@@ -41,14 +41,9 @@ All venting on the cabinets is sealed, save for the bottom rear exit in the bott
 
 
 
-#### NETWORK
-Deliver 3 physical BCD's to the racks:
-- IPMI - 192.168.1.X / 24 - orange
-- IAAS - 192.168.127.X / 24 - yellow
-- Services - 10.X.X.X / 8 - white (VLANS)
-No need for managed switches yet, personally...
+## NETWORK
+So many BCD's are brought to rack ATM, I need real switching.
 
-
-### JERKY DRYING RACK
+## Jerky Drying Rack
 Warmed, filtered air.  A hundred fans.  What technology wants is sometimes very clear.
 
