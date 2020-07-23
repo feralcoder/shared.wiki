@@ -31,7 +31,7 @@ I only build on ECC-RAM-based systems.
 [[HP Proliant DL380p Gen8|Servers: HP Proliant DL380p Gen8]] - But for real, yo.<br>
 
 
-#### [[External Storage Chassis (under construction)|Servers: External Storage Chassis]]
+#### [[External Storage Chassis|Servers: External Storage Chassis]]
 I keep my server heads light, with only a perc controller to support externally attached drives.  I could put internal drives into these servers, but by keeping heat and power to a minimum I can drive down noise on the proprietary HP fans.  Additionally, it's easier to use front fans and filters if there are no internal disks to maintain.
 
 ## Instances
