@@ -1,3 +1,19 @@
+## Links
+#### Public
+[[feralcoder Shared Top Level|Home]]<br>
+[[feralcoder IT|IT]]<br>
+[[Infrastructure as a Service]]<br>
+
+#### Private
+[[(private) Top Level Wiki|https://github.com/feralcoder/workstation/wiki]]<br>
+[[(private) Feralcoder IAAS|https://github.com/feralcoder/workstation/wiki/feralcoder-IAAS]]<br>
+
+## Related
+[[IAAS: Openstack Undercloud Servers]]<br>
+[[IAAS: Openstack Overcloud Servers]]<br>
+[[Servers: Mini Cabinets]]<br>
+
+
 ### IMPORTANCE 
 Some of my servers are loud by nature.  All of them can be loud under load.   Anything I can do to increase efficiency goes a long way toward keeping them quiet.
 
