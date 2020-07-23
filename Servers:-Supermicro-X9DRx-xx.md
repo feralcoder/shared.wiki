@@ -1,5 +1,28 @@
-Top Level Public Wiki: [[feralcoder shared|Home]]<br>
-One Level Up: [[Infrastructure as a Service]]<br>
+## Links
+#### Public
+[[feralcoder Shared Top Level|Home]]<br>
+[[feralcoder IT|IT]]<br>
+[[Infrastructure as a Service]]<br>
+
+#### Private
+[[(private) Top Level Wiki|https://github.com/feralcoder/workstation/wiki]]<br>
+[[(private) Feralcoder IAAS|https://github.com/feralcoder/workstation/wiki/feralcoder-IAAS]]<br>
+[[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
+
+
+
+## Background
+#### I Avoided Enterprise Servers At Home
+Because they're loud AF.
+
+#### But
+Here we are.
+
+## Where Used
+~~[[IAAS: Openstack Undercloud Servers]]~~<br>
+~~[[IAAS: Openstack Overcloud Servers]]~~<br>
+[[Servers: Storage Servers]] - Hand-built utility boxes.<br>
+
 
 [[IAAS: Openstack Overcloud Servers]]<br>
 [[IAAS: Openstack Undercloud Servers]]
