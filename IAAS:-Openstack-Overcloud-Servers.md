@@ -20,7 +20,8 @@
 ## Storage
 Only HP drives will be attached to the Proliants' i420 controllers, in the interest of quietude.  These will be kept to a minimum, in the interest of power.
 
-Each server has a SAS controller on the PCI-E riser a perc H310 crossflashed into HBA mode.
+Each server has a SAS controller on the PCI-E riser a perc H310 crossflashed into HBA mode.<br>
+[[Servers: External Storage Chassis]] - These might also be Proliant chassis.  All hail HP.<br>
 
 All non-HP drive storage is externally enclosed and powered.<br>
 Each enclosure has, at least, one of the following SAS expanders:
