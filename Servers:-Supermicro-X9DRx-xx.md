@@ -23,10 +23,6 @@ Here we are.
 ~~[[IAAS: Openstack Overcloud Servers]]~~<br>
 [[ZFS Servers|Servers: Storage]] - Hand-built utility boxes.<br>
 
-
-[[IAAS: Openstack Overcloud Servers]]<br>
-[[IAAS: Openstack Undercloud Servers]]
-
 ## SuperMicro: Big Mistake
 I chose poorly to start, with the SuperMicro X9DRx-xx line of boards.  The specs are great, when they work they're great, but here is why I will never use SuperMicro again:<br>
 - Fragile hardware.  More fragile than any home PC board. Believe.<br>
