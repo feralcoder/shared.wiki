@@ -9,8 +9,9 @@
 
 ## HARDWARE
 These come in 2 flavors:
-* Improvised standalone cases, with DELL / Chenbro expanders (these exist now)
+* Improvised standalone cases, with DELL / IBM / Chenbro expanders (these exist now)
 * Rack-mounted (no viable build ATM)
+
 
 ## TASKING
 Again, 2 potential tasks:
