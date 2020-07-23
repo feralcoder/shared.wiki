@@ -31,9 +31,7 @@ I built custom coolers for the Supermicro motherboard, which uses a DC ILM, for 
 My subsequent pivot to [[HP DL380p's|Servers: HP Proliant DL380p Gen8]] precludes use of these silent coolers, at least without modification of the HP cases.
 
 ### OPENSTACK COOLING ISSUES
-The [[Xeons|Servers: Ivy Bridge]] in the [[Openstack pool servers (under construction)|IAAS: Openstack Pool Servers]], by my selection, are all between 65W and 90W.  I currently run them in [[HP ProLiant DL380p's|Servers: HP ProLiant DL380p Gen8]], with stock cooling.  From the factory with 2x95W CPUs installed, it is very loud on boot, and then reasonably quiet once idling in the OS, but far from silent.  Of course cooling is 100% adequate.
-
-My hope is that I can engineer the cooling in their cabinets so that their own chassis fans can be removed.  This might involve a custom cover shroud to accommodate my silent CPU coolers, described above.  I believe this would requires disabling all graceful heat recoveries related to fan detection, leaving only abrupt over-temp shutdown.  It would be SI. LENT.  It might not be made reliable enough...
+The [[Xeons|Servers: Ivy Bridge]] in the Openstack servers are all between 65W and 90W.  I currently run them in [[HP ProLiant DL380p's|Servers: HP ProLiant DL380p Gen8]], with stock cooling.  From the factory with 2x95W CPUs installed, it is very loud on boot, and then reasonably quiet once idling in the OS, but far from silent.  Of course cooling is 100% adequate.
 
 
 ### CABINET AS CASE
