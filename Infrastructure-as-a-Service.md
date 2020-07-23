@@ -7,6 +7,12 @@
 [[(private) Top Level Wiki|https://github.com/feralcoder/workstation/wiki]]<br>
 [[(private) Feralcoder IAAS|https://github.com/feralcoder/workstation/wiki/feralcoder-IAAS]]<br>
 
+### Two Meanings
+IAAS refers to: 
+- My "cloud" resource pool (openstack on openstack)
+- My storage and network systems.
+
+This doc assumes the former.
 
 ### IAAS Mission / Requirements
 Design a generally useful DIY reference architecture which is suitable to any environment.  To do this it must be:
