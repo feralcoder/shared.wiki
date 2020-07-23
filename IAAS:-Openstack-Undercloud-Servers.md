@@ -1,9 +1,27 @@
-### LINKS
-[[top level wiki|Home]]<br>
+## Links
+#### Public
+[[feralcoder Shared Top Level|Home]]<br>
+[[feralcoder IT|IT]]<br>
 [[Infrastructure as a Service]]<br>
 
+#### Private
+[[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
+[[(private) Top Level Wiki|https://github.com/feralcoder/workstation/wiki]]<br>
+[[(private) Feralcoder IAAS|https://github.com/feralcoder/workstation/wiki/feralcoder-IAAS]]<br>
 
+## Related
 [[IAAS: Openstack Overcloud Servers]]
+
+
+## Server Platform
+~~[[HP Elitedesk 800 G3|Servers: HP Elitedesk 800 G3]]~~ - Corruption.  I need ECC, hardware RAID.<br>
+[[HP Proliant DL380p Gen8|Servers: HP Proliant DL380p Gen8]] - Like a bull that's also really good at ballet.<br>
+
+## Storage
+Only HP drives will be attached to the Proliants' i420 controllers, in the interest of quietude.  These will be kept to a minimum, in the interest of power.
+
+Each server has a SAS controller on the PCI-E riser a perc H310 crossflashed into HBA mode.<br>
+[[Servers: External Storage Chassis]] - These might also be Proliant chassis.  All hail HP.<br>
 
 # Server Platforms
 ## Temporary Server - ~~[[Supermicro X9DRx-xx|Servers: Supermicro X9DRx-xx]]~~
