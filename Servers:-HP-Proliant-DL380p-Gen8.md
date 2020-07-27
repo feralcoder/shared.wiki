@@ -57,15 +57,16 @@ If I have to quiet these servers more, I can run them open-case with my modified
 
 
 ## Resources
-Software Downloads:<br>
+
+#### Software Downloads:<br>
 https://support.hpe.com/hpesc/public/km/product/5194969/Product?cc=us&lang=en#t=DriversandSoftware&sort=relevancy&layout=table&numberOfResults=25
 
 
-#### DOCS
+#### Docs
 Maintenance and Service Guide:<br>
 http://h20628.www2.hp.com/km-ext/kmcsdirect/emr_na-c03254241-11.pdf
 
-#### ILO ADVANCED
+#### ILO Advanced
 Get a trial license, if needed:<br>
 https://www.hpe.com/us/en/resources/integrated-systems/ilo-advanced-trial.html?parentPage=/us/en/products/servers/integrated-lights-out-ilo<br>
 3N7NH- RLQYR- N95JD- WPVJH- HMLYW
