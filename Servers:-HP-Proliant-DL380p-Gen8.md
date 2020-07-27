@@ -74,3 +74,10 @@ https://www.hpe.com/us/en/resources/integrated-systems/ilo-advanced-trial.html?p
 ### Server Upgrade for E5-2XXXv2 CPUs
 https://support.hpe.com/hpesc/public/docDisplay?docId=c03911173<br>
 https://downloads.hpe.com/pub/softlib2/software1/cd/p355461430/v96920/hp-ivb_update-1.80-2.iso
+
+### HPE Smart Storage Administrator
+Required for any real storage management, including selection of boot priority.<br>
+Download: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_024fe3a9a125415c80dc674685<br>
+User Guide: https://support.hpe.com/hpesc/public/docDisplay?docId=c03909334<br>
+Download, unzip, and host the iso somewhere, like maybe:<br>
+http://192.168.1.82:8080/share/ssaoffline-3.10-3.0-x86_signed/ssaoffline-3.10-3.0.iso<br>
