@@ -62,20 +62,20 @@ Software Downloads:<br>
 https://support.hpe.com/hpesc/public/km/product/5194969/Product?cc=us&lang=en#t=DriversandSoftware&sort=relevancy&layout=table&numberOfResults=25
 
 
-### DOCS
+#### DOCS
 Maintenance and Service Guide:<br>
 http://h20628.www2.hp.com/km-ext/kmcsdirect/emr_na-c03254241-11.pdf
 
-### ILO ADVANCED
+#### ILO ADVANCED
 Get a trial license, if needed:<br>
 https://www.hpe.com/us/en/resources/integrated-systems/ilo-advanced-trial.html?parentPage=/us/en/products/servers/integrated-lights-out-ilo<br>
 3N7NH- RLQYR- N95JD- WPVJH- HMLYW
 
-### Server Upgrade for E5-2XXXv2 CPUs
+#### Server Upgrade for E5-2XXXv2 CPUs
 https://support.hpe.com/hpesc/public/docDisplay?docId=c03911173<br>
 https://downloads.hpe.com/pub/softlib2/software1/cd/p355461430/v96920/hp-ivb_update-1.80-2.iso
 
-### HPE Smart Storage Administrator
+#### HPE Smart Storage Administrator
 Required for any real storage management, including selection of boot priority.
 
 Download: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_024fe3a9a125415c80dc674685<br>
