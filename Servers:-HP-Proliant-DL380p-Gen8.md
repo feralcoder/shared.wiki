@@ -47,6 +47,16 @@ This server (the DL380p g8) has:
 - 4x GB eth OR 2x 10GB eth
 - ILO 4
 
+Memory pricing is surprisingly dynamic:
+- In 2018 the 128GB sticks were 10x the price of 64GB
+- Since then the top end has dropped faster than the bottom: Demand drop for the highest-density options.
+- In 2020, after Covid-19 all used prices jumped, but much more in the mid-sized sticks: Demand surge for the cheapest options.
+
+2020 Prices:
+- 128GB: $370
+- 64GB: $110
+- 32GB: $45
+
 The 64GB LRDIMMs are 10X the price of 32GB, so my practical max is 768GB @ $1K in 2019, or $2K in 2020.<br>
 
 ## The Bads
