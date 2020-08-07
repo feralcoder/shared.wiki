@@ -22,7 +22,6 @@ Each is standardized to:
 The new guy.<br>
 CPUs: XXX<br>
 Drives: SFF x8<br>
-UPDATED: ILO4, p420i, <br>
 Nets: 531FLR-T: 2x 10Gb QLogic 57810S (Broadcom Limited NetXtreme II BCM57810)<br>
 
 
