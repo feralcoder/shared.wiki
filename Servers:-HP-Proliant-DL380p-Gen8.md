@@ -77,7 +77,7 @@ Memory pricing is surprisingly dynamic and responsive to uncertainty about our s
 - 64GB: $110
 - 32GB: $45
 
-24-Stick MaxOut Cost:
+2020 24-Stick MaxOut Cost:
 - 3TB: $8880
 - 1.5TB: $2640
 - .75TB: $1080
