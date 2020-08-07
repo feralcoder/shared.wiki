@@ -25,7 +25,6 @@ Here we are.
 
 ## Management
 [[Servers: HP Proliant DL380p Gen8 Management]]<br>
-Product Family Overview: https://support.hpe.com/hpesc/public/docDisplay?docId=emr_na-c03793258<br>
 Product Overview: https://support.hpe.com/hpesc/public/docDisplay?docId=emr_na-c03235277<br>
 
 #### Firmware
