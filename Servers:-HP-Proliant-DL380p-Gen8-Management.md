@@ -15,7 +15,7 @@
 ## Firmware Updates
 [[Servers: HP Proliant DL380p Gen8 Firmware and Utilities]]
 
-## ILO
+## ILO 4
 IS IT REAL?  HTML5 Console in ILO 2.70?<br>
 https://www.storagereview.com/news/hpe-releases-ilo-4-2-70-firmware-update
 
