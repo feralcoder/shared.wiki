@@ -13,12 +13,13 @@
 
 <br><br>
 
-## Maintenance and Service Guide
+## Basics
+Maintenance and Service Guide<br>
 http://h20628.www2.hp.com/km-ext/kmcsdirect/emr_na-c03254241-11.pdf
 
 #### Server Upgrade for E5-2XXXv2 CPUs
-https://support.hpe.com/hpesc/public/docDisplay?docId=c03911173<br>
-https://downloads.hpe.com/pub/softlib2/software1/cd/p355461430/v96920/hp-ivb_update-1.80-2.iso
+Process: https://support.hpe.com/hpesc/public/docDisplay?docId=c03911173<br>
+Boot Image: https://downloads.hpe.com/pub/softlib2/software1/cd/p355461430/v96920/hp-ivb_update-1.80-2.iso
 
 
 
