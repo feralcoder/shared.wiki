@@ -41,7 +41,9 @@ Product Overview: https://support.hpe.com/hpesc/public/docDisplay?docId=emr_na-c
 [[Servers: External Storage Chassis]] - Gutted and hacked, use for drive cages and backplanes?<br>
 
 #### Servers
-[[Servers: HP Proliant DL380p Gen8 Servers]]
+[[Servers: HP Proliant DL380p Gen8 Servers]]<br>
+[[Servers: HP Proliant DL380p Gen8 Servers System Update Status]]
+
 
 <br><br>
 
