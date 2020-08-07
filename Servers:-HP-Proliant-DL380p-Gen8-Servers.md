@@ -22,8 +22,11 @@ Each is standardized to:
 The new guy.<br>
 CPUs: XXX<br>
 SFF x8<br>
-531FLR-T: 2x 10Gb QLogic 57810S<br>
 UPDATED: ILO4, p420i, 
+NET: Broadcom Limited NetXtreme II BCM57810 10 Gigabit Ethernet<br>
+NOT: 531FLR-T: 2x 10Gb QLogic 57810S<br>
+
+
 
 #### lawnmowerman (x.x.x.204)
 Openstack compute server.<br>
