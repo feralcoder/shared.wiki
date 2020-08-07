@@ -17,10 +17,30 @@
 Maintenance and Service Guide<br>
 http://h20628.www2.hp.com/km-ext/kmcsdirect/emr_na-c03254241-11.pdf
 
-#### Server Upgrade for E5-2XXXv2 CPUs
+#### Server Upgrade for 2x E5-2XXXv2 CPUs
 Process: https://support.hpe.com/hpesc/public/docDisplay?docId=c03911173<br>
 Boot Image: https://downloads.hpe.com/pub/softlib2/software1/cd/p355461430/v96920/hp-ivb_update-1.80-2.iso
 
+<br><br>
+
+## Server Onboarding Checklist
+#### Do This Stuff
+- clear RBSU nvram: switch 6
+- set up ILO: F8
+- clear storage: F5
+- update server for 2x v2 CPU (above)
+- clear RBSU nvram again
+- set up RBSU: UTC time, boot (CD, USB, NIC, HD)
+#### Hardware Standard
+- native storage: p420i 2GB cache
+- more storage: Dell Perc h310, crossflashed to LSI 9211-8i
+#### Try This Stuff
+- upgrade storage controller
+- upgrade storage expander
+- upgrade ilo
+- upgrade 4-port GBE
+- upgrade 2-port 10GBE
+- upgrade power management
 
 <br><br>
 
