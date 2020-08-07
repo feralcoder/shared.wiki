@@ -63,15 +63,10 @@ https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_357c87ee9b054ad7a631
 NOPE: USB booting and other booting, as well as POST handoff to 420i SSA fail quietly.
 
 
-## Resources
+## Firmware Updates
 
-#### Software Downloads:<br>
-https://support.hpe.com/hpesc/public/km/product/5194969/Product?cc=us&lang=en#t=DriversandSoftware&sort=relevancy&layout=table&numberOfResults=25
-
-
-#### Docs
-Maintenance and Service Guide:<br>
-http://h20628.www2.hp.com/km-ext/kmcsdirect/emr_na-c03254241-11.pdf
+#### Firmware Downloads For RHEL7:<br>
+https://support.hpe.com/hpesc/public/km/product/5194969/HPE-ProLiant-DL380p-Gen8-Server?ismnp=0&l5oid=5177957#t=DriversandSoftware&sort=relevancy&layout=table&numberOfResults=25&f:@kmswsoftwaretypekey=[swt8000029]&f:@kmswtargetproductenvironmentlatest=[5194969_Red%20Hat%20Enterprise%20Linux%207%20Server]&hpe=1
 
 #### ILO Update ( 2020-08-07: latest is 2.73-2020-02 )
 IS IT REAL?  HTML5 Console in ILO 2.70?<br>
@@ -91,6 +86,21 @@ https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_84b8360ec9734362bab8
 
 HP Lights-Out Online Config Utility for Linux:<br>
 https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_417dfa95f78547169ad939e26c
+
+#### Storage Updates
+
+Backplane Expander Firmware:<br>
+https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_cf50ab7b3cfe47888831b05c06&swEnvOid=4176
+
+Online ROM Flash for p220i, p222, p420i, p420, p421, p721m, p822 for Linux: 8.32(2 Nov 2017)<br>
+https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_42b6aa58956a438aa85bd73d0f&swEnvOid=4176
+
+####
+
+## Docs And Links
+Maintenance and Service Guide:<br>
+http://h20628.www2.hp.com/km-ext/kmcsdirect/emr_na-c03254241-11.pdf
+
 
 #### ILO Advanced
 Get a trial license, if needed:<br>
