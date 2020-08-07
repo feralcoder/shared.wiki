@@ -55,10 +55,13 @@ These make a big difference, but not enough.  More options I'm exploring include
 
 If I have to quiet these servers more, I can run them open-case with my modified narrow-ILM CPU coolers.  I should then be able to remove the stock hot-swap fans which can make so much noise.  Add a fiberglass air shroud for fun, learning, and efficiency.
 
-## ISSUE
+## ISSUE: ILO PROBLEMS?
 Old Ilo versions (eg update 2.20) may misbehave and disallow access.  They require a USB upgrade, since virtual media is hosed, since the Ilo port is hosed.
 
 https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_357c87ee9b054ad7a631d9eaba
+
+NOPE: USB booting and other booting, as well as POST handoff to 420i SSA fail quietly.
+
 
 ## Resources
 
@@ -69,6 +72,25 @@ https://support.hpe.com/hpesc/public/km/product/5194969/Product?cc=us&lang=en#t=
 #### Docs
 Maintenance and Service Guide:<br>
 http://h20628.www2.hp.com/km-ext/kmcsdirect/emr_na-c03254241-11.pdf
+
+#### ILO Update ( 2020-08-07: latest is 2.73-2020-02 )
+IS IT REAL?  HTML5 Console in ILO 2.70?
+https://www.storagereview.com/news/hpe-releases-ilo-4-2-70-firmware-update
+
+Downloads:<br>
+https://support.hpe.com/hpesc/public/km/product/1009143853/HPE-Integrated-Lights-Out-4-(iLO-4)?ismnp=0&l5oid=5219994#t=DriversandSoftware&sort=relevancy&layout=table&numberOfResults=25&hpe=1
+
+Online ROM Flash for Windows:<br>
+https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_025846b2035b42f7b85512741b
+
+HP Lights-Out Online Config Utility for Windows:<br>
+https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_87c7db7c668f4fd2b9c92c7d7c
+
+Online ROM Flash for Linux:<br>
+https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_84b8360ec9734362bab837f82b
+
+HP Lights-Out Online Config Utility for Linux:<br>
+https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_417dfa95f78547169ad939e26c
 
 #### ILO Advanced
 Get a trial license, if needed:<br>
