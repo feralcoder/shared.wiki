@@ -22,7 +22,8 @@ Each is standardized to:
 The new guy.<br>
 CPUs: XXX<br>
 SFF x8<br>
-531FLR-T: 2x 10Gb QLogic 57810S
+531FLR-T: 2x 10Gb QLogic 57810S<br>
+UPDATED: ILO4, p420i, 
 
 #### lawnmowerman (x.x.x.204)
 Openstack compute server.<br>
