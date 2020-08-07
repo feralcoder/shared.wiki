@@ -18,6 +18,11 @@ Because they're loud AF.
 #### But
 Here we are.
 
+
+## Management
+[[Servers: HP Proliant DL380p Gen8 Management]]
+
+
 ## Where Used
 [[IAAS: Openstack Undercloud Servers]]<br>
 [[IAAS: Openstack Overcloud Servers]]<br>
@@ -55,6 +60,3 @@ These make a big difference, but not enough.  More options I'm exploring include
 
 If I have to quiet these servers more, I can run them open-case with my modified narrow-ILM CPU coolers.  I should then be able to remove the stock hot-swap fans which can make so much noise.  Add a fiberglass air shroud for fun, learning, and efficiency.
 
-
-## Management
-[[Servers: HP Proliant DL380p Gen8 Management]]
