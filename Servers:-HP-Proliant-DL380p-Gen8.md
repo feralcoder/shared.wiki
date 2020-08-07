@@ -38,7 +38,7 @@ Here we are.
 
 
 ## The Goods
-Based on [[Ivy Bridge|Servers: Ivy Bridge]].
+Based on Intel [[Ivy Bridge|Servers: Ivy Bridge]] architecture.
 
 This server (the DL380p g8) has:
 - 2 LGA-2011 sockets supporting any E5-26XXv2 CPU
