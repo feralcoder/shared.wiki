@@ -57,6 +57,8 @@ If I have to quiet these servers more, I can run them open-case with my modified
 
 
 ## Management
+[[Servers: HP Proliant DL380p Gen8 Management]]
+
 
 #### Firmware Updates
 [[Servers: HP Proliant DL380p Gen8 Firmware and Utilities]]
