@@ -35,11 +35,16 @@ https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_417dfa95f78547169ad9
 #### 366FLR: 4x 1GB, Intel i350-T4v2
 1.11.13 (10 Jan 2017)<br>
 Firmware?: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_c4fd6fcbe4fd4390a0f2c915eb&swEnvOid=4176<br>
-Driver?: 
+
+5.3.5.3-1 (24 Oct 2016)<br>
+Driver?: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_a8c8631ae9934b75bb9dee23d0&swEnvOid=4176<br>
 
 #### 331FLR: 4x 1GB, Broadcom BCM5719
 2.17.6 (26 Sep 2016)<br>
-Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_5f1856d6d88b42af909bab391e&swEnvOid=4176
+Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_5f1856d6d88b42af909bab391e&swEnvOid=4176<br>
+
+3.137o-1 (24 Oct 2016)<br>
+tg3 Driver?: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_e1dbfa7ec785473da4398ef0f0&swEnvOid=4176<br>
 
 #### 533FLR-T: 2x 10GB, FlexFabric, QLogic 57810S
 Deets: https://h20195.www2.hpe.com/v2/gethtml.aspx?docname=c04111383<br>
