@@ -26,6 +26,8 @@ Here we are.
 ## Management
 [[Servers: HP Proliant DL380p Gen8 Management]]
 
+<br><br>
+
 
 ## Where Used
 [[IAAS: Openstack Undercloud Servers]]<br>
