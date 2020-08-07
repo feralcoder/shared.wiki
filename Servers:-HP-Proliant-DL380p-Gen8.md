@@ -55,19 +55,20 @@ These make a big difference, but not enough.  More options I'm exploring include
 
 If I have to quiet these servers more, I can run them open-case with my modified narrow-ILM CPU coolers.  I should then be able to remove the stock hot-swap fans which can make so much noise.  Add a fiberglass air shroud for fun, learning, and efficiency.
 
-## ISSUE: ILO PROBLEMS?
-https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_357c87ee9b054ad7a631d9eaba
 
-## Firmware Updates
+## Management
 
+#### Firmware Updates
 [[Servers: HP Proliant DL380p Gen8 Firmware and Utilities]]
 
 #### ILO
 IS IT REAL?  HTML5 Console in ILO 2.70?<br>
 https://www.storagereview.com/news/hpe-releases-ilo-4-2-70-firmware-update
 
-## Docs And Links
-Maintenance and Service Guide:<br>
+#### Old ILO Problems?
+https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_357c87ee9b054ad7a631d9eaba
+
+#### Maintenance and Service Guide
 http://h20628.www2.hp.com/km-ext/kmcsdirect/emr_na-c03254241-11.pdf
 
 
