@@ -47,7 +47,9 @@ Boot Image: https://downloads.hpe.com/pub/softlib2/software1/cd/p355461430/v9692
 
 
 ## Firmware Updates
-[[Servers: HP Proliant DL380p Gen8 Firmware and Utilities]]
+[[Servers: HP Proliant DL380p Gen8 Firmware and Utilities]]<br>
+[[Servers: HP Proliant DL380p Gen8 Servers System Update Status]]
+
 
 <br><br>
 
