@@ -65,7 +65,7 @@ NOPE: USB booting and other booting, as well as POST handoff to 420i SSA fail qu
 
 ## Firmware Updates
 
-[[Servers: HP Proliant DL380p Gen8 Firmware]]
+[[Servers: HP Proliant DL380p Gen8 Firmware and Utilities]]
 
 #### Firmware Downloads For RHEL7:<br>
 https://support.hpe.com/hpesc/public/km/product/5194969/HPE-ProLiant-DL380p-Gen8-Server?ismnp=0&l5oid=5177957#t=DriversandSoftware&sort=relevancy&layout=table&numberOfResults=25&f:@kmswsoftwaretypekey=[swt8000029]&f:@kmswtargetproductenvironmentlatest=[5194969_Red%20Hat%20Enterprise%20Linux%207%20Server]&hpe=1
