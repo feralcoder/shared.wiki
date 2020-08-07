@@ -6,7 +6,7 @@
 [[Servers: HP Proliant DL380p Gen8]]<br>
 [[Servers: HP Proliant DL380p Gen8 Management]]<br>
 [[Servers: HP Proliant DL380p Gen8 Firmware and Utilities]]<br>
-[[Servers: HP Proliant DL380p Gen8 Servers - System Update Status]]<br>
+
 #### Private
 [[(private) Top Level Wiki|https://github.com/feralcoder/workstation/wiki]]<br>
 [[(private) Feralcoder IAAS|https://github.com/feralcoder/workstation/wiki/feralcoder-IAAS]]<br>
@@ -17,6 +17,8 @@
 Each is standardized to:
 - p410i w/ 2GB cache
 - perc h310 in IT mode
+
+[[Servers: HP Proliant DL380p Gen8 Servers System Update Status]]<br>
 
 #### manhattan (x.x.x.202)
 The new guy.<br>
