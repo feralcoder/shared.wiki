@@ -21,9 +21,6 @@ https://support.hpe.com/hpesc/public/km/product/5194969/HPE-ProLiant-DL380p-Gen8
 IS IT REAL?  HTML5 Console in ILO 2.70?<br>
 https://www.storagereview.com/news/hpe-releases-ilo-4-2-70-firmware-update
 
-Downloads:<br>
-https://support.hpe.com/hpesc/public/km/product/1009143853/HPE-Integrated-Lights-Out-4-(iLO-4)?ismnp=0&l5oid=5219994#t=DriversandSoftware&sort=relevancy&layout=table&numberOfResults=25&hpe=1
-
 Online ROM Flash for Windows:<br>
 https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_025846b2035b42f7b85512741b
 
@@ -39,9 +36,11 @@ https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_417dfa95f78547169ad9
 
 ## Storage
 
-Backplane Expander Firmware: 3.30(B) (30 Mar 2015)<br>
+#### Backplane Expander
+3.30(B) (30 Mar 2015)<br>
 https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_cf50ab7b3cfe47888831b05c06&swEnvOid=4176
 
-Online ROM Flash for p220i, p222, p420i, p420, p421, p721m, p822 for Linux: 8.32 (2 Nov 2017)<br>
+#### Storage Controllers p220i, p222, p420i, p420, p421, p721m, p822
+Online ROM Flash for Linux: 8.32 (2 Nov 2017)<br>
 https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_42b6aa58956a438aa85bd73d0f&swEnvOid=4176
 
