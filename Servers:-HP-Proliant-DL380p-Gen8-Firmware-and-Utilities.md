@@ -51,10 +51,8 @@ Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_5f1856d6d8
 #### 533FLR-T: 2x 10GB, FlexFabric, QLogic 57810S (Broadcom nx2 BCM57810)
 Deets: https://h20195.www2.hpe.com/v2/gethtml.aspx?docname=c04111383<br>
 
-1.9.7 (1 Oct 2015)<br>
-Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_39fc412b65604d96877b14a86a&swEnvOid=4176<br>
-ERROR: Not on system.<br>
-FIND CORRECT FIRMWARE<br>
+2.18.44 (24 Oct 2016)<br>
+Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_0de208f0a8444cc9a5ab5352cc&swEnvOid=4176<br>
 
 #### 561FLR-T: 2x 10GB, HP Ethernet, Intel X540
 Deets: https://support.hpe.com/hpesc/public/docDisplay?docId=c03897279&docLocale=en_US
