@@ -42,3 +42,6 @@ https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_cf50ab7b3cfe47888831
 Online ROM Flash for Linux: 8.32 (2 Nov 2017)<br>
 https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_42b6aa58956a438aa85bd73d0f&swEnvOid=4176
 
+## Power Management
+3.3(D) (8 Oct 2015)<br>
+https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_541c76b765e34f25951855293e&swEnvOid=4176
