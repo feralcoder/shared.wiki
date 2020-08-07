@@ -76,11 +76,11 @@ If I have to quiet these servers more, I can run them open-case with my modified
 
 ## Network
 FlexLOM options:<br>
-- 366FLR: 1GBx4<br>Intel i350-T4v2<br>
-- 331FLR: 1GBx4<br>Broadcom BCM5719<br>
-- 533FLR-T: 10GBx2<br>FlexFabric, QLogic 57810S<br>
+- 366FLR: 1 Gbit x4<br>Intel i350-T4v2<br>
+- 331FLR: 1 Gbit x4<br>Broadcom BCM5719<br>
+- 533FLR-T: 10 Gbit x2<br>FlexFabric, QLogic 57810S<br>
    Broadcom Limited NetXtreme II BCM57810
-- 561FLR-T: 10GBx2<br>HP Ethernet, Intel X540<br>
+- 561FLR-T: 10 Gbit x2<br>HP Ethernet, Intel X540<br>
 
 
 
