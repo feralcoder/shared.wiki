@@ -26,9 +26,7 @@ Here we are.
 ## Management
 [[Servers: HP Proliant DL380p Gen8 Management]]
 
-<br><br>
-
-## Firmware
+#### Firmware
 [[Servers: HP Proliant DL380p Gen8 Firmware and Utilities]]
 
 <br><br>
@@ -41,11 +39,7 @@ Here we are.
 [[IAAS: Openstack Overcloud Servers]]<br>
 [[Servers: External Storage Chassis]] - Gutted and hacked, use for drive cages and backplanes?<br>
 
-<br><br>
-
-
-
-## Servers
+#### Servers
 [[Servers: HP Proliant DL380p Gen8 Servers]]
 
 <br><br>
@@ -78,6 +72,15 @@ These make a big difference, but not enough.  More options I'm exploring include
 - sound-deadening screens
 
 If I have to quiet these servers more, I can run them open-case with my modified narrow-ILM CPU coolers.  I should then be able to remove the stock hot-swap fans which can make so much noise.  Add a fiberglass air shroud for fun, learning, and efficiency.
+
+## Network
+Just-Offboard options:<br>
+366FLR: 4x 1GB, Intel i350-T4v2<br>
+331FLR: 4x 1GB, 276MB, Broadcom BCM5719<br>
+533FLR-T: 2x 10GB, "FlexFabric?", QLogic 57810S<br>
+561FLR-T: 2x 10GB, HP Ethernet, Intel X540<br>
+
+
 
 ## Memory
 Memory pricing is surprisingly dynamic and responsive to uncertainty about our survival:
