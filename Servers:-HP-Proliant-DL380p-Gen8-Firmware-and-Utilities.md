@@ -32,11 +32,24 @@ HP Lights-Out Online Config Utility for Linux:<br>
 https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_417dfa95f78547169ad939e26c
 
 ## Network
-Just-Offboard options:<br>
-366FLR: 4x 1GB, Intel i350-T4v2<br>
-331FLR: 4x 1GB, 276MB, Broadcom BCM5719<br>
-533FLR-T: 2x 10GB, "FlexFabric?", QLogic 57810S<br>
-561FLR-T: 2x 10GB, HP Ethernet, Intel X540<br>
+#### 366FLR: 4x 1GB, Intel i350-T4v2
+1.11.13 (10 Jan 2017)<br>
+Untested:<br>
+https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_c4fd6fcbe4fd4390a0f2c915eb&swEnvOid=4176
+
+#### 331FLR: 4x 1GB, Broadcom BCM5719
+2.17.6 (26 Sep 2016)<br>
+https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_5f1856d6d88b42af909bab391e&swEnvOid=4176
+
+#### 533FLR-T: 2x 10GB, "FlexFabric?", QLogic 57810S
+1.9.7 (1 Oct 2015)<br>
+https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_39fc412b65604d96877b14a86a&swEnvOid=4176
+
+#### 561FLR-T: 2x 10GB, HP Ethernet, Intel X540
+1.11.13 (10 Jan 2017)<br>
+Untested:<br>
+https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_c4fd6fcbe4fd4390a0f2c915eb&swEnvOid=4176
+
 
 ## Storage
 
