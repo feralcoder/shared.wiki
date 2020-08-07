@@ -29,15 +29,10 @@ Here we are.
 <br><br>
 
 ## Firmware
-[[Servers: HP Proliant DL380p Gen8 Firmware and Utils]]
+[[Servers: HP Proliant DL380p Gen8 Firmware and Utilities]]
 
 <br><br>
 
-
-## Servers
-[[Servers: HP Proliant DL380p Gen8 Servers]]
-
-<br><br>
 
 
 
@@ -48,6 +43,12 @@ Here we are.
 
 <br><br>
 
+
+
+## Servers
+[[Servers: HP Proliant DL380p Gen8 Servers]]
+
+<br><br>
 
 ## The Goods
 Based on Intel [[Ivy Bridge|Servers: Ivy Bridge]] architecture.
