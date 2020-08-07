@@ -21,8 +21,7 @@ manhattan UP TO DATE 2020-08-07:<br>
 - ILO 4: 2.73
 - Power Management: v3.3D
 - Storage Controler p420i: v8.32
-- NIC Broadcom nx2: v2.18.44 
-
+- NIC Broadcom nx2: v2.18.44  ("MBI 7.10.33 to 7.14.79")
 
 lawnmowerman (AUDIT - recent-ish updates)
 - ILO 4: 
