@@ -74,7 +74,7 @@ Maintenance and Service Guide:<br>
 http://h20628.www2.hp.com/km-ext/kmcsdirect/emr_na-c03254241-11.pdf
 
 #### ILO Update ( 2020-08-07: latest is 2.73-2020-02 )
-IS IT REAL?  HTML5 Console in ILO 2.70?
+IS IT REAL?  HTML5 Console in ILO 2.70?<br>
 https://www.storagereview.com/news/hpe-releases-ilo-4-2-70-firmware-update
 
 Downloads:<br>
