@@ -10,3 +10,38 @@
 [[(private) Feralcoder IAAS|https://github.com/feralcoder/workstation/wiki/feralcoder-IAAS]]<br>
 
 
+
+## Management
+[[Servers: HP Proliant DL380p Gen8 Management]]
+
+
+#### Firmware Updates
+[[Servers: HP Proliant DL380p Gen8 Firmware and Utilities]]
+
+#### ILO
+IS IT REAL?  HTML5 Console in ILO 2.70?<br>
+https://www.storagereview.com/news/hpe-releases-ilo-4-2-70-firmware-update
+
+#### Old ILO Problems?
+https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_357c87ee9b054ad7a631d9eaba
+
+#### Maintenance and Service Guide
+http://h20628.www2.hp.com/km-ext/kmcsdirect/emr_na-c03254241-11.pdf
+
+
+#### ILO Advanced
+Get a trial license, if needed:<br>
+https://www.hpe.com/us/en/resources/integrated-systems/ilo-advanced-trial.html?parentPage=/us/en/products/servers/integrated-lights-out-ilo<br>
+3N7NH- RLQYR- N95JD- WPVJH- HMLYW
+
+#### Server Upgrade for E5-2XXXv2 CPUs
+https://support.hpe.com/hpesc/public/docDisplay?docId=c03911173<br>
+https://downloads.hpe.com/pub/softlib2/software1/cd/p355461430/v96920/hp-ivb_update-1.80-2.iso
+
+#### HPE Smart Storage Administrator
+Required for any real storage management, including selection of boot priority.
+
+Download: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_024fe3a9a125415c80dc674685<br>
+User Guide: https://support.hpe.com/hpesc/public/docDisplay?docId=c03909334<br>
+Download, unzip, and host the iso somewhere, like maybe:<br>
+http://192.168.1.82:8080/share/ssaoffline-3.10-3.0-x86_signed/ssaoffline-3.10-3.0.iso<br>
