@@ -11,9 +11,22 @@
 
 
 
+<br><br>
+
+## Maintenance and Service Guide
+http://h20628.www2.hp.com/km-ext/kmcsdirect/emr_na-c03254241-11.pdf
+
+#### Server Upgrade for E5-2XXXv2 CPUs
+https://support.hpe.com/hpesc/public/docDisplay?docId=c03911173<br>
+https://downloads.hpe.com/pub/softlib2/software1/cd/p355461430/v96920/hp-ivb_update-1.80-2.iso
+
+
+
 
 ## Firmware Updates
 [[Servers: HP Proliant DL380p Gen8 Firmware and Utilities]]
+
+<br><br>
 
 ## ILO 4
 IS IT REAL?  HTML5 Console in ILO 2.70?<br>
@@ -28,13 +41,7 @@ https://www.hpe.com/us/en/resources/integrated-systems/ilo-advanced-trial.html?p
 https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_357c87ee9b054ad7a631d9eaba
 
 
-
-## Maintenance and Service Guide
-http://h20628.www2.hp.com/km-ext/kmcsdirect/emr_na-c03254241-11.pdf
-
-#### Server Upgrade for E5-2XXXv2 CPUs
-https://support.hpe.com/hpesc/public/docDisplay?docId=c03911173<br>
-https://downloads.hpe.com/pub/softlib2/software1/cd/p355461430/v96920/hp-ivb_update-1.80-2.iso
+<br><br>
 
 ## HPE Smart Storage Administrator
 Required for any real storage management, including selection of boot priority.
