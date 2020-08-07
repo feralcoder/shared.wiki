@@ -55,6 +55,10 @@ These make a big difference, but not enough.  More options I'm exploring include
 
 If I have to quiet these servers more, I can run them open-case with my modified narrow-ILM CPU coolers.  I should then be able to remove the stock hot-swap fans which can make so much noise.  Add a fiberglass air shroud for fun, learning, and efficiency.
 
+## ISSUE
+Old Ilo versions (eg update 2.20) may misbehave and disallow access.  They require a USB upgrade, since virtual media is hosed, since the Ilo port is hosed.
+
+https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_357c87ee9b054ad7a631d9eaba
 
 ## Resources
 
