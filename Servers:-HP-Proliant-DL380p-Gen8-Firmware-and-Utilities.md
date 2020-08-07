@@ -46,6 +46,8 @@ Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_5f1856d6d8
 Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_39fc412b65604d96877b14a86a&swEnvOid=4176
 
 #### 561FLR-T: 2x 10GB, HP Ethernet, Intel X540
+Deets: https://support.hpe.com/hpesc/public/docDisplay?docId=c03897279&docLocale=en_US
+
 1.11.13 (10 Jan 2017)<br>
 Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_c4fd6fcbe4fd4390a0f2c915eb&swEnvOid=4176<br>
 
