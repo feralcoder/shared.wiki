@@ -10,6 +10,8 @@
 [[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
 [[(private) Proliant Storage Management|https://github.com/feralcoder/workstation/wiki/OOO:-Proliant-Storage-Management]]<br>
 
+<br><br>
+
 
 ## Background
 #### I Avoided Enterprise Servers At Home
@@ -17,6 +19,8 @@ Because they're loud AF.
 
 #### But
 Here we are.
+
+<br><br>
 
 
 ## Management
@@ -27,6 +31,8 @@ Here we are.
 [[IAAS: Openstack Undercloud Servers]]<br>
 [[IAAS: Openstack Overcloud Servers]]<br>
 [[Servers: External Storage Chassis]] - Gutted and hacked, use for drive cages and backplanes?<br>
+
+<br><br>
 
 
 ## The Goods
