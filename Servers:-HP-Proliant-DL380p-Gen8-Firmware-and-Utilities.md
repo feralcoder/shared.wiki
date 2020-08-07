@@ -34,22 +34,26 @@ https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_417dfa95f78547169ad9
 ## Network
 #### 366FLR: 4x 1GB, Intel i350-T4v2
 1.11.13 (10 Jan 2017)<br>
-Untested:<br>
-https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_c4fd6fcbe4fd4390a0f2c915eb&swEnvOid=4176
+Firmware?: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_c4fd6fcbe4fd4390a0f2c915eb&swEnvOid=4176<br>
+Driver?: 
 
 #### 331FLR: 4x 1GB, Broadcom BCM5719
 2.17.6 (26 Sep 2016)<br>
-https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_5f1856d6d88b42af909bab391e&swEnvOid=4176
+Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_5f1856d6d88b42af909bab391e&swEnvOid=4176
 
 #### 533FLR-T: 2x 10GB, "FlexFabric?", QLogic 57810S
 1.9.7 (1 Oct 2015)<br>
-https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_39fc412b65604d96877b14a86a&swEnvOid=4176
+Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_39fc412b65604d96877b14a86a&swEnvOid=4176
 
 #### 561FLR-T: 2x 10GB, HP Ethernet, Intel X540
 1.11.13 (10 Jan 2017)<br>
-Untested:<br>
-https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_c4fd6fcbe4fd4390a0f2c915eb&swEnvOid=4176
+Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_c4fd6fcbe4fd4390a0f2c915eb&swEnvOid=4176<br>
 
+4.3.13-2 (24 Oct 2016)<br>
+Driver?: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_a6725ab856494a0c88906ec7e0&swEnvOid=4176<br>
+ 
+3.1.2-2 (24 Oct 2016)<br>
+SRIOV Driver?: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_15782e8a508349c3a6031a7a59&swEnvOid=4176<br>
 
 ## Storage
 
