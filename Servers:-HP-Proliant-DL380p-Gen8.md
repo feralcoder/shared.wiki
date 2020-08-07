@@ -76,10 +76,11 @@ If I have to quiet these servers more, I can run them open-case with my modified
 
 ## Network
 Just-Offboard options:<br>
-366FLR: 4x 1GB, Intel i350-T4v2<br>
-331FLR: 4x 1GB, 276MB, Broadcom BCM5719<br>
-533FLR-T: 2x 10GB, "FlexFabric?", QLogic 57810S<br>
-561FLR-T: 2x 10GB, HP Ethernet, Intel X540<br>
+- 366FLR: 4x 1GB, Intel i350-T4v2<br>
+- 331FLR: 4x 1GB, 276MB, Broadcom BCM5719<br>
+- 533FLR-T: 2x 10GB, FlexFabric, QLogic 57810S<br>
+   Broadcom Limited NetXtreme II BCM57810
+- 561FLR-T: 2x 10GB, HP Ethernet, Intel X540<br>
 
 
 
