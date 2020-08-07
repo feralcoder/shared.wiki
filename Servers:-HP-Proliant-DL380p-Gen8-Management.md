@@ -32,7 +32,7 @@ Boot Image: https://downloads.hpe.com/pub/softlib2/software1/cd/p355461430/v9692
 <br><br>
 
 ## ILO 4
-IS IT REAL?  HTML5 Console in ILO 2.70?<br>
+Can this be real?  HTML5 Console in ILO 2.70?<br>
 https://www.storagereview.com/news/hpe-releases-ilo-4-2-70-firmware-update
 
 #### ILO Advanced
