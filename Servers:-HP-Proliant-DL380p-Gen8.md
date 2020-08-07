@@ -89,10 +89,10 @@ https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_417dfa95f78547169ad9
 
 #### Storage Updates
 
-Backplane Expander Firmware:<br>
+Backplane Expander Firmware: 3.30(B) (30 Mar 2015)<br>
 https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_cf50ab7b3cfe47888831b05c06&swEnvOid=4176
 
-Online ROM Flash for p220i, p222, p420i, p420, p421, p721m, p822 for Linux: 8.32(2 Nov 2017)<br>
+Online ROM Flash for p220i, p222, p420i, p420, p421, p721m, p822 for Linux: 8.32 (2 Nov 2017)<br>
 https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_42b6aa58956a438aa85bd73d0f&swEnvOid=4176
 
 ####
