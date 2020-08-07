@@ -18,7 +18,7 @@ Each is standardized to:
 - perc h310 in IT mode
 
 #### manhattan (x.x.x.202)
-The new guy.  Neo is not yet the one, and still runs on SuperMicro.<br>
+The new guy.<br>
 CPUs: XXX<br>
 SFF x8<br>
 531FLR-T: 2x 10Gb QLogic xxxx
