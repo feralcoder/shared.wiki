@@ -71,7 +71,8 @@ Memory pricing is surprisingly dynamic and responsive to uncertainty about our s
 - In 2018 the 128GB sticks were 10x the price of 64GB
 - Since then the top end has dropped faster than the bottom:<br>
 Sustained demand drop for the highest-density options.
-- In 2020, after Covid-19 all used prices jumped, but much more in the mid-sized sticks: Sharp demand surge for the cheapest options.
+- In 2020, after Covid-19 all used prices jumped, but much more in the mid-sized sticks:<br>
+Sharp demand surge for the cheapest options.
 
 2020 Single-Stick Prices: (ECC DDR3 LRDIMM)
 - 128GB: $370
