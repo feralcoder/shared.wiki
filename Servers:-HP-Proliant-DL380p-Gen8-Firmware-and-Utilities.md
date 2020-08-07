@@ -31,6 +31,12 @@ https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_84b8360ec9734362bab8
 HP Lights-Out Online Config Utility for Linux:<br>
 https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_417dfa95f78547169ad939e26c
 
+## Network
+Just-Offboard options:<br>
+366FLR: 4x 1GB, Intel i350-T4v2<br>
+331FLR: 4x 1GB, 276MB, Broadcom BCM5719<br>
+533FLR-T: 2x 10GB, "FlexFabric?", QLogic 57810S<br>
+561FLR-T: 2x 10GB, HP Ethernet, Intel X540<br>
 
 ## Storage
 
