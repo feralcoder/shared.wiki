@@ -28,6 +28,18 @@ Here we are.
 
 <br><br>
 
+## Firmware
+[[Servers: HP Proliant DL380p Gen8 Firmware and Utils]]
+
+<br><br>
+
+
+## Servers
+[[Servers: HP Proliant DL380p Gen8 Servers]]
+
+<br><br>
+
+
 
 ## Where Used
 [[IAAS: Openstack Undercloud Servers]]<br>
