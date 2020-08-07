@@ -42,8 +42,30 @@ Driver?:
 Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_5f1856d6d88b42af909bab391e&swEnvOid=4176
 
 #### 533FLR-T: 2x 10GB, "FlexFabric?", QLogic 57810S
+Deets: https://h20195.www2.hpe.com/v2/gethtml.aspx?docname=c04111383<br>
+
 1.9.7 (1 Oct 2015)<br>
 Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_39fc412b65604d96877b14a86a&swEnvOid=4176
+
+iSCSI Driver:<br>
+5.04.01.12.00.00-2(B) (1 Apr 2016)<br>
+https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_f8dd957308cd45cfa41c15882e&swEnvOid=4176<br>
+
+nx_nic Driver:<br>
+4.0.596.1-2(B) (1 Apr 2016)<br>
+https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_61f9c08f8a4f413b986b23e222&swEnvOid=4176<br>
+
+nx2 Driver iSCSI Offload IO Daemon:<br>
+2.11.3.0-1 (1 Oct 2015)<br>
+https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_c549809101e14dc5ab49dc6715&swEnvOid=4176<br>
+
+nx2 Driver iSCSI Offload IO Daemon: Update 1<br>
+2.11.4.0-2(C)(24 Oct 2016)<br>
+https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_e676d3b9adc044b3a89bfa8c4c&swEnvOid=4176<br>
+
+nx2 Driver iSCSI Offload IO Daemon: Update 2<br>
+2.11.4.0-2(C) (24 Oct 2016)<br>
+https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_95a13482d90546b2b9d4e08803&swEnvOid=4176<br>
 
 #### 561FLR-T: 2x 10GB, HP Ethernet, Intel X540
 Deets: https://support.hpe.com/hpesc/public/docDisplay?docId=c03897279&docLocale=en_US
