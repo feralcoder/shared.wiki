@@ -67,15 +67,15 @@ Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_c4fd6fcbe4
 
 #### Backplane Expander
 3.30(B) (30 Mar 2015)<br>
-https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_cf50ab7b3cfe47888831b05c06&swEnvOid=4176
+Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_cf50ab7b3cfe47888831b05c06&swEnvOid=4176
 
 #### Storage Controllers p220i, p222, p420i, p420, p421, p721m, p822
-Online ROM Flash for Linux: 8.32 (2 Nov 2017)<br>
-https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_42b6aa58956a438aa85bd73d0f&swEnvOid=4176
+8.32(2 Nov 2017)<br>
+Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_42b6aa58956a438aa85bd73d0f&swEnvOid=4176
 
 
 <br><br>
 
 ## Power Management
 3.3(D) (8 Oct 2015)<br>
-https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_541c76b765e34f25951855293e&swEnvOid=4176
+Firmware https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_541c76b765e34f25951855293e&swEnvOid=4176
