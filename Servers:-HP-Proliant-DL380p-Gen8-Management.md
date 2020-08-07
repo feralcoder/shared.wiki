@@ -27,7 +27,7 @@ Boot Image: https://downloads.hpe.com/pub/softlib2/software1/cd/p355461430/v9692
 #### Do This Stuff
 - clear RBSU nvram: switch 6
 - set up ILO: F8
-- clear storage: F5
+- set up arrays: F5
 - update server for 2x v2 CPU (above)
 - clear RBSU nvram again
 - set up RBSU: UTC time, boot (CD, USB, NIC, HD)
