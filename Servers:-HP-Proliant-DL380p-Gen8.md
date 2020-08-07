@@ -28,7 +28,8 @@ Here we are.
 Product Overview: https://support.hpe.com/hpesc/public/docDisplay?docId=emr_na-c03235277<br>
 
 #### Firmware
-[[Servers: HP Proliant DL380p Gen8 Firmware and Utilities]]
+[[Servers: HP Proliant DL380p Gen8 Firmware and Utilities]]<br>
+[[Servers: HP Proliant DL380p Gen8 Servers System Update Status]]
 
 <br><br>
 
@@ -42,7 +43,6 @@ Product Overview: https://support.hpe.com/hpesc/public/docDisplay?docId=emr_na-c
 
 #### Servers
 [[Servers: HP Proliant DL380p Gen8 Servers]]<br>
-[[Servers: HP Proliant DL380p Gen8 Servers System Update Status]]
 
 
 <br><br>
