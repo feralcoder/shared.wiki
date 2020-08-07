@@ -1,0 +1,40 @@
+## Up-Links
+#### Public
+[[feralcoder Shared Top Level|Home]]<br>
+[[feralcoder IT|IT]]<br>
+[[Infrastructure as a Service]]<br>
+[[Servers: HP Proliant DL380p Gen8]]<br>
+[[Servers: HP Proliant DL380p Gen8 Management]]<br>
+
+#### Private
+[[(private) Top Level Wiki|https://github.com/feralcoder/workstation/wiki]]<br>
+[[(private) Feralcoder IAAS|https://github.com/feralcoder/workstation/wiki/feralcoder-IAAS]]<br>
+
+
+
+## Servers
+Each is standardized to:
+- p410i w/ 2GB cache
+- perc h310 in IT mode
+
+#### manhattan (x.x.x.202)
+The new guy.  Neo is not yet the one, and still runs on SuperMicro.<br>
+CPUs: XXX<br>
+SFF x8<br>
+531FLR-T: 2x 10Gb QLogic xxxx
+
+#### lawnmowerman (x.x.x.204)
+Openstack compute server.<br>
+CPUs: XXX<br>
+SFF x8<br>
+XXXFLR-T: 4x 1GB Intel xxxx
+
+#### bowman (x.x.x.206)
+Openstack overcloud controller.<br>
+CPUs: XXX<br>
+SFF x8<br>
+XXXFLR-T: 4x 1GB Intel xxxx
+
+#### neo (x.x.x.208)
+Not yet the one.  Still SuperMicro.
+
