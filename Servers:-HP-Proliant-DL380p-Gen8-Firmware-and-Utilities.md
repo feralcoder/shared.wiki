@@ -67,6 +67,15 @@ nx2 Driver iSCSI Offload IO Daemon: Update 2<br>
 2.11.4.0-2(C) (24 Oct 2016)<br>
 https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_95a13482d90546b2b9d4e08803&swEnvOid=4176<br>
 
+nx2 1/10/20 GbE Multifunction Driver:<br>
+7.14.07-1 (24 Oct 2016)<br>
+https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_389efb4723824b90b20c7991a4&swEnvOid=4176<br>
+
+qlcnic Drivers:<br>
+5.3.63-3 (24 Oct 2016)<br>
+https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_f8164a937a66491ba9291f2692&swEnvOid=4176<br>
+
+
 #### 561FLR-T: 2x 10GB, HP Ethernet, Intel X540
 Deets: https://support.hpe.com/hpesc/public/docDisplay?docId=c03897279&docLocale=en_US
 
