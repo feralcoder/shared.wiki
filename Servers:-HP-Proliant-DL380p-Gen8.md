@@ -42,10 +42,10 @@ Based on Intel [[Ivy Bridge|Servers: Ivy Bridge]] architecture.
 
 This server (the DL380p g8) has:
 - 2 LGA-2011 sockets supporting any E5-26XXv2 CPU
-- 24 DDR3 slots supporting up to 3TB LRDIMMs
+- 24 DDR3 slots supporting up to 3TB LRDIMM RAM
 - 2 PCI risers each supporting (2x8 + 1x16) PCI-E
-- 4x GB eth OR 2x 10GB eth
-- ILO 4
+- 4x GB Ethernet OR 2x 10GB Ethernet
+- ILO 4 management
 
 ## The Bads
 #### Noise
