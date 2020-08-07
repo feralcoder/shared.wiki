@@ -49,7 +49,7 @@ This server (the DL380p g8) has:
 
 ## The Bads
 #### Noise
-Yes they're loud.  But they're also quiet, as far as datacenter servers go.  Still not quiet enough.
+Yes they're loud, potentially AF.  But they're also quiet, as far as datacenter servers go.  Still not quiet enough.
 
 The front drive bays, by default, require HP SAS drives - small and expensive.  If we use cheaper options, the fans go to max and scream.  We can add external array storage via HBA-mode perc H310 cards.  This is tested, and required for any large storage expansion.
 
