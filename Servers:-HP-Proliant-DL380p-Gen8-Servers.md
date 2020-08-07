@@ -21,7 +21,7 @@ Each is standardized to:
 The new guy.<br>
 CPUs: XXX<br>
 SFF x8<br>
-531FLR-T: 2x 10Gb QLogic xxxx
+531FLR-T: 2x 10Gb QLogic 57810S
 
 #### lawnmowerman (x.x.x.204)
 Openstack compute server.<br>
