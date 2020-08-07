@@ -10,6 +10,10 @@
 [[(private) Top Level Wiki|https://github.com/feralcoder/workstation/wiki]]<br>
 [[(private) Feralcoder IAAS|https://github.com/feralcoder/workstation/wiki/feralcoder-IAAS]]<br>
 
+
+## Server Update Status
+[[Servers: HP Proliant DL380p Gen8 Servers System Update Status]]
+
 <br><br>
 
 ## Firmware Downloads For RHEL7:<br>
