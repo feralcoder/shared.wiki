@@ -30,6 +30,8 @@ Boot Image: https://downloads.hpe.com/pub/softlib2/software1/cd/p355461430/v9692
 - update server for 2x v2 CPU (above)
 
 #### Update Firmwares
+See firmware update section below.
+
 EITHER, boot a management OS:
 - via temporarily installed OS on drives (Centos7)
 - via internal USB stick from manhattan
@@ -38,7 +40,7 @@ EITHER, boot a management OS:
 OR, boot-update from ILO remote media:
 - may not work for all updates...
 
-UPDATE THESE: (see firmware update section below)
+THEN Update These:
 - BIOS
 - Storage Controller (p420i, usually...)
 - Power Management
