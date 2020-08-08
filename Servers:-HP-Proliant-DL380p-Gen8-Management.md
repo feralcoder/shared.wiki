@@ -37,17 +37,7 @@ All machines get these, at least:
 - update server for 2x v2 CPU (above)
 
 #### Update Firmwares
-See firmware update section below.
-
-EITHER, boot a management OS:
-- via temporarily installed OS on drives (Centos7)
-- via internal USB stick from manhattan
-- via USB boot, OOO commission, etc...
-
-OR, boot-update from ILO remote media:
-- may not work for all updates...
-
-THEN Update These:
+See firmware update section below to update these:
 - BIOS
 - Storage Controller (p420i, usually...)
 - Power Management
