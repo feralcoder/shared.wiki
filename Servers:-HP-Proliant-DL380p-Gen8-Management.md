@@ -23,7 +23,13 @@ Boot Image: https://downloads.hpe.com/pub/softlib2/software1/cd/p355461430/v9692
 
 <br><br>
 
-## Server Onboarding Checklist
+# Server Onboarding
+
+## Hardware Standard
+- native storage: p420i 2GB cache
+- more storage: Dell Perc h310, crossflashed to LSI 9211-8i
+
+## Checklist
 #### Very First
 - clear RBSU nvram: switch 6 run a while...
 - set up ILO: F8
@@ -53,16 +59,6 @@ THEN Update These:
 - set up RBSU: UTC time, boot (CD, USB, NIC, HD)
 - set up arrays: F5<br>
   Firmware SSA may not work...  See below for remote-media SSA boot.
-#### Hardware Standard
-- native storage: p420i 2GB cache
-- more storage: Dell Perc h310, crossflashed to LSI 9211-8i
-#### Try This Stuff
-- upgrade storage controller
-- upgrade storage expander
-- upgrade ilo
-- upgrade 4-port GBE
-- upgrade 2-port 10GBE
-- upgrade power management
 
 <br><br>
 
