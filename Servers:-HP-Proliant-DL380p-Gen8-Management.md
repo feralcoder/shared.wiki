@@ -49,7 +49,7 @@ See firmware update section below to update these:
 - clear RBSU nvram again
 - set up RBSU: UTC time, boot (CD, USB, NIC, HD)
 - set up arrays: F5<br>
-  Firmware SSA may not work...  See below for remote-media SSA boot.
+  Firmware Smart Storage Administrator may not work...  See below for remote-media SSA boot.
 
 <br><br>
 
