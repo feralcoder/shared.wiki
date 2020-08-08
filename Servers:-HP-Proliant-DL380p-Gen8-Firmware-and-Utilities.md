@@ -41,6 +41,12 @@ https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_417dfa95f78547169ad9
 
 <br><br>
 
+## BIOS
+2.1.0.0 (1 Apr 2016)<br>
+Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_a300316c0840482a976d843730<br>
+
+<br><br>
+
 ## Network
 Too many network drivers to list here...<br>
 [[Servers: HP Proliant DL380p Gen8 Network Drivers]]
