@@ -24,13 +24,33 @@ Boot Image: https://downloads.hpe.com/pub/softlib2/software1/cd/p355461430/v9692
 <br><br>
 
 ## Server Onboarding Checklist
-#### Do This Stuff
-- clear RBSU nvram: switch 6
+#### Very First
+- clear RBSU nvram: switch 6 run a while...
 - set up ILO: F8
-- set up arrays: F5
 - update server for 2x v2 CPU (above)
+
+#### Update Firmwares
+EITHER, boot a management OS:
+- via temporarily installed OS on drives (Centos7)
+- via internal USB stick from manhattan
+- via USB boot, OOO commission, etc...
+
+OR, boot-update from ILO remote media:
+- may not work for all updates...
+
+UPDATE THESE: (see firmware update section below)
+- BIOS
+- Storage Controller (p420i, usually...)
+- Power Management
+- ILO 4
+- Network FlexLOM (one of many)
+- (optional) SAS Expander
+
+#### Finish Setup
 - clear RBSU nvram again
 - set up RBSU: UTC time, boot (CD, USB, NIC, HD)
+- set up arrays: F5<br>
+  Firmware SSA may not work...  See below for remote-media SSA boot.
 #### Hardware Standard
 - native storage: p420i 2GB cache
 - more storage: Dell Perc h310, crossflashed to LSI 9211-8i
