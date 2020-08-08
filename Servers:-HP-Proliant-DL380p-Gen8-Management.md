@@ -26,8 +26,9 @@ Boot Image: https://downloads.hpe.com/pub/softlib2/software1/cd/p355461430/v9692
 # Server Onboarding
 
 ## Hardware Standard
+All machines get these, at least:
 - native storage: p420i 2GB cache
-- more storage: Dell Perc h310, crossflashed to LSI 9211-8i
+- on PCIe riser: Dell Perc h310, crossflashed to LSI 9211-8i
 
 ## Checklist
 #### Very First
