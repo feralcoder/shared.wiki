@@ -68,6 +68,12 @@ REPLACING MOBO, SO....<BR>
 #### kerrigan:<br>
 RAM: 4x16 GB 14900 Hynix HMT42GR7AFR4C-RD
 
+- ILO 4: 
+- Power Management: 
+- Storage Controller p420i: 
+- NIC xxx: 
+- SAS Expander: 
+
 
 lawnmowerman (AUDIT - recent-ish updates)
 - ILO 4: 
@@ -82,9 +88,3 @@ bowman (AUDIT - recent-ish updates)
 - NIC xxx: 
 
 
-kerrigan (AUDIT - recent-ish updates)
-- ILO 4: 
-- Power Management: 
-- Storage Controller p420i: 
-- NIC xxx: 
-- SAS Expander: 
