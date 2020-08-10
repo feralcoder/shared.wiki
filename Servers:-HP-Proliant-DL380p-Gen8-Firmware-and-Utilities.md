@@ -35,7 +35,12 @@ https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_87c7db7c668f4fd2b9c9
 
 Online ROM Flash for Linux:<br>
 https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_84b8360ec9734362bab837f82b
-
+<pre>
+  [root@manhattan sdb]# rpm -ql firmware-ilo4-2.73-1.1.i386|grep -i 'scexe$'
+  /usr/lib/i386-linux-gnu/hp-scexe-compat/CP042663.scexe
+  /usr/lib/i386-linux-gnu/scexe-compat/CP042663.scexe
+  [root@manhattan sdb]# /usr/lib/i386-linux-gnu/scexe-compat/CP042663.scexe
+</pre>
 HP Lights-Out Online Config Utility for Linux:<br>
 https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_417dfa95f78547169ad939e26c
 
