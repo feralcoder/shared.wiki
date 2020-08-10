@@ -21,16 +21,32 @@ manhattan UP TO DATE 2020-08-07:<br>
 
 RAM: Ugh: 128GB: 8x16GB
 
-- 5x Samsung m393b2g70qh0-cmaq8 M:<br>
-  14900R-13-12-E2-D3
+16GB:
+
+- 5x Samsung M393B2G70QH0-CMAQ8 M:<br>
+  14900R-13-12-E2-D3<br>
+  1.5V
 
 - 3x Kingston KTD-PE316LV/16G:<br>
   12800R-11-13-E2<br>
   1.35V
 
-- 4x Micron MT36KSF2G72PZ-1G6E1FE
+- 4x Micron MT36KSF2G72PZ-1G6E1FE:<br>
   12800R-11-13-E2<br>
   1.35V
+
+- 4x Hynix HMT42GR7AFR4C-RD T8 AD:<br>
+  14900R-13-12-E2<br>
+  1.5V
+
+
+
+32GB:
+
+- 25x Hynix HMT84GL7AMR4C-RD MC AF:<br>
+  14900L-13-11-C0<br>
+  1.35V
+
 
 
 REPLACING MOBO, SO....<BR>
