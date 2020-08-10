@@ -18,6 +18,22 @@
 
 
 manhattan UP TO DATE 2020-08-07:<br>
+
+RAM: Ugh: 128GB: 8x16GB
+
+- 5x Samsung m393b2g70qh0-cmaq8 M:<br>
+  14900R-13-12-E2-D3
+
+- 3x Kingston KTD-PE316LV/16G:<br>
+  12800R-11-13-E2<br>
+  1.35V
+
+- 3x Micron MT36KSF2G72PZ-1G6E1FE
+  12800R-11-13-E2<br>
+  1.35V
+
+
+REPLACING MOBO, SO....<BR>
 - BIOS: Linux-1.5.9.5-2 (2014-08-02 --> 2019-05-24)
 - ILO 4: 2.73
 - Power Management: v3.3D
