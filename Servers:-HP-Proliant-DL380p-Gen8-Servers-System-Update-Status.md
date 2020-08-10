@@ -54,7 +54,7 @@ Move this.
 
 
 #### manhattan UP TO DATE 2020-08-07:<br>
-RAM: 116 12800 GB (short 16 GB): 8x 16 GB 1.35V Kingston / Micron<br>
+RAM: 116 GB, 12800 (short 16 GB): 8x 16 GB 1.35V Kingston / Micron<br>
 
 REPLACING MOBO, SO....<BR>
 - BIOS: Linux-1.5.9.5-2 (2014-08-02 --> 2019-05-24)
@@ -64,8 +64,8 @@ REPLACING MOBO, SO....<BR>
 - NIC Broadcom nx2: v2.18.44  ("MBI 7.10.33 to 7.14.79")
 
 #### neo:<br>
-Not yet a real thing.  No server ordered.  Currently lives in substandard shell, SuperMicro.
-RAM: 80 GB 14900 (short 3x16 GB): 5x16 GB 1.5V Samsung<br>
+Not yet a real thing.  No server ordered.  Currently lives in substandard shell, SuperMicro.<br>
+RAM: 80 GB, 14900 (short 3x16 GB): 5x16 GB 1.5V Samsung<br>
 
 - ILO 4: 
 - Power Management: 
@@ -75,7 +75,7 @@ RAM: 80 GB 14900 (short 3x16 GB): 5x16 GB 1.5V Samsung<br>
 
 
 #### kerrigan:<br>
-RAM: 64 14900 GB: 4x16 GB Hynix HMT42GR7AFR4C-RD
+RAM: 64 GB, 14900: 4x16 GB Hynix HMT42GR7AFR4C-RD
 
 - ILO 4: 
 - Power Management: 
