@@ -14,12 +14,9 @@
 
 <br><br>
 
-## Server Update Statii
+## RAM Details
+Move this.
 
-
-manhattan UP TO DATE 2020-08-07:<br>
-
-RAM: Ugh: 128GB: 8x16GB
 
 16GB:
 
@@ -49,6 +46,16 @@ RAM: Ugh: 128GB: 8x16GB
 
 
 
+
+<br><br>
+
+
+## Server Update Statii
+
+
+#### manhattan UP TO DATE 2020-08-07:<br>
+RAM: 128 GB (short 16 GB): 8x 16 GB 12800 1.35V Kingston / Micron<br>
+
 REPLACING MOBO, SO....<BR>
 - BIOS: Linux-1.5.9.5-2 (2014-08-02 --> 2019-05-24)
 - ILO 4: 2.73
@@ -57,6 +64,9 @@ REPLACING MOBO, SO....<BR>
 - NIC Broadcom nx2: v2.18.44  ("MBI 7.10.33 to 7.14.79")
 
 
+
+#### kerrigan:<br>
+RAM: 4x16 GB 14900 Hynix HMT42GR7AFR4C-RD
 
 
 lawnmowerman (AUDIT - recent-ish updates)
