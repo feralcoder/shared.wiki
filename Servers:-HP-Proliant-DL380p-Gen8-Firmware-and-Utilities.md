@@ -109,6 +109,13 @@ Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_c4fd6fcbe4
 #### Backplane Expander
 3.30(B) (30 Mar 2015)<br>
 Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_cf50ab7b3cfe47888831b05c06&swEnvOid=4176
+<pre>
+  /usr/lib/x86_64-linux-gnu/hp-scexe-compat/CP025507.scexe
+  [root@manhattan sdb]# rpm -ql hp-firmware-smartarray-6bb114f7f5-3.30-2.x86_64 | grep scexe
+  /usr/lib/x86_64-linux-gnu/hp-scexe-compat
+  /usr/lib/x86_64-linux-gnu/hp-scexe-compat/CP025507.scexe
+  [root@manhattan sdb]# /usr/lib/x86_64-linux-gnu/hp-scexe-compat/CP025507.scexe
+</pre>
 
 #### Storage Controllers p220i, p222, p420i, p420, p421, p721m, p822
 8.32(2 Nov 2017)<br>
