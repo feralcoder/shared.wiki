@@ -106,7 +106,13 @@ Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_cf50ab7b3c
 #### Storage Controllers p220i, p222, p420i, p420, p421, p721m, p822
 8.32(2 Nov 2017)<br>
 Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_42b6aa58956a438aa85bd73d0f&swEnvOid=4176
-
+<pre>
+  [root@manhattan sdb]# rpm -ql hp-firmware-smartarray-46a4d957a7-8.32-1.1.x86_64|grep setup
+  /usr/lib/x86_64-linux-gnu/hp-firmware-smartarray-46a4d957a7-8.32-1.1/.hpsetup
+  /usr/lib/x86_64-linux-gnu/hp-firmware-smartarray-46a4d957a7-8.32-1.1/hpsetup
+  /usr/lib/x86_64-linux-gnu/hp-firmware-smartarray-46a4d957a7-8.32-1.1/libhpsetup.so
+  [root@manhattan sdb]# /usr/lib/x86_64-linux-gnu/hp-firmware-smartarray-46a4d957a7-8.32-1.1/hpsetup
+</pre>
 
 <br><br>
 
