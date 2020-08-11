@@ -51,6 +51,12 @@ https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_417dfa95f78547169ad9
 Firmware - Online Linux Update: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_f999a22b47af43ca897c0835be<br>
 Firmware - USB Key, broken?: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_a300316c0840482a976d843730<br>
 
+<pre>
+  [root@manhattan sdb]# rpm -ql firmware-system-p70-2019.05.24-1.1.i386 | grep hpset
+  /usr/lib/i386-linux-gnu/firmware-system-p70-2019.05.24-1.1/hpsetup
+  [root@manhattan sdb]# /usr/lib/i386-linux-gnu/firmware-system-p70-2019.05.24-1.1/hpsetup
+</pre>
+
 <br><br>
 
 ## Network
