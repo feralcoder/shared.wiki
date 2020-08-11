@@ -44,8 +44,9 @@ Move this.
   14900L-13-11-C0<br>
   1.35V
 
-
-
+- 8x Hynix HMT84GL7AMR4C-RD MC AB:<br>
+  14900L-13-12-C0<br>
+  1.5V
 
 <br><br>
 
@@ -84,7 +85,7 @@ Firmware:
 
 
 #### kerrigan:<br>
-CPU: Dual E5-2630Lv2 6c 60w 1600 15935 (1607)<br>
+CPU: Dual E5-2630L 6c 60w 1333 5435(1163)<br>
 RAM: 64 GB, 14900: 4x16 GB Hynix HMT42GR7AFR4C-RD<br>
 FlexLOM: 331FLR 4x 1GB BCM5719<br>
 
@@ -113,7 +114,7 @@ Firmware:
 - NIC xxx: 
 
 bowman (AUDIT - recent-ish updates)
-CPU: ???<br>
+CPU: Dual E5-2650Lv2 10c 70w 1600 13788 (1051)<br>
 RAM: ???<br>
 FlexLOM: ???<br>
 
