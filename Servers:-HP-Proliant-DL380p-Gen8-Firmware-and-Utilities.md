@@ -17,8 +17,18 @@
 
 <br><br>
 
-## Firmware Downloads For RHEL7:<br>
+## Firmware Downloads For RHEL7
 https://support.hpe.com/hpesc/public/km/product/5194969/HPE-ProLiant-DL380p-Gen8-Server?ismnp=0&l5oid=5177957#t=DriversandSoftware&sort=relevancy&layout=table&numberOfResults=25&f:@kmswsoftwaretypekey=[swt8000029]&f:@kmswtargetproductenvironmentlatest=[5194969_Red%20Hat%20Enterprise%20Linux%207%20Server]&hpe=1
+
+## Software Downloads For RHEL7
+https://support.hpe.com/hpesc/public/km/product/5194969/HPE-ProLiant-DL380p-Gen8-Server?ismnp=0&l5oid=5177957#t=DriversandSoftware&sort=relevancy&numberOfResults=25&f:@kmswsoftwaretypekey=[swt8000078]&f:@kmswtargetproductenvironmentlatest=[5194969_Red%20Hat%20Enterprise%20Linux%207%20Server]
+
+<br><br>
+
+## Intelligent Provisioning ( 2020-08-07: latest is 2.73-2020-02 )
+When to reinstall this?<br>
+After nvram clear, at least.<br>
+https://www.storagereview.com/news/hpe-releases-ilo-4-2-70-firmware-update
 
 
 <br><br>
