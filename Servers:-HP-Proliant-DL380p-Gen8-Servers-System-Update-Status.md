@@ -56,7 +56,7 @@ Move this.
 #### manhattan UP TO DATE 2020-08-07:<br>
 CPU: ???<br>
 RAM: 116 GB, 12800 (short 16 GB): 8x 16 GB 1.35V Kingston / Micron<br>
-FlexLOM: 533FLR-T<br>
+FlexLOM: 533FLR-T 2x 10GB BCM57810:
 
 REPLACING MOBO, SO....<BR>
 Firmware:
@@ -64,8 +64,7 @@ Firmware:
 - ILO 4: 2.73
 - Power Management: v3.3D
 - Storage Controler p420i: v8.32
-- NIC: 533FLR-T 2x 10GB BCM57810:
-  Broadcom nx2: v2.18.44  ("MBI 7.10.33 to 7.14.79")
+- NIC: Broadcom nx2: v2.18.44  ("MBI 7.10.33 to 7.14.79")
 
 #### neo:<br>
 Not yet a real thing.  No server ordered.  Currently lives in substandard shell, SuperMicro.<br>
@@ -84,16 +83,14 @@ Firmware:
 #### kerrigan:<br>
 CPU: ???<br>
 RAM: 64 GB, 14900: 4x16 GB Hynix HMT42GR7AFR4C-RD<br>
-FlexLOM: 331FLR<br>
+FlexLOM: 331FLR 4x 1GB BCM5719<br>
 
 Firmware:
 - BIOS: Linux-1.5.9.5-2 (2015-07-01 --> 2019-05-24)
 - ILO 4: 2.54 --> 2.73
 - Power Management: v3.3D
 - Storage Controller p420i: v8.32 
-- NIC 331FLR 4x 1GB BCM5719:
-  Broadcom NX1
-  v2.17.6 (15.2.51 to 17.4.41)
+- NIC Broadcom NX1: v2.17.6 (15.2.51 to 17.4.41)
 - SAS Expander: 
 
 
