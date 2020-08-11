@@ -49,6 +49,12 @@ https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_417dfa95f78547169ad9
 ## BIOS
 2.1.0.0 (1 Apr 2016)<br>
 Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_a300316c0840482a976d843730<br>
+<pre>
+  [root@manhattan sdb]# rpm -ql hp-firmware-powerpic-gen8-3.3-4.i386 | grep hpsetup
+  /usr/lib/i386-linux-gnu/hp-firmware-powerpic-gen8-3.3-4/.hpsetup
+  /usr/lib/i386-linux-gnu/hp-firmware-powerpic-gen8-3.3-4/hpsetup
+  [root@manhattan sdb]# /usr/lib/i386-linux-gnu/hp-firmware-powerpic-gen8-3.3-4/hpsetup
+</pre>
 
 <br><br>
 
