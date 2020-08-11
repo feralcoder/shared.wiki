@@ -20,11 +20,11 @@ Move this.
 
 16GB:
 
-- 5x Samsung M393B2G70QH0-CMAQ8 M:<br>
+- 5x (+3) Samsung M393B2G70QH0-CMAQ8 M:<br>
   14900R-13-12-E2-D3<br>
   1.5V
 
-- 3x Kingston KTD-PE316LV/16G:<br>
+- 3x (+1) Kingston KTD-PE316LV/16G:<br>
   12800R-11-13-E2<br>
   1.35V
 
