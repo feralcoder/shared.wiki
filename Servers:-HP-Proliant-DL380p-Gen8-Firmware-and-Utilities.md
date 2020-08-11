@@ -48,7 +48,8 @@ https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_417dfa95f78547169ad9
 
 ## BIOS
 2.1.0.0 (1 Apr 2016)<br>
-Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_a300316c0840482a976d843730<br>
+Firmware - Online Linux Update: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_f999a22b47af43ca897c0835be<br>
+Firmware - USB Key, broken?: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_a300316c0840482a976d843730<br>
 
 <br><br>
 
