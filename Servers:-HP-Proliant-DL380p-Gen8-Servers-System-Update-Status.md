@@ -84,14 +84,14 @@ Firmware:
 
 
 #### kerrigan:<br>
-CPU: ???<br>
+CPU: Dual E5-2630Lv2 6c 60w 1600 15935 (1607)<br>
 RAM: 64 GB, 14900: 4x16 GB Hynix HMT42GR7AFR4C-RD<br>
 FlexLOM: 331FLR 4x 1GB BCM5719<br>
 
 Firmware:
 - BIOS: Linux-1.5.9.5-2 (2015-07-01 --> 2019-05-24)
 - ILO 4: 2.54 --> 2.73
-- Intelligent Provisioning: NOT UPDATED
+- Intelligent Provisioning: 1.71 (2019-02-21)
 - Power Management: v3.3D
 - Storage Controller p420i: v8.32 
 - NIC Broadcom NX1: v2.17.6 (15.2.51 to 17.4.41)
