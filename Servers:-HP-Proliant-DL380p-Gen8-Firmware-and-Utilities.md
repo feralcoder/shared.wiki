@@ -30,7 +30,8 @@ When to reinstall this?<br>
 After nvram clear, at least.<br>
 https://www.storagereview.com/news/hpe-releases-ilo-4-2-70-firmware-update<br>
 Download the iso.  Host it somewhere, eg here:<br>
-http://192.168.1.82:8080/share/proliant_dl380p/Intelligent_Provisioning/HPIP171.2019_0220.23.iso
+http://192.168.1.82:8080/share/proliant_dl380p/Intelligent_Provisioning/HPIP171.2019_0220.23.iso<br>
+Mount it over virtual media, boot it.
 
 <br><br>
 
