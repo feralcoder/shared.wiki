@@ -86,7 +86,7 @@ RAM: 64 GB, 14900: 4x16 GB Hynix HMT42GR7AFR4C-RD<br>
 FlexLOM: 331FLR<br>
 
 Firmware:
-- ILO 4: 
+- ILO 4: 2.54 --> 2.73
 - Power Management: 
 - Storage Controller p420i: 
 - NIC xxx: 
