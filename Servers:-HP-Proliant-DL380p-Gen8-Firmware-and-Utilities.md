@@ -25,11 +25,12 @@ https://support.hpe.com/hpesc/public/km/product/5194969/HPE-ProLiant-DL380p-Gen8
 
 <br><br>
 
-## Intelligent Provisioning ( 2020-08-07: latest is 2.73-2020-02 )
+## Intelligent Provisioning ( 1.71 - 2019-02-21 )
 When to reinstall this?<br>
 After nvram clear, at least.<br>
-https://www.storagereview.com/news/hpe-releases-ilo-4-2-70-firmware-update
-
+https://www.storagereview.com/news/hpe-releases-ilo-4-2-70-firmware-update<br>
+Download the iso.  Host it somewhere, eg here:<br>
+http://192.168.1.82:8080/share/dl380p_Intelligent_Provisioning/HPIP171.2019_0220.23.iso
 
 <br><br>
 
