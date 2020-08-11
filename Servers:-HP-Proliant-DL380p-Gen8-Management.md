@@ -84,4 +84,4 @@ Download: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_024fe3a9a1
 User Guide: https://support.hpe.com/hpesc/public/docDisplay?docId=c03909334<br>
 
 Download, unzip, and host the iso somewhere, like maybe:<br>
-http://192.168.1.82:8080/share/ssaoffline-3.10-3.0-x86_signed/ssaoffline-3.10-3.0.iso<br>
+http://192.168.1.82:8080/share/proliant_dl380p/ssaoffline-3.10-3.0-x86_signed/ssaoffline-3.10-3.0.iso<br>
