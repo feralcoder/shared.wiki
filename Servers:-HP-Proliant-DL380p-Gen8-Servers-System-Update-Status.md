@@ -64,7 +64,8 @@ Firmware:
 - ILO 4: 2.73
 - Power Management: v3.3D
 - Storage Controler p420i: v8.32
-- NIC Broadcom nx2 (533FLR-T 2x 10GB BCM57810): v2.18.44  ("MBI 7.10.33 to 7.14.79")
+- NIC: 533FLR-T 2x 10GB BCM57810:
+  Broadcom nx2: v2.18.44  ("MBI 7.10.33 to 7.14.79")
 
 #### neo:<br>
 Not yet a real thing.  No server ordered.  Currently lives in substandard shell, SuperMicro.<br>
@@ -90,7 +91,9 @@ Firmware:
 - ILO 4: 2.54 --> 2.73
 - Power Management: v3.3D
 - Storage Controller p420i: v8.32 
-- NIC Broadcom NX1 (331FLR: 4x 1GB BCM5719): v2.17.6 (15.2.51 to 17.4.41)
+- NIC 331FLR 4x 1GB BCM5719:
+  Broadcom NX1
+  v2.17.6 (15.2.51 to 17.4.41)
 - SAS Expander: 
 
 
