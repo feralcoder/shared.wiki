@@ -63,6 +63,7 @@ Firmware:
 - BIOS: Linux-1.5.9.5-2 (2014-08-02 --> 2019-05-24)
 - ILO 4: 2.73
 - Power Management: v3.3D
+- Intelligent Provisioning: NOT UPDATED
 - Storage Controler p420i: v8.32
 - NIC: Broadcom nx2: v2.18.44  ("MBI 7.10.33 to 7.14.79")
 
@@ -73,7 +74,9 @@ RAM: 80 GB, 14900 (short 3x16 GB): 5x16 GB 1.5V Samsung<br>
 FlexLOM:<br>
 
 Firmware:
+- BIOS:
 - ILO 4: 
+- Intelligent Provisioning: NOT UPDATED
 - Power Management: 
 - Storage Controller p420i: 
 - NIC xxx: 
@@ -88,6 +91,7 @@ FlexLOM: 331FLR 4x 1GB BCM5719<br>
 Firmware:
 - BIOS: Linux-1.5.9.5-2 (2015-07-01 --> 2019-05-24)
 - ILO 4: 2.54 --> 2.73
+- Intelligent Provisioning: NOT UPDATED
 - Power Management: v3.3D
 - Storage Controller p420i: v8.32 
 - NIC Broadcom NX1: v2.17.6 (15.2.51 to 17.4.41)
@@ -100,7 +104,9 @@ RAM: ???<br>
 FlexLOM: ???<br>
 
 Firmware:
+- BIOS:
 - ILO 4: 
+- Intelligent Provisioning: NOT UPDATED
 - Power Management: 
 - Storage Controller p420i: 
 - NIC xxx: 
@@ -111,7 +117,9 @@ RAM: ???<br>
 FlexLOM: ???<br>
 
 Firmware:
+- BIOS:
 - ILO 4: 
+- Intelligent Provisioning: NOT UPDATED
 - Power Management: 
 - Storage Controller p420i: 
 - NIC xxx: 
