@@ -56,7 +56,7 @@ Move this.
 #### manhattan UP TO DATE 2020-08-07:<br>
 CPU: ???<br>
 RAM: 116 GB, 12800 (short 16 GB): 8x 16 GB 1.35V Kingston / Micron<br>
-FlexLOM: 533FLR-T 2x 10GB BCM57810:
+FlexLOM: 533FLR-T 2x 10GB BCM57810
 
 REPLACING MOBO, SO....<BR>
 Firmware:
