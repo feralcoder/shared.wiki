@@ -95,7 +95,8 @@ Firmware:
 - Power Management: v3.3D
 - Storage Controller p420i: v8.32 
 - NIC Broadcom NX1: v2.17.6 (15.2.51 to 17.4.41)
-- SAS Expander: 
+- SAS Expander: Gen8 ServBP 25+2 from [2.16] to [3.30]
+
 
 
 lawnmowerman (AUDIT - recent-ish updates)
