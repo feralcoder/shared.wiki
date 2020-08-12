@@ -53,13 +53,30 @@ Move this.
 
 ## Server Update Statii
 
+#### bowman (AUDIT - recent-ish updates)
+CPU: Dual E5-2650Lv2 10c 70w 1600 13788 (1051)<br>
+RAM: 256 GB, 14900: 8x 32 GB 1.5V Hynxix)<br>
+FlexLOM: 331FLR 4x 1GB BCM5719<br>
+<br>
+
+Firmware:
+- BIOS: Linux-1.5.9.5-2 (Already Updated to 2019-05-24)
+- ILO 4: 2.73
+- Intelligent Provisioning: NOT UPDATED
+- Power Management: v3.3D
+- Storage Controller p420i: 3.22 -> 8.32
+- NIC Broadcom NX1: v2.17.6 (15.2.51 to 17.4.41)
+
+
+
+
 
 #### manhattan UP TO DATE 2020-08-07:<br>
 CPU: ???<br>
 RAM: 116 GB, 12800 (short 16 GB): 8x 16 GB 1.35V Kingston / Micron<br>
 FlexLOM: 533FLR-T 2x 10GB BCM57810
 
-REPLACING MOBO, SO....<BR>
+REPLACING MOBO, SO....<BR> 
 Firmware:
 - BIOS: Linux-1.5.9.5-2 (2014-08-02 --> 2019-05-24)
 - ILO 4: 2.73
@@ -68,23 +85,8 @@ Firmware:
 - Storage Controler p420i: v8.32
 - NIC: Broadcom nx2: v2.18.44  ("MBI 7.10.33 to 7.14.79")
 
-#### neo:<br>
-Not yet a real thing.  No server ordered.  Currently lives in substandard shell, SuperMicro.<br>
-CPU: ???<br>
-RAM: 80 GB, 14900 (short 3x16 GB): 5x16 GB 1.5V Samsung<br>
-FlexLOM:<br>
 
-Firmware:
-- BIOS:
-- ILO 4: 
-- Intelligent Provisioning: NOT UPDATED
-- Power Management: 
-- Storage Controller p420i: 
-- NIC xxx: 
-- SAS Expander: 
-
-
-#### kerrigan:<br>
+#### kerrigan:  UP TO DATE 2020-08-07:<br>
 CPU: Dual E5-2630L 6c 60w 1333 5435(1163)<br>
 RAM: 64 GB, 14900: 4x16 GB Hynix HMT42GR7AFR4C-RD<br>
 FlexLOM: 331FLR 4x 1GB BCM5719<br>
@@ -113,10 +115,13 @@ Firmware:
 - Storage Controller p420i: 
 - NIC xxx: 
 
-bowman (AUDIT - recent-ish updates)
-CPU: Dual E5-2650Lv2 10c 70w 1600 13788 (1051)<br>
-RAM: ???<br>
-FlexLOM: ???<br>
+
+
+#### neo:<br>
+Not yet a real thing.  No server ordered.  Currently lives in substandard shell, SuperMicro.<br>
+CPU: ???<br>
+RAM: 80 GB, 14900 (short 3x16 GB): 5x16 GB 1.5V Samsung<br>
+FlexLOM:<br>
 
 Firmware:
 - BIOS:
@@ -125,5 +130,5 @@ Firmware:
 - Power Management: 
 - Storage Controller p420i: 
 - NIC xxx: 
-
+- SAS Expander: 
 
