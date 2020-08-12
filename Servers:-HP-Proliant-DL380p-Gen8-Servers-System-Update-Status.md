@@ -64,7 +64,7 @@ Firmware:
 - BIOS:
 - ILO 4: 2.73
 - Intelligent Provisioning: NOT UPDATED
-- Power Management: 
+- Power Management: v3.3D 
 - Storage Controller p420i:  6.00 -> 8.32
 - NIC Broadcom NX1: v2.17.6 (16.4.1 to 17.4.41)
 
