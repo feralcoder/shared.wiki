@@ -53,6 +53,23 @@ Move this.
 
 ## Server Update Statii
 
+
+
+#### lawnmowerman (AUDIT - recent-ish updates)
+CPU: ???<br>
+RAM: ???<br>
+FlexLOM: ???<br>
+
+Firmware:
+- BIOS:
+- ILO 4: 
+- Intelligent Provisioning: NOT UPDATED
+- Power Management: 
+- Storage Controller p420i: 
+- NIC xxx: 
+
+
+
 #### bowman   UP TO DATE 2020-08-11:
 CPU: Dual E5-2650Lv2 10c 70w 1600 13788 (1051)<br>
 RAM: 256 GB, 14900: 8x 32 GB 1.5V Hynix<br>
@@ -100,20 +117,6 @@ Firmware:
 - NIC Broadcom NX1: v2.17.6 (15.2.51 to 17.4.41)
 - SAS Expander: Gen8 ServBP 25+2 from [2.16] to [3.30]
 
-
-
-#### lawnmowerman (AUDIT - recent-ish updates)
-CPU: ???<br>
-RAM: ???<br>
-FlexLOM: ???<br>
-
-Firmware:
-- BIOS:
-- ILO 4: 
-- Intelligent Provisioning: NOT UPDATED
-- Power Management: 
-- Storage Controller p420i: 
-- NIC xxx: 
 
 
 
