@@ -56,9 +56,9 @@ Move this.
 
 
 #### lawnmowerman (AUDIT - recent-ish updates)
-CPU: ???<br>
-RAM: ???<br>
-FlexLOM: ???<br>
+CPU: Dual E5-2650v2 8c 95w 1866 18814 (1686)<br>
+RAM: 768 GB, 104900: 24x 32 GB 1.35V Hynix<br>
+FlexLOM: <br>
 
 Firmware:
 - BIOS:
