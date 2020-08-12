@@ -62,7 +62,7 @@ FlexLOM: 331FLR 4x 1GB BCM5719<br>
 Firmware:
 - BIOS: Linux-1.5.9.5-2 (Already Updated to 2019-05-24)
 - ILO 4: 2.73
-- Intelligent Provisioning: NOT UPDATED
+- Intelligent Provisioning: 1.71 (2019-02-21)
 - Power Management: v3.3D
 - Storage Controller p420i: 3.22 -> 8.32
 - NIC Broadcom NX1: v2.17.6 (15.2.51 to 17.4.41)
