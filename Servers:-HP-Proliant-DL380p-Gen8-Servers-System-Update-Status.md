@@ -53,7 +53,7 @@ Move this.
 
 ## Server Update Statii
 
-#### bowman (AUDIT - recent-ish updates)
+#### bowman   UP TO DATE 2020-08-11:
 CPU: Dual E5-2650Lv2 10c 70w 1600 13788 (1051)<br>
 RAM: 256 GB, 14900: 8x 32 GB 1.5V Hynxix)<br>
 FlexLOM: 331FLR 4x 1GB BCM5719<br>
@@ -71,7 +71,7 @@ Firmware:
 
 
 
-#### manhattan UP TO DATE 2020-08-07:<br>
+#### manhattan UP TO DATE 2020-08-07:
 CPU: ???<br>
 RAM: 116 GB, 12800 (short 16 GB): 8x 16 GB 1.35V Kingston / Micron<br>
 FlexLOM: 533FLR-T 2x 10GB BCM57810
@@ -86,7 +86,7 @@ Firmware:
 - NIC: Broadcom nx2: v2.18.44  ("MBI 7.10.33 to 7.14.79")
 
 
-#### kerrigan:  UP TO DATE 2020-08-07:<br>
+#### kerrigan:  UP TO DATE 2020-08-11:
 CPU: Dual E5-2630L 6c 60w 1333 5435(1163)<br>
 RAM: 64 GB, 14900: 4x16 GB Hynix HMT42GR7AFR4C-RD<br>
 FlexLOM: 331FLR 4x 1GB BCM5719<br>
