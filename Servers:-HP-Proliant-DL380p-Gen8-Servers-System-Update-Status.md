@@ -55,7 +55,7 @@ Move this.
 
 #### bowman   UP TO DATE 2020-08-11:
 CPU: Dual E5-2650Lv2 10c 70w 1600 13788 (1051)<br>
-RAM: 256 GB, 14900: 8x 32 GB 1.5V Hynxix<br>
+RAM: 256 GB, 14900: 8x 32 GB 1.5V Hynix<br>
 FlexLOM: 331FLR 4x 1GB BCM5719<br>
 <br>
 
