@@ -102,7 +102,7 @@ Firmware:
 
 
 
-lawnmowerman (AUDIT - recent-ish updates)
+#### lawnmowerman (AUDIT - recent-ish updates)
 CPU: ???<br>
 RAM: ???<br>
 FlexLOM: ???<br>
