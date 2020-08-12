@@ -57,16 +57,16 @@ Move this.
 
 #### lawnmowerman (AUDIT - recent-ish updates)
 CPU: Dual E5-2650v2 8c 95w 1866 18814 (1686)<br>
-RAM: 768 GB, 104900: 24x 32 GB 1.35V Hynix<br>
-FlexLOM: <br>
+RAM: 768 GB, 14900: 24x 32 GB 1.35V Hynix<br>
+FlexLOM: 331FLR 4x 1GB BCM5719<br>
 
 Firmware:
 - BIOS:
-- ILO 4: 
+- ILO 4: 2.73
 - Intelligent Provisioning: NOT UPDATED
 - Power Management: 
 - Storage Controller p420i: 
-- NIC xxx: 
+- NIC Broadcom NX1: v2.17.6 (16.4.1 to 17.4.41)
 
 
 
