@@ -29,11 +29,6 @@ Fast Hot:<br>
   14900R-13-12-E2<br>
   1.5V
 
-Slow Hot:<br>
-- (64GB slow hot OLDMANHATTAN) 4x Hynix HMT42GR7MFR4C-PB T3 AE:<br>
-  12800R-11-11-E2<br>
-  1.5V
-
 Slow Cool:<br>
 - (64GB slow cool) 3x (+1) Kingston KTD-PE316LV/16G:<br>
   12800R-11-13-E2<br>
@@ -42,6 +37,13 @@ Slow Cool:<br>
 - (64GB slow cool) 4x Micron MT36KSF2G72PZ-1G6E1FE:<br>
   12800R-11-13-E2<br>
   1.35V
+
+
+Slow Hot:<br>
+- (64GB slow hot OLDMANHATTAN) 4x Hynix HMT42GR7MFR4C-PB T3 AE:<br>
+  12800R-11-11-E2<br>
+  1.5V
+
 
 
 
