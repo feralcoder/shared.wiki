@@ -36,7 +36,9 @@ Move this.
   14900R-13-12-E2<br>
   1.5V
 
-
+- 4x Hynix HMT42GR7MFR4C-PB T3 AE:<br>
+  12800R-11-11-E2<br>
+  1.5V
 
 32GB:
 
@@ -63,7 +65,7 @@ FlexLOM: 331FLR 4x 1GB BCM5719<br>
 Firmware:
 - BIOS:
 - ILO 4: 2.73
-- Intelligent Provisioning: NOT UPDATED
+- Intelligent Provisioning: 1.71 (2019-02-21)
 - Power Management: v3.3D 
 - Storage Controller p420i:  6.00 -> 8.32
 - NIC Broadcom NX1: v2.17.6 (16.4.1 to 17.4.41)
