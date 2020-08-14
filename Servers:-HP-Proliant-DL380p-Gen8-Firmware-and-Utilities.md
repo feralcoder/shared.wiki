@@ -39,6 +39,9 @@ Mount it over virtual media, boot it.
 IS IT REAL?  HTML5 Console in ILO 2.70?<br>
 https://www.storagereview.com/news/hpe-releases-ilo-4-2-70-firmware-update
 
+HP Advanced ILO Trial License:<br>
+3N7NH- RLQYR- N95JD- WPVJH- HMLYW
+
 Online ROM Flash for Windows:<br>
 https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_025846b2035b42f7b85512741b
 
