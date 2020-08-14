@@ -74,12 +74,13 @@ FlexLOM: 533FLR-T 2x 10GB BCM57810
 
 REPLACING MOBO, SO....<BR> 
 Firmware:
-- BIOS: Linux-1.5.9.5-2 (2014-08-02 --> 2019-05-24)
-- ILO 4: 2.73
-- Power Management: v3.3D
-- Intelligent Provisioning: NOT UPDATED
-- Storage Controler p420i: v8.32
-- NIC: Broadcom nx2: v2.18.44  ("MBI 7.10.33 to 7.14.79")
+- BIOS: Linux-1.5.9.5-2 (XXX --> 2019-05-24)
+- ILO 4: XXX
+- Power Management: 3.1 --> 3.3D
+- Intelligent Provisioning: XXX
+- Storage Controler p420i: 3.54 -> 8.32
+- NIC Broadcom NX1: v2.17.6 (16.4.1 to 17.4.41)
+- OLD NIC: Broadcom nx2: v2.18.44  ("MBI 7.10.33 to 7.14.79")
 
 
 
