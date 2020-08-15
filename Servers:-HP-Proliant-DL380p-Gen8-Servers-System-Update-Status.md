@@ -72,7 +72,6 @@ CPU: ???<br>
 RAM: 116 GB, 12800 (short 16 GB): 8x 16 GB 1.35V Kingston / Micron<br>
 FlexLOM: 533FLR-T 2x 10GB BCM57810
 
-REPLACING MOBO, SO....<BR> 
 Firmware:
 - BIOS: Linux-1.5.9.5-2 (03/01/2013 --> 2019-05-24)
 - ILO 4: 2.73
