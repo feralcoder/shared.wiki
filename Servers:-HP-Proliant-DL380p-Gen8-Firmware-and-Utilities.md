@@ -104,6 +104,10 @@ Deets: https://support.hpe.com/hpesc/public/docDisplay?docId=c03897279&docLocale
 1.11.13 (10 Jan 2017)<br>
 Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_c4fd6fcbe4fd4390a0f2c915eb&swEnvOid=4176<br>
 
+#### 560FLR-SFP: 2x 10GB SFP+
+Deets: 
+
+
 
 <br><br>
 
