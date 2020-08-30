@@ -97,6 +97,13 @@ Deets: https://h20195.www2.hpe.com/v2/gethtml.aspx?docname=c04111383<br>
 
 2.18.44 (24 Oct 2016)<br>
 Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_0de208f0a8444cc9a5ab5352cc&swEnvOid=4176<br>
+<pre>
+  [root@manhattan sdb]# rpm -ql hp-firmware-nic-qlogic-nx2-2.18.44-1.1.x86_64 | grep hpsetup
+  /usr/lib/x86_64-linux-gnu/hp-firmware-nic-qlogic-nx2-2.18.44-1.1/.hpsetup
+  /usr/lib/x86_64-linux-gnu/hp-firmware-nic-qlogic-nx2-2.18.44-1.1/hpsetup
+  [root@manhattan sdb]# /usr/lib/x86_64-linux-gnu/hp-firmware-nic-qlogic-nx2-2.18.44-1.1/hpsetup
+</pre>
+
 
 #### 561FLR-T: 2x 10GB, HP Ethernet, Intel X540
 Deets: https://support.hpe.com/hpesc/public/docDisplay?docId=c03897279&docLocale=en_US
