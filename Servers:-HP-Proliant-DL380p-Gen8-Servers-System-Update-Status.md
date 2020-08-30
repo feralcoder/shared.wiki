@@ -65,6 +65,19 @@ Fast Hot:<br>
 ## Server Update Statii
 
 
+#### neo:<br>
+CPU: ???<br>
+RAM: ???<br>
+FlexLOM:<br>
+
+Firmware:
+- BIOS: Linux-1.5.9.5-2 (07/01/2015 --> 2019-05-24)
+- ILO 4: 2.30 --> 2.73
+- Intelligent Provisioning: NOT UPDATED
+- Power Management: 
+- Storage Controller p420i: 6.68 -> 8.32
+- NIC xxx: 
+- SAS Expander: NA
 
 
 #### manhattan UP TO DATE 2020-08-07:
@@ -129,20 +142,4 @@ Firmware:
 - SAS Expander: Gen8 ServBP 25+2 from [2.16] to [3.30]
 
 
-
-
-#### neo:<br>
-LFF server in transit.<br>
-CPU: ???<br>
-RAM: 80 GB, 14900 (short 3x16 GB): 5x16 GB 1.5V Samsung<br>
-FlexLOM:<br>
-
-Firmware:
-- BIOS:
-- ILO 4: 
-- Intelligent Provisioning: NOT UPDATED
-- Power Management: 
-- Storage Controller p420i: 
-- NIC xxx: 
-- SAS Expander: 
 
