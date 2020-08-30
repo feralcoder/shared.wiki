@@ -81,6 +81,11 @@ Too many network drivers to list here...<br>
 #### 366FLR: 4x 1GB, Intel i350-T4v2
 1.11.13 (10 Jan 2017)<br>
 Firmware?: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_c4fd6fcbe4fd4390a0f2c915eb&swEnvOid=4176<br>
+<pre>
+  [root@manhattan sdb]# rpm -ql firmware-nic-intel-1.15.56-1.1.x86_64|grep hps
+  /usr/lib/x86_64-linux-gnu/firmware-nic-intel-1.15.56-1.1/hpsetup
+  [root@manhattan sdb]# /usr/lib/x86_64-linux-gnu/firmware-nic-intel-1.15.56-1.1/hpsetup
+</pre>
 
 #### 331FLR: 4x 1GB, Broadcom BCM5719
 2.17.6 (26 Sep 2016)<br>
