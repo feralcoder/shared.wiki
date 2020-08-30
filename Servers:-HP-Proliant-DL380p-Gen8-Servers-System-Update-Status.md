@@ -66,15 +66,15 @@ Fast Hot:<br>
 
 
 #### neo:<br>
-CPU: ???<br>
-RAM: ???<br>
+CPU: Dual E5-2630Lv2 6c 60w 1600 15935 (1607)<br>
+RAM: 64 GB 12800: 4x 16 GB Micron MT36KSF2G72PZ-1G6E1FE<br>
 FlexLOM:<br>
 
 Firmware:
 - BIOS: Linux-1.5.9.5-2 (07/01/2015 --> 2019-05-24)
 - ILO 4: 2.30 --> 2.73
-- Intelligent Provisioning: NOT UPDATED
-- Power Management: 
+- Intelligent Provisioning: XXX 1.71 (2019-02-21)
+- Power Management: 3.0 --> 3.3D
 - Storage Controller p420i: 6.68 -> 8.32
 - NIC xxx: 
 - SAS Expander: NA
