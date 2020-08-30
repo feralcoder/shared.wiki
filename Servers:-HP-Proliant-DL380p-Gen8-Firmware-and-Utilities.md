@@ -110,6 +110,12 @@ Deets: https://support.hpe.com/hpesc/public/docDisplay?docId=c03897279&docLocale
 
 1.11.13 (10 Jan 2017)<br>
 Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_c4fd6fcbe4fd4390a0f2c915eb&swEnvOid=4176<br>
+<pre>
+  [root@manhattan sdb]# rpm -ql hp-firmware-nic-intel-1.11.13-1.1.x86_64 | grep hpset
+  /usr/lib/x86_64-linux-gnu/hp-firmware-nic-intel-1.11.13-1.1/.hpsetup
+  /usr/lib/x86_64-linux-gnu/hp-firmware-nic-intel-1.11.13-1.1/hpsetup
+  [root@manhattan sdb]# /usr/lib/x86_64-linux-gnu/hp-firmware-nic-intel-1.11.13-1.1/hpsetup
+</pre>
 
 #### 560FLR-SFP: 2x 10GB SFP+
 Deets: https://support.hpe.com/hpesc/public/docDisplay?docId=emr_na-c03705743#N102B5<br>
