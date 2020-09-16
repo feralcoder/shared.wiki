@@ -45,4 +45,4 @@ QUIET (Few Fast): Dual E5-2630Lv2 6c 60w 1600 15935 (1607)<br>
 BASELINE (Very Many Slow): Dual E5-2650Lv2 10c 70w 1600 13788 (1051)<br>
 FASTER (Many Fastest): Dual E5-2650v2 8c 95w 1866 18814 (1686)<br>
 FASTEST (Very Many Fast): Dual E5-2658v2 10c 95w 1866 18901 (1487)<br>
-
+FASTER THAN FASTEST: Dual E5-2690v2 10c 130w xxx 22110 (1756)<br>
