@@ -68,7 +68,7 @@ Fast Hot:<br>
 #### neo:<br>
 CPU: Dual E5-2630Lv2 6c 60w 1600 15935 (1607)<br>
 RAM: 64 GB 12800: 4x 16 GB Micron MT36KSF2G72PZ-1G6E1FE<br>
-FlexLOM:<br>
+FlexLOM: FlexLOM: 331FLR 4x 1GB BCM5719<br>
 
 Firmware:
 - BIOS: Linux-1.5.9.5-2 (07/01/2015 --> 2019-05-24)
@@ -83,7 +83,8 @@ Firmware:
 #### manhattan UP TO DATE 2020-08-07:
 CPU: Dual E5-2690v2 10c 130w xxx 22110 (1756)<br>
 RAM: 116 GB, 12800 (short 16 GB): 8x 16 GB 1.35V Kingston / Micron<br>
-FlexLOM: 533FLR-T 2x 10GB BCM57810
+FlexLOM: FlexLOM: 331FLR 4x 1GB BCM5719
+
 
 Firmware:
 - BIOS: Linux-1.5.9.5-2 (03/01/2013 --> 2019-05-24)
