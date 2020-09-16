@@ -103,7 +103,7 @@ RAM: 768 GB, 14900: 24x 32 GB 1.35V Hynix<br>
 FlexLOM: 331FLR 4x 1GB BCM5719<br>
 
 Firmware:
-- BIOS:
+- BIOS: Linux-1.5.9.5-2 (03/01/2013 --> 2019-05-24)
 - ILO 4: 2.73
 - Intelligent Provisioning: 1.71 (2019-02-21)
 - Power Management: v3.3D 
