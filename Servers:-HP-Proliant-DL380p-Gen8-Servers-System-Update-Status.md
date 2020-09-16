@@ -81,7 +81,7 @@ Firmware:
 
 
 #### manhattan UP TO DATE 2020-08-07:
-CPU: ???<br>
+CPU: Dual E5-2690v2 10c 130w xxx 22110 (1756)<br>
 RAM: 116 GB, 12800 (short 16 GB): 8x 16 GB 1.35V Kingston / Micron<br>
 FlexLOM: 533FLR-T 2x 10GB BCM57810
 
