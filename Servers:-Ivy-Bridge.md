@@ -31,6 +31,10 @@ Dual E5-2630Lv2 6c 60w 1600 15935 (1607)
 Dual E5-2650Lv2 10c 70w 1600 13788 (1051)
 Dual E5-2650v2 8c 95w 1866 18814 (1686)
 Dual E5-2658v2 10c 95w 1866 18901 (1487)
+
+HOT
+E5-2690v2 10c 130w xxx 13226 (1769)
+Dual E5-2690v2 10c 130w xxx 22110 (1756)
 </pre>
 This platform has a lot of headroom if I start feeling a little Texan, up to ~150W / socket.
 
