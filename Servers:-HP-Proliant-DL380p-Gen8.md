@@ -10,6 +10,7 @@
 [[(private) Feralcoder IAAS|https://github.com/feralcoder/workstation/wiki/feralcoder-IAAS]]<br>
 [[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
 [[(private) Proliant Storage Management|https://github.com/feralcoder/workstation/wiki/OOO:-Proliant-Storage-Management]]<br>
+[[(private) OOO Server Details|https://github.com/feralcoder/workstation/wiki/OOO-Server-Details]]<br>
 
 <br><br>
 
@@ -29,6 +30,7 @@ Here we are.
 
 
 ## Management
+[[(private) OOO Server Details|https://github.com/feralcoder/workstation/wiki/OOO-Server-Details]]<br>
 [[Servers: HP Proliant DL380p Gen8 Management]]<br>
 Product Overview: https://support.hpe.com/hpesc/public/docDisplay?docId=emr_na-c03235277<br>
 
