@@ -9,13 +9,6 @@
 [[(private) Feralcoder IAAS|https://github.com/feralcoder/workstation/wiki/feralcoder-IAAS]]<br>
 [[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
 
-## STUFF
-## OpenStack Hosts
-
-
-#### Other Servers
-[[SuperMicro Trash|SUPERMICRO X9 MOTHERBOARDS]]: These were intended to be stack machines, but they are buggy and fragile, and have been problematic to control.<br>
-
 
 ### Networking
 [[OOO Networks]]<br>
