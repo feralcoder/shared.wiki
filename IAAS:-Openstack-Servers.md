@@ -23,8 +23,8 @@
 ## The Servers
 [[HP Proliant DL380p Gen8|Servers: HP Proliant DL380p Gen8]].  Every OpenStack server is some form of this, in the end.<br>
 [[HP Proliant DL380p Gen8 Management|Servers: HP Proliant DL380p Gen8 Management]]<br>
-[[HP Proliant DL380p Gen8 Servers System Update Status|Servers: HP Proliant DL380p Gen8 Servers System Update Status]]<br>
 [[HP Proliant DL380p Gen8 Firmware and Utilities|Servers: HP Proliant DL380p Gen8 Firmware and Utilities]]<br>
+[[HP Proliant DL380p Gen8 Servers System Update Status|Servers: HP Proliant DL380p Gen8 Servers System Update Status]]<br>
 
 
 manhattan (x.x.x.202):<br>
