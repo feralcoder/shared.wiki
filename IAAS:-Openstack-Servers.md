@@ -9,17 +9,11 @@
 [[(private) Feralcoder IAAS|https://github.com/feralcoder/workstation/wiki/feralcoder-IAAS]]<br>
 [[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
 
-[[Servers: HP Proliant DL380p Gen8]]<br>
-[[Servers: HP Proliant DL380p Gen8 Management]]<br>
-[[Servers: HP Proliant DL380p Gen8 Servers System Update Status]]<br>
-[[Servers: HP Proliant DL380p Gen8 Firmware and Utilities]]<br>
 
-
-### Networking
+#### Networking
 [[(private) OOO Networks|https://github.com/feralcoder/workstation/wiki/OOO-Networks]]<br>
 [[(private) feralcoder Network|https://github.com/feralcoder/workstation/wiki/feralcoder-Network]]<br>
-
-Implemented on: [[(private) Network: HP ProCurve 2910al|https://github.com/feralcoder/workstation/wiki/Network:-HP-Procurve-2910al]] switches.
+[[(private) Network: HP ProCurve 2910al|https://github.com/feralcoder/workstation/wiki/Network:-HP-Procurve-2910al]]<br>
 
 <br><br>
 
@@ -28,6 +22,10 @@ Implemented on: [[(private) Network: HP ProCurve 2910al|https://github.com/feral
 
 ## The Servers
 [[HP Proliant DL380p Gen8|Servers: HP Proliant DL380p Gen8]].  Every OpenStack server is some form of this, ATM.
+[[HP Proliant DL380p Gen8 Management|Servers: HP Proliant DL380p Gen8 Management]]<br>
+[[Servers: HP Proliant DL380p Gen8 Servers System Update Status]]<br>
+[[Servers: HP Proliant DL380p Gen8 Firmware and Utilities]]<br>
+
 
 manhattan (x.x.x.202):<br>
 lawnmowerman (x.x.x.204):<br>
