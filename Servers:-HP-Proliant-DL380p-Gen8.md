@@ -21,6 +21,11 @@ Because they're loud AF.
 Here we are.
 
 <br><br>
+## Where Used
+[[IAAS: Openstack Servers]]<br>
+[[Servers: External Storage Chassis]] - Gutted and hacked, use for drive cages and backplanes?<br>
+
+<br><br>
 
 
 ## Management
@@ -36,16 +41,6 @@ Product Overview: https://support.hpe.com/hpesc/public/docDisplay?docId=emr_na-c
 
 
 
-## Where Used
-[[IAAS: Openstack Undercloud Servers]]<br>
-[[IAAS: Openstack Overcloud Servers]]<br>
-[[Servers: External Storage Chassis]] - Gutted and hacked, use for drive cages and backplanes?<br>
-
-#### Servers
-[[Servers: HP Proliant DL380p Gen8 Servers]]<br>
-
-
-<br><br>
 
 ## The Goods
 Based on Intel [[Ivy Bridge|Servers: Ivy Bridge]] architecture.
