@@ -8,7 +8,7 @@
 [[(private) Top Level Wiki|https://github.com/feralcoder/workstation/wiki]]<br>
 [[(private) Feralcoder IAAS|https://github.com/feralcoder/workstation/wiki/feralcoder-IAAS]]<br>
 [[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
-
+[[(private) OOO Server Details|https://github.com/feralcoder/workstation/wiki/OOO-Server-Details]]<br>
 
 #### Networking
 [[(private) OOO Networks|https://github.com/feralcoder/workstation/wiki/OOO-Networks]]<br>
@@ -26,7 +26,7 @@
 [[HP Proliant DL380p Gen8 Firmware and Utilities|Servers: HP Proliant DL380p Gen8 Firmware and Utilities]]<br>
 [[HP Proliant DL380p Gen8 Servers System Update Status|Servers: HP Proliant DL380p Gen8 Servers System Update Status]]<br>
 
-
+[[(private) OOO Server Details|https://github.com/feralcoder/workstation/wiki/OOO-Server-Details]]<br>
 manhattan (x.x.x.202):<br>
 lawnmowerman (x.x.x.204):<br>
 bowman (x.x.x.206):<br>
