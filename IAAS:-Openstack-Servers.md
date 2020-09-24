@@ -34,7 +34,8 @@ neo (x.x.x.208):<br>
 kerrigan (x.x.x.214):<br>
 
 ## Standardized Design
-All servers run dual-cpu E525XXLv2 configurations below 100W.  All use the same Flex-LOM module and NIC expansions, with identical cabinet cabling (*undercloud special and doc'd).  All have 
+All servers use the same Flex-LOM module and NIC expansions, with identical cabinet cabling (*undercloud special and doc'd).<br>
+All have same SAS controller in same slot on same riser: a [[(private) perc H310|https://github.com/feralcoder/workstation/wiki/LSI-SAS-Controller-Specs]] [[(private) crossflashed|https://github.com/feralcoder/workstation/wiki/Perc-Crossflash]] into HBA mode.<br>
 
 #### Overcloud Server Design
 Currently all [[Proliant DL380p Gen8's|Servers: HP Proliant DL380p Gen8]], I also tried:<br>
