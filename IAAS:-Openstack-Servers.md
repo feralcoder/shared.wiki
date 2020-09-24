@@ -20,9 +20,15 @@
 [[HP Proliant DL380p Gen8 Management|Servers: HP Proliant DL380p Gen8 Management]]<br>
 [[HP Proliant DL380p Gen8 Firmware and Utilities|Servers: HP Proliant DL380p Gen8 Firmware and Utilities]]<br>
 
-## DELETE?
-[[HP Proliant DL380p Gen8 Servers System Update Status|Servers: HP Proliant DL380p Gen8 Servers System Update Status]]<br>
 
+## Server Details
+[[HP Proliant DL380p Gen8 Server Details|Servers: HP Proliant DL380p Gen8 Server Details]]<br>
+
+manhattan (x.x.x.202):<br>
+lawnmowerman (x.x.x.204):<br>
+bowman (x.x.x.206):<br>
+neo (x.x.x.208):<br>
+kerrigan (x.x.x.214):<br>
 
 ## Standardized Design
 All servers use the same Flex-LOM module and NIC expansions, with identical cabinet cabling (*undercloud special and doc'd).<br>
@@ -48,16 +54,3 @@ EDIT - The Seagate 3TB ST3000NM0023 seems to be noise-neutral in the Proliants, 
 
 Each server has a SAS controller on the PCI-E riser, a [[(private) perc H310|https://github.com/feralcoder/workstation/wiki/LSI-SAS-Controller-Specs]] [[(private) crossflashed|https://github.com/feralcoder/workstation/wiki/Perc-Crossflash]] into HBA mode.<br>
 [[Servers: External Storage Chassis]]<br>
-
-
-
-## Server Details
-[[(private) OOO Server Details|https://github.com/feralcoder/workstation/wiki/OOO-Server-Details]]<br>
-[[(private) Proliant dl380p G8 System Update Status|https://github.com/feralcoder/workstation/wiki/OOO-dl380p-G8-System-Update-Status]]<br>
-[[(private) dl380p G8 RAM Inventory|https://github.com/feralcoder/workstation/wiki/OOO-dl380p-G8-RAM-Inventory]]<br>
-
-manhattan (x.x.x.202):<br>
-lawnmowerman (x.x.x.204):<br>
-bowman (x.x.x.206):<br>
-neo (x.x.x.208):<br>
-kerrigan (x.x.x.214):<br>
