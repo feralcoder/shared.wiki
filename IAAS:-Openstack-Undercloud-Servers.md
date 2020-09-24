@@ -14,15 +14,9 @@
 
 
 ## Server Platform
-~~[[HP Elitedesk 800 G3|Servers: HP Elitedesk 800 G3]]~~ - Corruption.  I need ECC, hardware RAID.<br>
 [[HP Proliant DL380p Gen8|Servers: HP Proliant DL380p Gen8]] - Like a bull that's also really good at ballet.<br>
+~~[[HP Elitedesk 800 G3|Servers: HP Elitedesk 800 G3]]~~ - Corruption.  I need ECC, hardware RAID.<br>
 
-### Temporary Server - ~~[[Supermicro X9DRx-xx|Servers: Supermicro X9DRx-xx]]~~
-I'm using an abominable SuperMicro to get by.  The shortcomings don't matter in this moment:
-- Reliability: short term need
-- IPMI problems: undercloud doesn't need management
-- Limited Network / Cards: undercloud needs are minimal
-- Memory problems: I own mobo and sticks, already proven
 
 The first solution ([[HP Elitedesk 800 G3|Servers: HP Elitedesk 800 G3]]) was insufficient - I started getting corruption, most likely due to memory, but possibly disk.  Supermicro has ECC RAM, solving the first possibility.  It's [[Ivy Bridge|Servers: Ivy Bridge]].
 
