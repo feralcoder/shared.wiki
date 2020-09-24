@@ -39,7 +39,7 @@ kerrigan (x.x.x.214):<br>
 ~~[[HP Elitedesk 800 G3|Servers: HP Elitedesk 800 G3]]~~ - Corruption.  I need ECC, hardware RAID.<br>
 
 
-The first solution ([[HP Elitedesk 800 G3|Servers: HP Elitedesk 800 G3]]) was insufficient - I started getting corruption, most likely due to memory, but possibly disk.  Supermicro might seem OK, it has ECC RAM, solving the first problem, and it's [[Ivy Bridge|Servers: Ivy Bridge]].  But [[Supermicro is also shit|Servers: Supermicro X9DRx-xx]]
+The first solution ([[HP Elitedesk 800 G3|Servers: HP Elitedesk 800 G3]]) was insufficient - I started getting corruption, most likely due to memory, but possibly disk.  Supermicro might seem OK, it has ECC RAM, solving the first problem, and it's [[Ivy Bridge|Servers: Ivy Bridge]].  But [[Supermicro is also shit|Servers: Supermicro X9DRx-xx]].
 
 A Proliant server solves all problems, at the cost of noise.
 
