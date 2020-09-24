@@ -12,7 +12,6 @@
 ## STUFF
 ## OpenStack Hosts
 
-[[feralcoder OpenStack Hardware]]
 
 #### Other Servers
 [[SuperMicro Trash|SUPERMICRO X9 MOTHERBOARDS]]: These were intended to be stack machines, but they are buggy and fragile, and have been problematic to control.<br>
