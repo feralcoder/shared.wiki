@@ -13,7 +13,7 @@
 <br><br>
 
 ## Server Update Status
-[[Servers: HP Proliant DL380p Gen8 Servers System Update Status]]
+[[Servers: HP Proliant DL380p Gen8 Server Details]]
 
 <br><br>
 
