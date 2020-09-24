@@ -47,7 +47,7 @@ A Proliant server solves all problems, at the cost of noise.
 ## Storage
 Only HP drives will be attached to the Proliants' i420 controllers, in the interest of quietude.  These will be kept to a minimum, in the interest of power.
 
-EDIT - The Seagate 3TB ST3000NM0023 seems to be noise-neutral in the Proliants, WRT fans.
+EDIT - The Seagate 3TB ST3000NM0023 seems to be noise-neutral in the Proliants, WRT fans.  Similar 6TB drives available, will test.
 
 Each server has a SAS controller on the PCI-E riser, a perc H310 crossflashed into HBA mode.<br>
 [[Servers: External Storage Chassis]]<br>
