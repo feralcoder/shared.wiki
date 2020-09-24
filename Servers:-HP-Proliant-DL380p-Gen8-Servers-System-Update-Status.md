@@ -7,7 +7,7 @@
 [[IAAS: Openstack Servers]]<br>
 
 
-#### Proliant-Related
+#### Proliant DL380p G8
 [[Servers: HP Proliant DL380p Gen8]]<br>
 [[Servers: HP Proliant DL380p Gen8 Management]]<br>
 [[Servers: HP Proliant DL380p Gen8 Firmware and Utilities]]<br>
