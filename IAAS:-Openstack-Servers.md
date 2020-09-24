@@ -33,11 +33,15 @@ bowman (x.x.x.206):<br>
 neo (x.x.x.208):<br>
 kerrigan (x.x.x.214):<br>
 
-#### Overcloud Server Platform
+## Standardized Design
+All servers run dual-cpu E525XXLv2 configurations below 100W.  All use the same Flex-LOM module and NIC expansions, with identical cabinet cabling (*undercloud special and doc'd).  All have 
+
+#### Overcloud Server Design
 Currently all [[Proliant DL380p Gen8's|Servers: HP Proliant DL380p Gen8]], I also tried:<br>
+
 ~~[[Supermicro X9DRx-xx|Servers: Supermicro X9DRx-xx]]~~ - This was a mistake, Supermicro is a total fraud.  All other misrepresentations and failures aside, the physical build quality on their "server" boards is lower than on any home-grade crap I've ever used.  EG, VGA ports snap and die when cats step on cables.
 
-#### Undercloud Server Platform
+#### Undercloud Server Design
 Currently all [[Proliant DL380p Gen8's|Servers: HP Proliant DL380p Gen8]]
 
 The first solution ([[HP Elitedesk 800 G3|Servers: HP Elitedesk 800 G3]]) was insufficient - I started getting corruption, most likely due to memory, but possibly disk.
@@ -50,5 +54,5 @@ Only HP drives will be attached to the Proliants' i420 controllers, in the inter
 
 EDIT - The Seagate 3TB ST3000NM0023 seems to be noise-neutral in the Proliants, WRT fans.  Similar 6TB drives available, will test.
 
-Each server has a SAS controller on the PCI-E riser, a perc H310 crossflashed into HBA mode.<br>
+Each server has a SAS controller on the PCI-E riser, a [[(private) perc H310|https://github.com/feralcoder/workstation/wiki/LSI-SAS-Controller-Specs]] [[(private) crossflashed|https://github.com/feralcoder/workstation/wiki/Perc-Crossflash]] into HBA mode.<br>
 [[Servers: External Storage Chassis]]<br>
