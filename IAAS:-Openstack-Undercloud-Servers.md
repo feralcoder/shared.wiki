@@ -14,13 +14,6 @@
 
 
 ## Server Platform
-[[HP Proliant DL380p Gen8|Servers: HP Proliant DL380p Gen8]] - Like a bull that's also really good at ballet.<br>
-~~[[HP Elitedesk 800 G3|Servers: HP Elitedesk 800 G3]]~~ - Corruption.  I need ECC, hardware RAID.<br>
-
-
-The first solution ([[HP Elitedesk 800 G3|Servers: HP Elitedesk 800 G3]]) was insufficient - I started getting corruption, most likely due to memory, but possibly disk.  Supermicro has ECC RAM, solving the first possibility.  It's [[Ivy Bridge|Servers: Ivy Bridge]].
-
-A Proliant server solves all problems, at the cost of noise.
 
 ### Future Correct Hardware- [[HP Proliant DL380p G8|Servers: HP Proliant DL380p Gen8]]
 ECC RAM plus hardware RAID1 should settle this reliability problem.  Based on [[Ivy Bridge|Servers: Ivy Bridge]].
