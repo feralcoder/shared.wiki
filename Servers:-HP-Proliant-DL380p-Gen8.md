@@ -3,6 +3,7 @@
 [[feralcoder Shared Top Level|Home]]<br>
 [[feralcoder IT|IT]]<br>
 [[Infrastructure as a Service]]<br>
+[[IAAS: Openstack Servers]]<br>
 
 #### Private
 [[(private) Top Level Wiki|https://github.com/feralcoder/workstation/wiki]]<br>
@@ -14,8 +15,7 @@
 
 
 ## Background
-#### I Avoided Enterprise Servers At Home
-Because they're loud AF.
+I avoided enterprise servers at home, because they're loud AF.
 
 #### But
 Here we are.
