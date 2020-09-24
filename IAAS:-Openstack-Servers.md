@@ -9,6 +9,11 @@
 [[(private) Feralcoder IAAS|https://github.com/feralcoder/workstation/wiki/feralcoder-IAAS]]<br>
 [[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
 
+[[Servers: HP Proliant DL380p Gen8]]<br>
+[[Servers: HP Proliant DL380p Gen8 Management]]<br>
+[[Servers: HP Proliant DL380p Gen8 Servers System Update Status]]<br>
+[[Servers: HP Proliant DL380p Gen8 Firmware and Utilities]]<br>
+
 
 ### Networking
 [[(private) OOO Networks|https://github.com/feralcoder/workstation/wiki/OOO-Networks]]<br>
