@@ -1,4 +1,3 @@
-
 ## Up-Links
 #### Public
 [[feralcoder Shared Top Level|Home]]<br>
@@ -16,18 +15,7 @@
 [[(private) Top Level Wiki|https://github.com/feralcoder/workstation/wiki]]<br>
 [[(private) Feralcoder IAAS|https://github.com/feralcoder/workstation/wiki/feralcoder-IAAS]]<br>
 
-<br><br>
 ## Server Details
 [[(private) OOO Server Details|https://github.com/feralcoder/workstation/wiki/OOO-Server-Details]]<br>
-
-
-## RAM Details
-Move this.
-
-
-<br><br>
-
-
-## Server Update Statii
-
-
+[[(private) Proliant dl380p G8 System Update Status|https://github.com/feralcoder/workstation/wiki/OOO-dl380p-G8-System-Update-Status]]<br>
+[[(private) dl380p G8 RAM Inventory|https://github.com/feralcoder/workstation/wiki/OOO-dl380p-G8-RAM-Inventory]]<br>
