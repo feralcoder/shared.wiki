@@ -11,10 +11,10 @@
 
 
 ### Networking
-[[OOO Networks]]<br>
-[[feralcoder Network]]<br>
+[[(private) OOO Networks|https://github.com/feralcoder/workstation/wiki/OOO-Networks]]<br>
+[[(private) feralcoder Network|https://github.com/feralcoder/workstation/wiki/feralcoder-Network]]<br>
 
-Implemented on: [[Network: HP ProCurve 2910al]] switches.
+Implemented on: [[(private) Network: HP ProCurve 2910al|https://github.com/feralcoder/workstation/wiki/Network:-HP-Procurve-2910al]] switches.
 
 <br><br>
 
