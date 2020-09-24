@@ -12,6 +12,38 @@
 #### Related
 [[IAAS: Openstack Undercloud Servers]]
 
+## STUFF
+## OpenStack Hosts
+
+[[feralcoder OpenStack Hardware]]
+
+#### Undercloud Roles
+This was an [[HP EliteDesk 800 G3 (public)|https://github.com/feralcoder/shared/wiki/Servers:-HP-EliteDesk-800-G3]]:<br>
+~~<b>hal</b> (192.168.127.212) : undercloud<br>~~
+
+This is an [[HP ProLiant dl380p Gen8 (public)|https://github.com/feralcoder/shared/wiki/Servers:-HP-Proliant-DL380p-Gen8]]:<br>
+<b>kerrigan</b> (192.168.127.214, https://192.168.1.215/) : undercloud<br>
+
+#### Overcloud Roles
+These are [[HP ProLiant dl380p Gen8 (public)|https://github.com/feralcoder/shared/wiki/Servers:-HP-Proliant-DL380p-Gen8]]:<br>
+<b>bowman</b> (192.168.127.206, https://192.168.1.207/) : controller<br>
+<b>lawnmowerman</b> (192.168.127.204, https://192.168.1.205/) : compute<br>
+
+#### Other Servers
+[[SuperMicro Trash|SUPERMICRO X9 MOTHERBOARDS]]: These were intended to be stack machines, but they are buggy and fragile, and have been problematic to control.<br>
+
+
+### Networking
+[[OOO Networks]]<br>
+[[feralcoder Network]]<br>
+
+Implemented on: [[Network: HP ProCurve 2910al]] switches.
+
+<br><br>
+
+
+
+
 ## The Servers
 
 manhattan (x.x.x.202):<br>
