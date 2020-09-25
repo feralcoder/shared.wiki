@@ -57,7 +57,7 @@ See firmware update section below to update these:
 
 ## Firmware Updates
 [[Servers: HP Proliant DL380p Gen8 Firmware and Utilities]]<br>
-[[Servers: HP Proliant DL380p Gen8 Servers System Update Status]]
+[[Servers: HP Proliant DL380p Gen8 Server Details]]
 
 
 <br><br>
