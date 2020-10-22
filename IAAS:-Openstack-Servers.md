@@ -31,7 +31,7 @@ All have same SAS controller in same slot on same riser: a [[(private) perc H310
 #### Overcloud Server Design
 Currently all [[Proliant DL380p Gen8's|Servers: HP Proliant DL380p Gen8]], I also tried:<br>
 
-~~[[Supermicro X9DRx-xx|Servers: Supermicro X9DRx-xx]]~~ - This was a mistake, Supermicro is a total fraud.  All other misrepresentations and failures aside, the physical build quality on their "server" boards is lower than on any home-grade crap I've ever used.  EG, VGA ports snap and die when cats step on cables.
+~~[[Supermicro X9DRx-xx|Servers: Supermicro X9DRx-xx]]~~ - This was a mistake, Supermicro is a total fraud.  All other misrepresentations and failures aside, the physical build quality on their "server" boards is lower than on any home-grade crap I've ever used.  For example, wafer-thin VGA ports snap and die when cats step on cables.
 
 #### Undercloud Server Design
 Currently all [[Proliant DL380p Gen8's|Servers: HP Proliant DL380p Gen8]]
