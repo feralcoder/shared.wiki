@@ -11,6 +11,12 @@ Core i7's have better integrated video and faster single-thread speeds relative 
 
 ASUS X79 Sabertooth _MAY_ support unbuffered ECC, manual is vaguely OK with it.
 
+# CPU SPECS
+<pre>
+type ($lowest ebay price)
+core_count(x hyperthreading), wattage, overall_speed / single-thread_speed
+</pre>
+
 ## Sandy Bridge Desktop (core i7)
 
 <pre>
