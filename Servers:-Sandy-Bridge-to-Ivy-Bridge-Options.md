@@ -20,6 +20,9 @@ core_count(x hyperthreading), wattage, overall_speed / single-thread_speed
 ## Sandy Bridge Desktop (core i7)
 
 <pre>
+i7-3820
+4(x2), 130W, 5869/1779
+
 i7-3930K ($70)
 6(x2), 130W, 8136/1740
 
