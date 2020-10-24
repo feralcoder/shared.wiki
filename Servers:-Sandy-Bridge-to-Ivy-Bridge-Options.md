@@ -2,6 +2,14 @@ Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 [[Infrastructure as a Service]]<br>
 One level up: [[Servers: Ivy Bridge]]<br>
 
+## Xeon vs Core i7
+Xeons support ECC RAM - single-bit errors will be corrected automatically, instead of crashing or silently writing corruptions to disk.  Requires ECC RAM.
+
+Xeons are available in much higher core counts, better at multi-tasking.
+
+Core i7's have better integrated video and faster single-thread speeds.
+
+ASUS X79 Sabertooth _MAY_ support unbuffered ECC, manual is vaguely OK with it.
 
 ## Sandy Bridge Desktop (core i7)
 
