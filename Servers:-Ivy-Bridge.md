@@ -35,8 +35,8 @@ HOT
 E5-2690v2 10c 130w xxx 13226 (1769)
 Dual E5-2690v2 10c 130w xxx 22110 (1756)
 </pre>
-This platform has a lot of headroom if I start feeling a little Texan, up to ~150W / socket.
-
+This platform has a lot of headroom if I start feeling a little Texan, up to ~150W / socket.<br>
+[[Sandy Bridge to Ivy Bridge Options]]
 
 # MY BUILDS
 QUIETEST (Very Few Fast Cores): SINGLE E5-2630Lv2 6c 60w 1600 10380 (1570)<br>
