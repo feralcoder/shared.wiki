@@ -3,7 +3,7 @@ Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 One level up: [[Servers: Ivy Bridge]]<br>
 
 
-## Sandy Bridge Server (core i7)
+## Sandy Bridge Desktop (core i7)
 
 <pre>
 i7-3930K ($70)
@@ -17,7 +17,7 @@ i7-3970X ($120)
 </pre>
 
 
-## Ivy Bridge Server (core i7)
+## Ivy Bridge Desktop (core i7)
 
 <pre>
 i7-4930K ($100)
