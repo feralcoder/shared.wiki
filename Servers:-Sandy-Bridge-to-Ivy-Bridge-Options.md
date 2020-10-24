@@ -7,7 +7,7 @@ Xeons support ECC RAM - single-bit errors will be corrected automatically, inste
 
 Xeons are available in much higher core counts, better at multi-tasking.
 
-Core i7's have better integrated video and faster single-thread speeds.
+Core i7's have better integrated video and faster single-thread speeds relative to overall speed.
 
 ASUS X79 Sabertooth _MAY_ support unbuffered ECC, manual is vaguely OK with it.
 
