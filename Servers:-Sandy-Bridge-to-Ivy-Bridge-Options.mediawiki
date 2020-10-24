@@ -3,7 +3,7 @@ Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 One level up: [[Servers: Ivy Bridge]]<br>
 
 
-!! Sandy Bridge Server (core i7)
+## Sandy Bridge Server (core i7)
 
 <pre>
 i7-3930K ($70)
@@ -17,7 +17,7 @@ i7-3970X ($120)
 </pre>
 
 
-!! Ivy Bridge Server (core i7)
+## Ivy Bridge Server (core i7)
 
 <pre>
 i7-4930K ($100)
@@ -30,7 +30,7 @@ i7-4960X ($250)
 
 
 
-!! Sandy Bridge Server (Xeon)
+## Sandy Bridge Server (Xeon)
 
 <pre>
 E5-1650 ($40)
@@ -54,7 +54,7 @@ E5-2670 ($35)
 
 
 
-!! Ivy Bridge Server (Xeon)
+## Ivy Bridge Server (Xeon)
 
 <pre>
 E5-2687W v2 ($180)
