@@ -9,6 +9,7 @@
 [[(private) Feralcoder IAAS|https://github.com/feralcoder/workstation/wiki/feralcoder-IAAS]]<br>
 [[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
 [[(private) OOO Server Details|https://github.com/feralcoder/workstation/wiki/OOO-Server-Details]]<br>
+[[(private) Server Management|https://github.com/feralcoder/workstation/wiki/Server-Management]]<br>
 
 #### Networking
 [[(private) OOO Networks|https://github.com/feralcoder/workstation/wiki/OOO-Networks]]<br>
