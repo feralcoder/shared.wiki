@@ -22,9 +22,6 @@
 [[HP Proliant DL380p Gen8 Firmware and Utilities|Servers: HP Proliant DL380p Gen8 Firmware and Utilities]]<br>
 
 
-## Server Details
-[[HP Proliant DL380p Gen8 Server Details|Servers: HP Proliant DL380p Gen8 Server Details]]<br>
-
 ## Standardized Design
 All servers use the same Flex-LOM module and NIC expansions, with identical cabinet cabling (*undercloud special and doc'd).<br>
 All have same SAS controller in same slot on same riser: a [[(private) perc H310|https://github.com/feralcoder/workstation/wiki/LSI-SAS-Controller-Specs]] [[(private) crossflashed|https://github.com/feralcoder/workstation/wiki/Perc-Crossflash]] into HBA mode.<br>
