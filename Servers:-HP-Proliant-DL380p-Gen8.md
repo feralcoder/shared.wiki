@@ -65,7 +65,6 @@ These make a big difference, but not enough.  More options I'm exploring include
 If I have to quiet these servers more, I can run them open-case with my modified narrow-ILM CPU coolers.  I should then be able to remove the stock hot-swap fans which can make so much noise.  Add a fiberglass air shroud for fun, learning, and efficiency.
 
 
-<br><br>
 
 ## Network
 FlexLOM options:<br>
@@ -75,9 +74,6 @@ FlexLOM options:<br>
    Broadcom Limited NetXtreme II BCM57810
 - 561FLR-T: 10 Gbit x2<br>HP Ethernet, Intel X540<br>
 
-
-
-<br><br>
 
 
 ## Memory
