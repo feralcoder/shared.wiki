@@ -27,8 +27,23 @@ https://support.hpe.com/hpesc/public/km/product/5194969/HPE-ProLiant-DL380p-Gen8
 
 # Do It To It
 
+## All-In-One: Service Pack for Proliant (SPP)
+Use Service Pack for ProLiant (SPP) Version 2017.04.0 to update all firmware at once.<br>
+This software requires an active license...  Somebody somewhere has an active license right now...<br>
+https://www.brainattic.org/download/hpe-spp/Gen8.1/<br>
+Docs: https://www.brainattic.org/download/hpe-spp/Gen8.1/docs/<br>
 
-## Intelligent Provisioning ( 1.71 - 2019-02-21 )
+Host the iso somewhere for mounting via ILO.  Here, done:<br>
+http://192.168.1.82:8080/share/proliant_dl380p/P03093_001_spp-Gen8.1-SPPGen81.4.iso
+
+Firmware can be updated interactively or automatically:
+- mount the CD-ROM iso image from ILO virtual media (or burn to disk or USB and boot that way...)
+- catch the boot prompt (30s timeout) and select Interactive Firmware Update
+    - or let it go to "Automatic" automatically
+
+## Piecemeal Updates
+
+#### Intelligent Provisioning ( 1.71 - 2019-02-21 )
 When to reinstall this?<br>
 After nvram clear, at least.<br>
 https://www.storagereview.com/news/hpe-releases-ilo-4-2-70-firmware-update<br>
@@ -37,7 +52,7 @@ http://192.168.1.82:8080/share/proliant_dl380p/Intelligent_Provisioning/HPIP171.
 Mount it over virtual media, boot it.
 
 
-## ILO ( 2020-08-07: latest is 2.73-2020-02 )
+#### ILO ( 2020-08-07: latest is 2.73-2020-02 )
 IS IT REAL?  HTML5 Console in ILO 2.70?<br>
 https://www.storagereview.com/news/hpe-releases-ilo-4-2-70-firmware-update
 
@@ -62,7 +77,7 @@ HP Lights-Out Online Config Utility for Linux:<br>
 https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_417dfa95f78547169ad939e26c
 
 
-## BIOS
+#### BIOS
 2.1.0.0 (1 Apr 2016)<br>
 Firmware - Online Linux Update: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_f999a22b47af43ca897c0835be<br>
 Firmware - USB Key, broken?: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_a300316c0840482a976d843730<br>
@@ -74,11 +89,11 @@ Firmware - USB Key, broken?: https://support.hpe.com/hpsc/swd/public/detail?swIt
 </pre>
 
 
-## Network
+#### Network
 Too many network drivers to list here...<br>
 [[Servers: HP Proliant DL380p Gen8 Network Drivers]]
 
-#### 366FLR: 4x 1GB, Intel i350-T4v2
+###### 366FLR: 4x 1GB, Intel i350-T4v2
 1.11.13 (10 Jan 2017)<br>
 Firmware?: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_c4fd6fcbe4fd4390a0f2c915eb&swEnvOid=4176<br>
 <pre>
@@ -87,7 +102,7 @@ Firmware?: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_c4fd6fcbe
   [root@manhattan sdb]# /usr/lib/x86_64-linux-gnu/firmware-nic-intel-1.15.56-1.1/hpsetup
 </pre>
 
-#### 331FLR: 4x 1GB, Broadcom BCM5719
+###### 331FLR: 4x 1GB, Broadcom BCM5719
 2.17.6 (26 Sep 2016)<br>
 Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_5f1856d6d88b42af909bab391e&swEnvOid=4176<br>
 <pre>
@@ -97,7 +112,7 @@ Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_5f1856d6d8
   [root@manhattan sdb]# /usr/lib/x86_64-linux-gnu/hp-firmware-nic-broadcom-2.17.6-1.1/hpsetup
 </pre>
 
-#### 533FLR-T: 2x 10GB, FlexFabric, QLogic 57810S (Broadcom nx2 BCM57810)
+###### 533FLR-T: 2x 10GB, FlexFabric, QLogic 57810S (Broadcom nx2 BCM57810)
 Deets: https://h20195.www2.hpe.com/v2/gethtml.aspx?docname=c04111383<br>
 
 2.18.44 (24 Oct 2016)<br>
@@ -110,7 +125,7 @@ Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_0de208f0a8
 </pre>
 
 
-#### 561FLR-T: 2x 10GB, HP Ethernet, Intel X540
+###### 561FLR-T: 2x 10GB, HP Ethernet, Intel X540
 Deets: https://support.hpe.com/hpesc/public/docDisplay?docId=c03897279&docLocale=en_US
 
 1.11.13 (10 Jan 2017)<br>
@@ -122,7 +137,7 @@ Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_c4fd6fcbe4
   [root@manhattan sdb]# /usr/lib/x86_64-linux-gnu/hp-firmware-nic-intel-1.11.13-1.1/hpsetup
 </pre>
 
-#### 560FLR-SFP: 2x 10GB SFP+
+###### 560FLR-SFP: 2x 10GB SFP+
 Deets: https://support.hpe.com/hpesc/public/docDisplay?docId=emr_na-c03705743#N102B5<br>
 
 1.15.56(27 Sep 2018)<br>
@@ -130,7 +145,7 @@ Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_36c369e15e
 
 
 
-## Storage
+#### Storage
 
 #### Backplane Expander
 3.30(B) (30 Mar 2015)<br>
