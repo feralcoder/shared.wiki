@@ -10,7 +10,8 @@
 [[(private) Feralcoder IAAS|https://github.com/feralcoder/workstation/wiki/feralcoder-IAAS]]<br>
 
 
-
+# COLLAPSE THIS SHIT TO PRIMARY (PRIVATE) WIKI
+https://github.com/feralcoder/workstation/wiki/Server-Management:-dl380p-Gen8-Management
 <br><br>
 
 ## Basics
