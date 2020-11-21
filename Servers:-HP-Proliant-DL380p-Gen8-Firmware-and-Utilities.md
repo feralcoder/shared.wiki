@@ -125,7 +125,7 @@ Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_0de208f0a8
 </pre>
 
 
-##### 561FLR-T: 2x 10GB, HP Ethernet, Intel X540
+#### 561FLR-T: 2x 10GB, HP Ethernet, Intel X540
 Deets: https://support.hpe.com/hpesc/public/docDisplay?docId=c03897279&docLocale=en_US
 
 1.11.13 (10 Jan 2017)<br>
@@ -137,7 +137,7 @@ Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_c4fd6fcbe4
   [root@manhattan sdb]# /usr/lib/x86_64-linux-gnu/hp-firmware-nic-intel-1.11.13-1.1/hpsetup
 </pre>
 
-##### 560FLR-SFP: 2x 10GB SFP+
+#### 560FLR-SFP: 2x 10GB SFP+
 Deets: https://support.hpe.com/hpesc/public/docDisplay?docId=emr_na-c03705743#N102B5<br>
 
 1.15.56(27 Sep 2018)<br>
@@ -145,9 +145,9 @@ Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_36c369e15e
 
 
 
-#### Storage
+### Storage
 
-##### Backplane Expander
+#### Backplane Expander
 3.30(B) (30 Mar 2015)<br>
 Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_cf50ab7b3cfe47888831b05c06&swEnvOid=4176
 <pre>
@@ -170,7 +170,7 @@ Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_42b6aa5895
 </pre>
 
 
-## Power Management
+### Power Management
 3.3(D) (8 Oct 2015)<br>
 Firmware https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_541c76b765e34f25951855293e&swEnvOid=4176
 <pre>
