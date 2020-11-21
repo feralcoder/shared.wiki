@@ -13,7 +13,7 @@
 <br><br>
 
 ## Server Update Status
-[[(private) OOO Server Details|https://github.com/feralcoder/workstation/wiki/OOO-Server-Details]]
+[[(private) OOO dl380p G8 System Update Status|https://github.com/feralcoder/workstation/wiki/OOO-dl380p-G8-System-Update-Status]]
 
 <br><br>
 
