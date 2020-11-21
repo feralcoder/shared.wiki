@@ -93,7 +93,7 @@ Firmware - USB Key, broken?: https://support.hpe.com/hpsc/swd/public/detail?swIt
 Too many network drivers to list here...<br>
 [[Servers: HP Proliant DL380p Gen8 Network Drivers]]
 
-###### 366FLR: 4x 1GB, Intel i350-T4v2
+##### 366FLR: 4x 1GB, Intel i350-T4v2
 1.11.13 (10 Jan 2017)<br>
 Firmware?: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_c4fd6fcbe4fd4390a0f2c915eb&swEnvOid=4176<br>
 <pre>
@@ -102,7 +102,7 @@ Firmware?: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_c4fd6fcbe
   [root@manhattan sdb]# /usr/lib/x86_64-linux-gnu/firmware-nic-intel-1.15.56-1.1/hpsetup
 </pre>
 
-###### 331FLR: 4x 1GB, Broadcom BCM5719
+##### 331FLR: 4x 1GB, Broadcom BCM5719
 2.17.6 (26 Sep 2016)<br>
 Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_5f1856d6d88b42af909bab391e&swEnvOid=4176<br>
 <pre>
@@ -112,7 +112,7 @@ Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_5f1856d6d8
   [root@manhattan sdb]# /usr/lib/x86_64-linux-gnu/hp-firmware-nic-broadcom-2.17.6-1.1/hpsetup
 </pre>
 
-###### 533FLR-T: 2x 10GB, FlexFabric, QLogic 57810S (Broadcom nx2 BCM57810)
+##### 533FLR-T: 2x 10GB, FlexFabric, QLogic 57810S (Broadcom nx2 BCM57810)
 Deets: https://h20195.www2.hpe.com/v2/gethtml.aspx?docname=c04111383<br>
 
 2.18.44 (24 Oct 2016)<br>
@@ -125,7 +125,7 @@ Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_0de208f0a8
 </pre>
 
 
-###### 561FLR-T: 2x 10GB, HP Ethernet, Intel X540
+##### 561FLR-T: 2x 10GB, HP Ethernet, Intel X540
 Deets: https://support.hpe.com/hpesc/public/docDisplay?docId=c03897279&docLocale=en_US
 
 1.11.13 (10 Jan 2017)<br>
@@ -137,7 +137,7 @@ Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_c4fd6fcbe4
   [root@manhattan sdb]# /usr/lib/x86_64-linux-gnu/hp-firmware-nic-intel-1.11.13-1.1/hpsetup
 </pre>
 
-###### 560FLR-SFP: 2x 10GB SFP+
+##### 560FLR-SFP: 2x 10GB SFP+
 Deets: https://support.hpe.com/hpesc/public/docDisplay?docId=emr_na-c03705743#N102B5<br>
 
 1.15.56(27 Sep 2018)<br>
@@ -147,7 +147,7 @@ Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_36c369e15e
 
 #### Storage
 
-#### Backplane Expander
+##### Backplane Expander
 3.30(B) (30 Mar 2015)<br>
 Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_cf50ab7b3cfe47888831b05c06&swEnvOid=4176
 <pre>
