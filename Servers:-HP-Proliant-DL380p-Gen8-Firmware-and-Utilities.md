@@ -10,7 +10,8 @@
 [[(private) Top Level Wiki|https://github.com/feralcoder/workstation/wiki]]<br>
 [[(private) Feralcoder IT|https://github.com/feralcoder/workstation/wiki/feralcoder-IT]]<br>
 [[(private) Server Management|https://github.com/feralcoder/workstation/wiki/Server-Management]]<br>
-<br><br>
+[[(private) Server Management: dl380p Gen8 Management|https://github.com/feralcoder/workstation/wiki/Server-Management:-dl380p-Gen8-Management]]<br>
+
 
 ## Server Update Status
 [[(private) OOO dl380p G8 System Update Status|https://github.com/feralcoder/workstation/wiki/OOO-dl380p-G8-System-Update-Status]]
