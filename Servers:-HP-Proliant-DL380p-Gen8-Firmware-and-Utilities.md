@@ -12,9 +12,10 @@
 [[(private) Server Management: dl380p Gen8 Management|https://github.com/feralcoder/workstation/wiki/Server-Management:-dl380p-Gen8-Management]]<br>
 
 
-## Server Update Status
+# Server Update Status
 [[(private) OOO dl380p G8 System Update Status|https://github.com/feralcoder/workstation/wiki/OOO-dl380p-G8-System-Update-Status]]
 
+# Upstream Resources
 
 ## Firmware Downloads For RHEL7
 https://support.hpe.com/hpesc/public/km/product/5194969/HPE-ProLiant-DL380p-Gen8-Server?ismnp=0&l5oid=5177957#t=DriversandSoftware&sort=relevancy&layout=table&numberOfResults=25&f:@kmswsoftwaretypekey=[swt8000029]&f:@kmswtargetproductenvironmentlatest=[5194969_Red%20Hat%20Enterprise%20Linux%207%20Server]&hpe=1
@@ -22,6 +23,9 @@ https://support.hpe.com/hpesc/public/km/product/5194969/HPE-ProLiant-DL380p-Gen8
 
 ## Software Downloads For RHEL7
 https://support.hpe.com/hpesc/public/km/product/5194969/HPE-ProLiant-DL380p-Gen8-Server?ismnp=0&l5oid=5177957#t=DriversandSoftware&sort=relevancy&numberOfResults=25&f:@kmswsoftwaretypekey=[swt8000078]&f:@kmswtargetproductenvironmentlatest=[5194969_Red%20Hat%20Enterprise%20Linux%207%20Server]
+
+
+# Do It To It
 
 
 ## Intelligent Provisioning ( 1.71 - 2019-02-21 )
