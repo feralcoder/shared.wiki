@@ -13,7 +13,7 @@
 <br><br>
 
 ## Server Update Status
-[[Servers: HP Proliant DL380p Gen8 Server Details]]
+[[(private) OOO Server Details|https://github.com/feralcoder/workstation/wiki/OOO-Server-Details]]
 
 <br><br>
 
