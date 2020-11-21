@@ -26,25 +26,24 @@ Here we are.
 [[IAAS: Openstack Servers]]<br>
 [[Servers: External Storage Chassis]] - Gutted and hacked, use for drive cages and backplanes?<br>
 
-<br><br>
-
 
 ## Management
 [[(private) Server Management|https://github.com/feralcoder/workstation/wiki/Server-Management]]<br>
-[[(private) OOO Server Details|https://github.com/feralcoder/workstation/wiki/OOO-Server-Details]]<br>
 [[(private) Server Management: dl380p Gen8 Management|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-dl380p-Gen8-Management]]<br>
-Product Overview: https://support.hpe.com/hpesc/public/docDisplay?docId=emr_na-c03235277<br>
+[[(private) OOO Server Details|https://github.com/feralcoder/workstation/wiki/OOO-Server-Details]]<br>
+
 
 #### Firmware
 [[Servers: HP Proliant DL380p Gen8 Firmware and Utilities]]<br>
 
-<br><br>
 
 
 
 
 
 ## The Goods
+Product Overview: https://support.hpe.com/hpesc/public/docDisplay?docId=emr_na-c03235277<br>
+
 Based on Intel [[Ivy Bridge|Servers: Ivy Bridge]] architecture.
 
 This server (the DL380p g8) has:
