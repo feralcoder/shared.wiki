@@ -17,7 +17,6 @@ I avoided enterprise servers at home, because they're loud AF.
 #### But
 Here we are.
 
-<br><br>
 ## Where Used
 [[IAAS: Openstack Servers]]<br>
 [[Servers: External Storage Chassis]] - Gutted and hacked, use for drive cages and backplanes?<br>
