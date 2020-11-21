@@ -19,3 +19,6 @@
 [[(private) OOO Server Details|https://github.com/feralcoder/workstation/wiki/OOO-Server-Details]]<br>
 [[(private) Proliant dl380p G8 System Update Status|https://github.com/feralcoder/workstation/wiki/OOO-dl380p-G8-System-Update-Status]]<br>
 [[(private) dl380p G8 RAM Inventory|https://github.com/feralcoder/workstation/wiki/OOO-dl380p-G8-RAM-Inventory]]<br>
+
+# THIS PAGE HAS MOVED HERE
+https://github.com/feralcoder/workstation/wiki/OOO-Server-Details
