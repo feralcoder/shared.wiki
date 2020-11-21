@@ -10,8 +10,5 @@
 [[(private) Feralcoder IT|https://github.com/feralcoder/workstation/wiki/feralcoder-IT]]<br>
 
 
-# COLLAPSE THIS SHIT TO PRIMARY (PRIVATE) WIKI
+# MOVED TO PRIMARY (PRIVATE) WIKI
 https://github.com/feralcoder/workstation/wiki/Server-Management:-dl380p-Gen8-Management
-<br><br>
-
-<br><br>
