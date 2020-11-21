@@ -10,6 +10,14 @@
 [[(private) Feralcoder IT|https://github.com/feralcoder/workstation/wiki/feralcoder-IT]]<br>
 [[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
 
+## Management
+[[(private) Server Management|https://github.com/feralcoder/workstation/wiki/Server-Management]]<br>
+[[(private) Server Management: dl380p Gen8 Management|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-dl380p-Gen8-Management]]<br>
+[[(private) OOO Server Details|https://github.com/feralcoder/workstation/wiki/OOO-Server-Details]]<br>
+[[Servers: HP Proliant DL380p Gen8 Firmware and Utilities]]<br>
+
+
+
 
 ## Background
 I avoided enterprise servers at home, because they're loud AF.
@@ -17,17 +25,11 @@ I avoided enterprise servers at home, because they're loud AF.
 #### But
 Here we are.
 
+
+
 ## Where Used
 [[IAAS: Openstack Servers]]<br>
 [[Servers: External Storage Chassis]] - Gutted and hacked, use for drive cages and backplanes?<br>
-
-
-## Management
-[[(private) Server Management|https://github.com/feralcoder/workstation/wiki/Server-Management]]<br>
-[[(private) Server Management: dl380p Gen8 Management|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-dl380p-Gen8-Management]]<br>
-[[(private) OOO Server Details|https://github.com/feralcoder/workstation/wiki/OOO-Server-Details]]<br>
-[[Servers: HP Proliant DL380p Gen8 Firmware and Utilities]]<br>
-
 
 ## The Goods
 Product Overview: https://support.hpe.com/hpesc/public/docDisplay?docId=emr_na-c03235277<br>
@@ -42,7 +44,6 @@ This server (the DL380p g8) has:
 - ILO 4 management
 
 
-<br><br>
 
 ## The Bads
 #### Noise
