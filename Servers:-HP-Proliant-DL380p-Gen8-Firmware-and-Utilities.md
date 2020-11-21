@@ -4,7 +4,6 @@
 [[feralcoder IT|IT]]<br>
 [[Infrastructure as a Service]]<br>
 [[Servers: HP Proliant DL380p Gen8]]<br>
-[[Servers: HP Proliant DL380p Gen8 Management]]<br>
 
 #### Private
 [[(private) Top Level Wiki|https://github.com/feralcoder/workstation/wiki]]<br>
