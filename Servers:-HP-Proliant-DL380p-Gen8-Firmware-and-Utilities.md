@@ -43,7 +43,7 @@ Firmware can be updated interactively or automatically:
 
 ## Piecemeal Updates
 
-#### Intelligent Provisioning ( 1.71 - 2019-02-21 )
+### Intelligent Provisioning ( 1.71 - 2019-02-21 )
 When to reinstall this?<br>
 After nvram clear, at least.<br>
 https://www.storagereview.com/news/hpe-releases-ilo-4-2-70-firmware-update<br>
@@ -52,7 +52,7 @@ http://192.168.1.82:8080/share/proliant_dl380p/Intelligent_Provisioning/HPIP171.
 Mount it over virtual media, boot it.
 
 
-#### ILO ( 2020-08-07: latest is 2.73-2020-02 )
+### ILO ( 2020-08-07: latest is 2.73-2020-02 )
 IS IT REAL?  HTML5 Console in ILO 2.70?<br>
 https://www.storagereview.com/news/hpe-releases-ilo-4-2-70-firmware-update
 
@@ -77,7 +77,7 @@ HP Lights-Out Online Config Utility for Linux:<br>
 https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_417dfa95f78547169ad939e26c
 
 
-#### BIOS
+### BIOS
 2.1.0.0 (1 Apr 2016)<br>
 Firmware - Online Linux Update: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_f999a22b47af43ca897c0835be<br>
 Firmware - USB Key, broken?: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_a300316c0840482a976d843730<br>
@@ -89,11 +89,11 @@ Firmware - USB Key, broken?: https://support.hpe.com/hpsc/swd/public/detail?swIt
 </pre>
 
 
-#### Network
+### Network
 Too many network drivers to list here...<br>
 [[Servers: HP Proliant DL380p Gen8 Network Drivers]]
 
-##### 366FLR: 4x 1GB, Intel i350-T4v2
+#### 366FLR: 4x 1GB, Intel i350-T4v2
 1.11.13 (10 Jan 2017)<br>
 Firmware?: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_c4fd6fcbe4fd4390a0f2c915eb&swEnvOid=4176<br>
 <pre>
@@ -102,7 +102,7 @@ Firmware?: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_c4fd6fcbe
   [root@manhattan sdb]# /usr/lib/x86_64-linux-gnu/firmware-nic-intel-1.15.56-1.1/hpsetup
 </pre>
 
-##### 331FLR: 4x 1GB, Broadcom BCM5719
+#### 331FLR: 4x 1GB, Broadcom BCM5719
 2.17.6 (26 Sep 2016)<br>
 Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_5f1856d6d88b42af909bab391e&swEnvOid=4176<br>
 <pre>
@@ -112,7 +112,7 @@ Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_5f1856d6d8
   [root@manhattan sdb]# /usr/lib/x86_64-linux-gnu/hp-firmware-nic-broadcom-2.17.6-1.1/hpsetup
 </pre>
 
-##### 533FLR-T: 2x 10GB, FlexFabric, QLogic 57810S (Broadcom nx2 BCM57810)
+#### 533FLR-T: 2x 10GB, FlexFabric, QLogic 57810S (Broadcom nx2 BCM57810)
 Deets: https://h20195.www2.hpe.com/v2/gethtml.aspx?docname=c04111383<br>
 
 2.18.44 (24 Oct 2016)<br>
