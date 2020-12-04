@@ -1,15 +1,39 @@
+#### Up Links
+[[feralcoder Shared Top Level|Home]]<br>
+[[Miscellaneous Projects]]
 
-"Science" taken from this page: https://pharmlabs.unc.edu/labs/solutions/preserving.htm.
+## Stabilizing Syrups
+I want to preserve homemade syrups for drinks and baking, so they are shelf-stable for extended periods.  These are basically simple syrup with various flavors, or juice syrups.
 
+I found a few guides on line, simple and complicated.  The best ones for being both rigorous enough to be trusted, and simple enough to be feasible, agree on the approach: to "use up" all free water with other solutes.  Different compounds have different potency in this regard, but if the known quantities are sufficient, then other dissolved or suspended solids will be preserved.
+
+A best concise summary is here: https://pharmlabs.unc.edu/labs/solutions/preserving.htm.
+
+## The Formula Details
+A solution in water can be made stable by having all "free water" preserved by a combination of preserving solutes.
+- A 65% sugar-water solution, by weight, is shelf stable.
+- A 15% ethanol-water solution is shelf stable.
+- Propylene Glycol has the same preservative potential as ethanol.
+
+## Rubber and Road
 My orange, ginger, and grenadine syrups are based on 1:1 _volumetric_ ratios of sugar and water.
 
-Caveats:
+Considerations:
 - The grenadine is 1:1 with pomegranate juice, plus some lemon juice.
-- The ginger and orange peel may add moisture, along with their own oils and sollubles.
+- The ginger and orange peel may add moisture, along with their own oils and solubles.
 
-The orange oils themselves are preservative, as are ginger solubles, so I'll compute the total volume as water.  Because these preservation computations are based on eliminating all "free water", this overestimates our needs and we'll err on the side of caution.
+The orange oils themselves are preservative, as are some ginger solubles, so I'll compute the total volume as water.  Because these preservation computations are based on eliminating all "free water", this overestimates our needs and we'll err on the side of caution.
 
+## Compute
+1c Sugar: 7.72 oz
+1c Water: 8.64 oz
 
+My 1:1 mixture is actually .89:1 by weight, or 47% sugar.<br>
+I need to make up the difference in alcohol or PG.<br>
+
+The 47% sugar is 65% to some portion of the water, leaving the rest of the water "free".
+
+47/65 = 35/x --> x = 35 * 65 / 47
 
 ### Propylene Glycol
 This is equivalent to ethanol, for preservation calculations.  According to the interwebs, it is safe to eat, with authorities recommending "11.4 mg per pound [body weight] per day" max.
