@@ -40,16 +40,18 @@ To preserve that last 28%, we need 15% * 28% = (4.2% * total weight) extra ethan
 The fact that some of this weight is actually rind, fibers, or juice solutes actually decreases our required preservative - we're overestimating.<br>
 
 ## Ethanol Add
-1c syrup weighs in at 9.56 oz.<br>
-To each cup syrup we must add (9.56 oz * .042) = .4 oz ethanol.<br>
-
-Using 75% grain alcohol, _by volume_.
+I'm using 75% grain alcohol, _by volume_.<br>
 Ethanol has a 0.78924 g/mL density.<br>
 Water has a 1.1111 g/mL density.<br>
 
-If this alcohol is 75% by volume, it's (.75 * .79) / ((.75 * .79) + (.25 * 1.11)) by weight, or 68.1% _by weight_.<br>
-Leaving 31.9% water by weight, requiring 31.9% * 15% of the total weight in alcohol to stabilize, or 4.8%.<br>
+If this alcohol is 75% by volume, it's (.75 * .79) / ((.75 * .79) + (.25 * 1.11)) by weight, or 68.1%.<br>
+Leaving 31.9% water by weight.<br>
+This water requires (31.9% * 15%) of the total weight in alcohol to stabilize, or 4.8%.<br>
 Leaving us with, effectively, 63.3% alcohol, by weight.<br>
-To add 1g ethanol, we must add 1.58g everclear.
+To add 1g ethanol, we must add 1.58g Everclear.
 
+1c syrup weighs in at 9.56 oz.<br>
+To each cup syrup we must add (9.56 oz * .042) = .4 oz ethanol = (.4 oz * 1.58) Everclear = .632 oz Everclear.
+
+1c syrup + .632 oz Everclear should be shelf stable.
 
