@@ -31,7 +31,7 @@ My 1:1 mixture is actually .89:1 by weight, or 47% sugar, 53% water.<br>
 
 I need to make up the difference in alcohol.<br>
 
-I need a 65:35 ratio, but have a 47:53 ratio.<br>
+I need a 65:35 sugar:water ratio, but have a 47:53 ratio.<br>
 The 47% is enough to preserve: x=(47/65)*35 = 25.3% of the total weight, in water.<br>
 Water is 53% total weight, leaving ~28% total weight as free water.<br>
 
