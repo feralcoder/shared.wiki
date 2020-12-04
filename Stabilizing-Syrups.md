@@ -5,7 +5,7 @@
 ## Stabilizing Syrups
 I want to preserve homemade syrups for drinks and baking, so they are shelf-stable for extended periods.  These are basically simple syrup with various flavors, or juice syrups.
 
-I found a few guides on line, simple and complicated.  The best ones for being both rigorous enough to be trusted, and simple enough to be feasible, agree on the approach: to "use up" all free water with other solutes.  Different compounds have different potency in this regard, but if the known quantities are sufficient, then other dissolved or suspended solids will be preserved.
+I found a few guides online, simple and complicated.  The best ones for being both rigorous enough to be trusted, and simple enough to be feasible, agree on the approach: to "use up" all free water with other solutes.  Different compounds have different potency in this regard, but if the known quantities are sufficient, then other dissolved or suspended solids will be preserved.
 
 A best concise summary is here: https://pharmlabs.unc.edu/labs/solutions/preserving.htm.
 
@@ -13,7 +13,7 @@ A best concise summary is here: https://pharmlabs.unc.edu/labs/solutions/preserv
 A solution in water can be made stable by having all "free water" preserved by a combination of preserving solutes.
 - A 65% sugar-water solution, by weight, is shelf stable.
 - A 15% ethanol-water solution is shelf stable.
-- Propylene Glycol has the same preservative potential as ethanol.
+
 
 ## Rubber and Road
 My orange, ginger, and grenadine syrups are based on 1:1 _volumetric_ ratios of sugar and water.
@@ -29,24 +29,27 @@ The orange oils themselves are preservative, as are some ginger solubles, so I'l
 1c Water: 8.64 oz<br>
 My 1:1 mixture is actually .89:1 by weight, or 47% sugar, 53% water.<br>
 
-I need to make up the difference in alcohol and/or PG.<br>
+I need to make up the difference in alcohol.<br>
 
 I need a 65:35 ratio, but have a 47:53 ratio.<br>
 The 47% is enough to preserve: x=(47/65)*35 = 25.3% of the total weight, in water.<br>
 Water is 53% total weight, leaving ~28% total weight as free water.<br>
 
-To preserve that last 28%, we need 15% * 28% = (4.2% * total weight) extra ethanol or PG.
-
+To preserve that last 28%, we need 15% * 28% = (4.2% * total weight) extra ethanol.
 
 The fact that some of this weight is actually rind, fibers, or juice solutes actually decreases our required preservative - we're overestimating.<br>
 
+## Ethanol Add
+1c syrup weighs in at 9.56 oz.<br>
+To each cup syrup we must add (9.56 oz * .042) = .4 oz ethanol.<br>
 
-### Propylene Glycol
-This is equivalent to ethanol, for preservation calculations.  According to the interwebs, it is safe to eat, with authorities recommending "11.4 mg per pound [body weight] per day" max.
+Using 75% grain alcohol, _by volume_.
+Ethanol has a 0.78924 g/mL density.<br>
+Water has a 1.1111 g/mL density.<br>
 
-I'm using it along with ethanol for three reasons:
-- It's thicker - Ethanol makes syrups less syrupy, which is counter to some applications.
-- It retains moisture better.  This is why it's used in cake mixes, and these syrups are intended to be useful in baking or brushed on baked goods.
-- It allows me to reduce the alcohol taste in the syrups, which may not always be desired.
+If this alcohol is 75% by volume, it's (.75 * .79) / ((.75 * .79) + (.25 * 1.11)) by weight, or 68.1% _by weight_.<br>
+Leaving 31.9% water by weight, requiring 31.9% * 15% of the total weight in alcohol to stabilize, or 4.8%.<br>
+Leaving us with, effectively, 63.3% alcohol, by weight.<br>
+To add 1g ethanol, we must add 1.58g everclear.
 
-In my first batch of syrups I'm using PG with ethanol 1:1.
+
