@@ -53,5 +53,5 @@ To add 1g ethanol, we must add 1.58g Everclear.
 1c syrup weighs in at 9.56 oz.<br>
 To each cup syrup we must add (9.56 oz * .042) = .4 oz ethanol = (.4 oz * 1.58) Everclear = .632 oz Everclear.
 
-1c syrup + .632 oz Everclear should be shelf stable.
+1c syrup + .632 oz Everclear (< 2 tbsp) should be shelf stable.
 
