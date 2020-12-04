@@ -15,6 +15,8 @@ Collection of resources for my racism-smashing friends.
 [[External Storage|Servers: External Storage Chassis]]<br>
 [[Cooling|Servers: Cooling]]<br>
 
+## [[Miscellaneous Projects]]
+[[Stabilizing Syrups]]
 
 ## Code & Electronics
 [[Automation Everywhere]] (placeholder)<br>
