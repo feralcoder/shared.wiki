@@ -26,7 +26,7 @@ The orange oils themselves are preservative, as are some ginger solubles, so I'l
 
 ## Compute
 1c Sugar: 7.72 oz<br>
-1c Water: 8.64 oz
+1c Water: 8.64 oz<br>
 My 1:1 mixture is actually .89:1 by weight, or 47% sugar, 53% water.<br>
 
 I need to make up the difference in alcohol or PG.<br>
