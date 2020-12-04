@@ -25,15 +25,21 @@ Considerations:
 The orange oils themselves are preservative, as are some ginger solubles, so I'll compute the total volume as water.  Because these preservation computations are based on eliminating all "free water", this overestimates our needs and we'll err on the side of caution.
 
 ## Compute
-1c Sugar: 7.72 oz
+1c Sugar: 7.72 oz<br>
 1c Water: 8.64 oz
+My 1:1 mixture is actually .89:1 by weight, or 47% sugar, 53% water.<br>
 
-My 1:1 mixture is actually .89:1 by weight, or 47% sugar.<br>
 I need to make up the difference in alcohol or PG.<br>
 
-The 47% sugar is 65% to some portion of the water, leaving the rest of the water "free".
+I need a 65:35 ratio, but have a 47:53 ratio.<br>
+The 47% is enough to preserve: x=(47/65)*35 = 25.3% of the total weight, in water.<br>
+Water is 53% total weight, leaving ~28% total weight as free water.<br>
 
-47/65 = 35/x --> x = 35 * 65 / 47
+To preserve that last 28%, we need 15% * 28% = (4.2% * total weight) extra ethanol or PG.
+
+
+The fact that some of this weight is actually rind, fibers, or juice solutes actually decreases our required preservative - we're overestimating.<br>
+
 
 ### Propylene Glycol
 This is equivalent to ethanol, for preservation calculations.  According to the interwebs, it is safe to eat, with authorities recommending "11.4 mg per pound [body weight] per day" max.
