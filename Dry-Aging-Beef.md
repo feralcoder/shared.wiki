@@ -9,7 +9,7 @@ I've seen anecdotal reports that a wide range of humidity conditions still lead 
 
 I will be using a multipurpose fridge with the following considerations:
 - Other food in the fridge will be sealed, only.  No veggies, no open cheeses.  Drinks and containers only.
-- Humidity will be uncontrolled, but I will monitor and track, for SCIENCE!(tm).
+- Humidity will be uncontrolled, but I will monitor and track, for SCIENCE!!! (tm).
 - I'm installing a 10W UVC lamp over the meat with aluminum reflectors surrounding to kill bacteria on an ongoing basis.
 
 Other setup details:
