@@ -47,7 +47,7 @@ Water has a 1.1111 g/mL density.<br>
 If this alcohol is 75% by volume, it's (.75 * .79) / ((.75 * .79) + (.25 * 1.11)) by weight, or 68.1%.<br>
 Leaving 31.9% water by weight.<br>
 The Everclear's own water requires (31.9% * 15%) of the total weight in alcohol to stabilize, or 4.8%.<br>
-Leaving us with, effectively, 63.3% alcohol, by weight.<br>
+Leaving us with 63.3% effective alcohol, by weight.<br>
 To add 1g ethanol, we must add 1.58g Everclear.
 
 1c syrup weighs in at 9.56 oz.<br>
