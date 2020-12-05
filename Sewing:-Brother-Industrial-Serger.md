@@ -18,4 +18,5 @@ I still don't know if this will do the monster work required to edge my [[mesh s
 
 [[Sewing Projects : Workout Pillows]] (placeholder)<br>
 [[Sewing Projects : Buckwheat Pillows]] (placeholder)<br>
+[[Sewing Projects : Pillow Cases]] (placeholder)<br>
 [[Sewing Projects : Dome Cover]] (placeholder)<br>
