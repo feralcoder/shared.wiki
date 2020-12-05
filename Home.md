@@ -16,7 +16,8 @@ Collection of resources for my racism-smashing friends.
 [[Cooling|Servers: Cooling]]<br>
 
 ## [[Miscellaneous Projects]]
-[[Stabilizing Syrups]]
+[[Stabilizing Syrups]]<br>
+[[Dry Aging Beef]]
 
 ## Code & Electronics
 [[Automation Everywhere]] (placeholder)<br>
