@@ -5,6 +5,7 @@ I do car, sewing, wood, and other work in my [[SHOP]]<br>
 [[Sewing Projects : Masks]] (under construction)<br>
 [[Sewing Projects : Workout Pillows]] (placeholder)<br>
 [[Sewing Projects : Buckwheat Pillows]] (placeholder)<br>
+[[Sewing Projects : Pillow Cases]] (placeholder)<br>
 [[Sewing Projects : Dome Cover]] (placeholder)<br>
 [[Sewing Projects : Mesh Tarps]] (placeholder)<br>
 
