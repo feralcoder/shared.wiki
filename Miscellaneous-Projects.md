@@ -3,4 +3,5 @@
 
 ## Miscellaneous Projects
 [[Stabilizing Syrups]]<br>
+[[Dry Aging Beef]]
 
