@@ -5,7 +5,7 @@
 ## My Setup
 They say use a dedicated fridge to isolate smells, to control humidity fluctuation, and to limit bacterial introduction.<br>
 
-I've seen anecdotal reports that a wide range of humidity conditions lead to rewarding results.<br>
+I've seen anecdotal reports that a wide range of humidity conditions still lead to rewarding results.<br>
 
 I will be using a multipurpose fridge with the following considerations:
 - Other food in the fridge will be sealed, only.  No veggies, no open cheeses.  Drinks and containers only.
