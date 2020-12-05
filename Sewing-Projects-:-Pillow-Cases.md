@@ -9,7 +9,7 @@ One level up: [[Sewing]]<br>
 
 
 ## Pillow Cases
-For my [[Sewing Projects : Buckwheat Pillows|Buckwheat Pillows]]:<br>
+For my [[Buckwheat Pillows|Sewing Projects : Buckwheat Pillows]]:<br>
 _image_
 
 For my friend:<br>
