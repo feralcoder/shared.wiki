@@ -5,7 +5,7 @@
 ## Stabilizing Syrups
 I want to preserve homemade syrups for drinks and baking, so they are shelf-stable for extended periods.  These are basically simple syrup with various flavors, or juice syrups.
 
-I found a few guides online, simple and complicated.  The best ones for being both rigorous enough to be trusted, and simple enough to be feasible, agree on the approach: to "use up" all free water with other solutes.  Different compounds have different potency in this regard, but if the known quantities are sufficient, then other dissolved or suspended solids will be preserved.
+I found a few guides online, simple and complicated.  The best ones for being both rigorous enough to be trusted, and simple enough to be feasible, agree on the approach: to "use up" all free water with other solutes.  Different compounds have different potency in this regard, but if the known quantities of preservatives are sufficient, then other dissolved or suspended solids will be preserved.
 
 A best concise summary is here: https://pharmlabs.unc.edu/labs/solutions/preserving.htm.
 
