@@ -18,5 +18,7 @@ Other setup details:
 
 ## My Meat
 I'm starting with an undersized "rack" of choice ribeye - only 2 bones.  I should have started larger, but wasn't fully committed when I bought it.<br>
+
 Then I did my research and filled my EBay cart with the implements, and my heart with regret.<br>
+
 Next time...
