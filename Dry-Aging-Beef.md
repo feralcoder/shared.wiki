@@ -14,7 +14,7 @@ I will be using a multipurpose fridge with the following considerations:
 
 Other setup details:
 - Of course I'll lift the meat on a rack, over a salted pan.
-- I'm installing at least one fan.  I will smoke test and may add a fan if I don't see adequate airflow all the way around the cut.
+- I'm installing at least one fan.  I will smoke test and may add a second fan if I don't see adequate airflow all the way around the cut.
 
 ## My Meat
 I'm starting with an undersized "rack" of choice ribeye - only 2 bones.  I should have started larger, but wasn't fully committed when I bought it.<br>
