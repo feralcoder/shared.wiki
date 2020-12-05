@@ -4,8 +4,8 @@ I do car, sewing, wood, and other work in my [[SHOP]]<br>
 One level up: [[Sewing]]<br>
 
 #### Related Links
-Sewing Projects : Buckwheat Pillows (placeholder)
-Sewing Projects : Pillow Cases (placeholder)
+[[Sewing Projects : Buckwheat Pillows]] (placeholder)<br>
+[[Sewing Projects : Pillow Cases]] (placeholder)<br>
 
 ## Workout Pillows!!!
 For stretching, to lift and access those really hard to reach muscles.<br>
