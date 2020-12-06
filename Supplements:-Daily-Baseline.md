@@ -1,4 +1,15 @@
+#### Up Links
+[[feralcoder Shared Top Level|Home]]<br>
+[[Miscellaneous Projects]]
 
+
+## [[Supplement Audit]]
+
+### Other Programs
+I have multiple programs I use in combination to achieve different things:<br>
+[[Supplements: Metabolism]]<br>
+[[Supplements: Occams Workout Stack]]<br>
+[[Supplements: Nootropic Stack]]<br>
 
 
 ## B Vitamins
