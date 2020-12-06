@@ -17,7 +17,9 @@ Collection of resources for my racism-smashing friends.
 
 ## [[Miscellaneous Projects]]
 [[Stabilizing Syrups]]<br>
-[[Dry Aging Beef]]
+[[Dry Aging Beef]]<br>
+[[Supplement Audit]]<br>
+
 
 ## Code & Electronics
 [[Automation Everywhere]] (placeholder)<br>
