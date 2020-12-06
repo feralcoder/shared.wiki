@@ -48,7 +48,7 @@ Plus Mix of:
 
 
 ## Already Taking
-These ones I don't need to incorporate into my nootropic / workout stack, because I'm already taking them in my routine supplement stack.
+These ones I don't need to incorporate into my nootropic / workout stack, because I'm already taking them in my routine supplement stacks.
 
 [[Supplements: Daily Baseline]]:
 - B3 (Niacin, Niacinamide) 10mg
