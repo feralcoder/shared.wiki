@@ -39,21 +39,18 @@ Plus Mix of:
 
 ## Already Taking
 These ones I don't need to incorporate into my nootropic / workout stack, because I'm already taking them in my routine supplement stack.
-- Niacin (Niacinamide) 10mg
-- B6 (Pyridoxal 5 Phosphate) 12.5mg
-- Folate (Calcium 5-MTHF) 200mcg
-- B12 (Methylcobalamin) 500mcg
-- Pantothenic Acid (Calcium D-Pantothenate) 20mg
-- L-Glutamine
-- Ginkgo Biloba Leaf
-- RS ALA
 
-## Source These?
-Investigate these and decide whether to add them and how:
-- Guarana Seed extract
-- Yoacanca Africana Seed extract
-- Eleuthero Root (Eleutherococcus Senticosus
-- White Willow Bark (Salix Alba)
+[[Supplements: Daily Baseline]]:
+- B3 (Niacin, Niacinamide) 10mg
+- B5 (Pantothenic Acid as Calcium D-Pantothenate) 20mg
+- B6 (Pyridoxal 5 Phosphate) 12.5mg
+- B9 (Folate as Calcium 5-MTHF) 200mcg
+- B12 (Methylcobalamin) 500mcg
+- Ginkgo Biloba Leaf
+
+[[Supplements: Metabolism Stack]]:
+- L-Glutamine
+- RS ALA
 
 ## Resume These?
 I have them, but should research again what they do and how:
@@ -61,6 +58,12 @@ I have them, but should research again what they do and how:
 - Chaga mushroom
 - Reishi mushroom
 
+## Source These?
+Investigate these and decide whether to add them and how:
+- Guarana Seed extract
+- Yoacanca Africana Seed extract
+- Eleuthero Root (Eleutherococcus Senticosus
+- White Willow Bark (Salix Alba)
 
 ## Current Replacements on Deck
 
