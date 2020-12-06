@@ -12,6 +12,31 @@ I have multiple programs I use in combination to achieve different things:<br>
 [[Supplements: Nootropic Stack]]<br>
 
 
+## The Daily List
+- Green Tea Extract:
+- Liver Support:
+- Policosinol:
+- Alpha Lipoic Acid:
+- Ox Bile:
+- Cissus:
+- Aged Garlic Extract:
+- Chromium Polynicotinate:
+- Magnesium Glycinate:
+- Cinsulin:
+- Slo Niacin:
+- Focus Factor:
+- Grape Seed Extract
+- Lutein / Xeaxanthan:
+- Astaxanthan:
+- CoQ10:
+- MultiVitamin:
+- Fish Oil:
+- CLA:
+- Ginkgo Biloba:
+- Weider Prime:
+- 5-HTP:
+
+
 ## B Vitamins
 This complex gets its own section because they're so fundamental and interrelated.
 
