@@ -13,6 +13,7 @@ I have multiple programs I use in combination to achieve different things:<br>
 
 
 ## The Daily List
+- B Vitamins (see dedicated section below)
 - Green Tea Extract:
 - Liver Support:
 - Policosinol:
