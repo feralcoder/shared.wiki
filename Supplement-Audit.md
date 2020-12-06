@@ -30,19 +30,14 @@ Plus Mix of:
 
 #### Audit
 L-Tyrosine 500 mg:
-
-B-Complex: (per 2 caps)
-- B1 (Thiamine) 100mg
-- B2 (Riboflavin, Riboflavin 5-phosphate) 75mg
-- Niacin (Niacinamide, Niacin) 100mg
-- B6 (Pyridoxine HCl, Pyridoxal 5-phosphate) 100mg
-- Folate (L-5-Methyltetrahydrofolate) 680mcg
-- B12 (Methylcobalamin)
-- Biotin
-- Pantothenic Acid (D-Calcium Pantothenate) 500mg
-- Calcium (D-Calcium Pantothenate, Dicalcium Phosphate) 90mg
-- Inositol 100mg
-- PABA (Para-Aminobenzoic Acid) 50mg
+Precurser to L-Dopa, which precurses dopamine, norepinephrine, and epinephrine.
+Precurser to thyroxine (main thyroid hormone).
+Potentiated by amino acids like tryptophan to cross blood-brain barrier.  Mood elevator, anti-anxiety, protects brain nerve cells from neourotoxins.
+L-Dopa: Increases libido, testosterone, enhances memory and learning retention.  Reported to increase HGH.
+Dopamine: Libido, memory, focus, goal-oriented concentration, a mood elevator and anti-depressant.
+Norepinephrine: helps with alertness, working memory, focus, and executive function.
+L-Tyrosine: supports healthy glandular function and stress response because it helps with the synthesis of thyroid hormone and epinephrine.  Military studies have found: useful for cold, fatigue, prolonged work, stress, sleep deprivation, and those suffering with hypothyroidism.
+Dosage (N-Acetyl L-Tyrosine): 300 – 500 mg dosed 2 or 3-times per day
 
 Huperzine A 200mcg
 
@@ -53,3 +48,55 @@ DMAE Bitartrate 150mg
 Phosphatidylserine 100mg
 
 Citicoline (CDP-Choline) 250mg
+
+## B Vitamins
+This complex gets its own section because they're so fundamental and interrelated.
+
+B-Complex: (per 2 caps)
+- B1 (Thiamine) 100mg
+- B2 (Riboflavin, Riboflavin 5-phosphate) 75mg
+- B3 (Niacinamide, Niacin) 100mg
+- B5 (Pantothenic Acid as D-Calcium Pantothenate) 500mg
+- B6 (Pyridoxine HCl, Pyridoxal 5-phosphate) 100mg
+- B9 (Folate as L-5-Methyltetrahydrofolate) 680mcg
+- B12 (Methylcobalamin)
+- Biotin
+- Calcium (D-Calcium Pantothenate, Dicalcium Phosphate) 90mg
+- Inositol 100mg
+- PABA (Para-Aminobenzoic Acid) 50mg
+
+Thiamine (B1): Required to produce ATP and for DNA and RNA synthesis.<br>
+Deficiency (14 day retention window): irritability, confusion, memory problems.<br>
+RDA: 1.4mg/day.
+Nootropic Dosage: 50-100mg/day.
+
+Riboflavin (B2): Includes coenzymes essential to most enzyme processes: FMN (flavin mononucleotide) and FAD (flavin adenine dinucleotide).<br>
+FAD: required for pyridoxic acid production (with B6).<br>
+FAD+FMN are cofactors in metabolism of fatty acids in brain membranes and thyroid hormone regulation.<br>
+B2 is essential to ATP production.<br>
+RDA: 1.1-1.3mg.
+
+Niacin (B3): Used to synthesize Coenzyme A which helps form Atetyl-CoA, which joins with choline to form Acetylcholine.<br>
+Widely used in body (over 200 chemical reactions) including cellular energy production and fatty acid synthesis.<br>
+Vasodilator.<br>
+Nootropic: 1000mg 3x/day can improve memory.  Before bed help sleep.
+
+Pantothenic Acid (B5): helps synthesize coenzyme-A for acetylcholine production.<br>
+Potentiates other nootropics like Alpha GPC, CDP-Choline, Acetyl-L-Carnitine, racetams.<br>
+Supports fatty acid synthesis and cellular energy production.<br>
+Can boost focus, memory, learning, and reduce brain fog.<br>
+RDA: 5mg/day.  Nootropics 250mg (in 1:2 combo with CDP-Choline).
+
+Pyridoxine (B6): helps synthesize seratonin, norepinephrine, and melatonin.<br>
+Helps control homocysteine in blood (associated with heart disease).<br>
+Required to absorb B12 and make red blood cells and immune blood cells.<br>
+Nootropic: 100mg/day.<br>
+TOXICITY: exceeding 200mg/day can cause neurological disorders and loss of feeling in legs.
+
+Folate (B9): helps synthesize dopamine, epinephrine, norepinephrine, and seratonin.<br>
+Participates in DNA / RNA synthesis.<br>
+Converts homocysteine to methionine, which helps synthesize S-Adenosyl-methionine (SAMe).<br>
+Involved in general amino acid synthesis and myelin growth and repair.<br>
+NOT folic acid.<br>
+Nootropic: 400mcg/day
+
