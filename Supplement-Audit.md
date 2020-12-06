@@ -33,7 +33,7 @@ Plus Mix of:
 
 ## Current Replacements on Deck
 
-L-Tyrosine 500 mg:<br>
+#### L-Tyrosine 500 mg:<br>
 Precurser to L-Dopa, which precurses dopamine, norepinephrine, and epinephrine.<br>
 Precurser to thyroxine (main thyroid hormone).<br>
 Potentiated by amino acids like tryptophan to cross blood-brain barrier.  Mood elevator, anti-anxiety, protects brain nerve cells from neourotoxins.<br>
@@ -43,27 +43,27 @@ Norepinephrine: helps with alertness, working memory, focus, and executive funct
 L-Tyrosine: supports healthy glandular function and stress response because it helps with the synthesis of thyroid hormone and epinephrine.  Military studies have found: useful for cold, fatigue, prolonged work, stress, sleep deprivation, and those suffering with hypothyroidism.<br>
 Dosage (N-Acetyl L-Tyrosine): 300 – 500 mg dosed 2 or 3-times per day<br>
 
-Huperzine A 200mcg:<br>
+#### Huperzine A 200mcg:<br>
 Extracted from Chinese club moss Huperzia Serrata.<br>
 An acetylcholinesterase inhibitor, boosting acetylcholine.<br>
 Promotes memory, retention, cognition, and lucid dreaming.<br>
 Dosage: 200 mcg every 2-3 days.<br>
 CAUTION: 24-hour half-life, so build-up can be a problem, resulting in acetylcholine accumulation.
 
-Vinpocetine 10mg:<br>
+#### Vinpocetine 10mg:<br>
 Derived from periwinkle.<br>
 Enhances brain blood flow, as a vasodilator and a blood thinner.  Boosts oxygen and glucose to the brain.<br>
 Easily crosses blood-brain barrier.  Maintains healthy levels of neurotransmitters, promoting concentration, focus, and memory.<br>
 Nootropic: 10 mg 3x/day.<br>
 
-DMAE Bitartrate 150mg:<br>
+#### DMAE Bitartrate 150mg:<br>
 Prevents choline metabolism, boosting choline levels in the brain.<br>
 Boosts alertness, mood, and memory.<br>
 Some report energy boosts.  Others hyperactivity, loss of focus and motivation, and depression.<br>
 Most negative reports are associated with high dosages and prolonged use.<br>
 Start at 50 mg / day, going up to 200 mg.<br>
 
-Phosphatidylserine 100mg:<br>
+#### Phosphatidylserine 100mg:<br>
 Phospholipid in all cells, most concentrated in brain cell wall membranes.<br>
 Helps with storage and release of neurotransmitters, and the activity of their receptors.<br>
 Production declines with age, supplementation is critical.<br>
