@@ -13,7 +13,7 @@ I have multiple programs I use in combination to achieve different things:<br>
 
 ## Occam's Workout Stack
 These supplements come from Tim Ferris' Occam's program.<br>
-Many nootropics are popular in body building and weight management, for increasing mood, motivation, energy, and blood flow.<br>
+Many nootropics are popular in body building and weight management, for increasing mood, motivation, energy, blood flow, and for their roles in various metabolic pathways.<br>
 I may also use this stack to boost (non-workout) work performance when needed.<br>
 
 Where there is overlap with the [[Nootropic Stack|Supplements: Nootropic Stack]]:
