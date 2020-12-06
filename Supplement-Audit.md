@@ -33,25 +33,50 @@ Plus Mix of:
 
 ## Current Replacements on Deck
 
-L-Tyrosine 500 mg:
-Precurser to L-Dopa, which precurses dopamine, norepinephrine, and epinephrine.
-Precurser to thyroxine (main thyroid hormone).
-Potentiated by amino acids like tryptophan to cross blood-brain barrier.  Mood elevator, anti-anxiety, protects brain nerve cells from neourotoxins.
-L-Dopa: Increases libido, testosterone, enhances memory and learning retention.  Reported to increase HGH.
-Dopamine: Libido, memory, focus, goal-oriented concentration, a mood elevator and anti-depressant.
-Norepinephrine: helps with alertness, working memory, focus, and executive function.
-L-Tyrosine: supports healthy glandular function and stress response because it helps with the synthesis of thyroid hormone and epinephrine.  Military studies have found: useful for cold, fatigue, prolonged work, stress, sleep deprivation, and those suffering with hypothyroidism.
-Dosage (N-Acetyl L-Tyrosine): 300 – 500 mg dosed 2 or 3-times per day
+L-Tyrosine 500 mg:<br>
+Precurser to L-Dopa, which precurses dopamine, norepinephrine, and epinephrine.<br>
+Precurser to thyroxine (main thyroid hormone).<br>
+Potentiated by amino acids like tryptophan to cross blood-brain barrier.  Mood elevator, anti-anxiety, protects brain nerve cells from neourotoxins.<br>
+L-Dopa: Increases libido, testosterone, enhances memory and learning retention.  Reported to increase HGH.<br>
+Dopamine: Libido, memory, focus, goal-oriented concentration, a mood elevator and anti-depressant.<br>
+Norepinephrine: helps with alertness, working memory, focus, and executive function.<br>
+L-Tyrosine: supports healthy glandular function and stress response because it helps with the synthesis of thyroid hormone and epinephrine.  Military studies have found: useful for cold, fatigue, prolonged work, stress, sleep deprivation, and those suffering with hypothyroidism.<br>
+Dosage (N-Acetyl L-Tyrosine): 300 – 500 mg dosed 2 or 3-times per day<br>
 
-Huperzine A 200mcg
+Huperzine A 200mcg:<br>
+Extracted from Chinese club moss Huperzia Serrata.<br>
+An acetylcholinesterase inhibitor, boosting acetylcholine.<br>
+Promotes memory, retention, cognition, and lucid dreaming.<br>
+Dosage: 200 mcg every 2-3 days.<br>
+CAUTION: 24-hour half-life, so build-up can be a problem, resulting in acetylcholine accumulation.
 
-Vinpocetine 10mg
+Vinpocetine 10mg:<br>
+Derived from periwinkle.<br>
+Enhances brain blood flow, as a vasodilator and a blood thinner.  Boosts oxygen and glucose to the brain.<br>
+Easily crosses blood-brain barrier.  Maintains healthy levels of neurotransmitters, promoting concentration, focus, and memory.<br>
+Nootropic: 10 mg 3x/day.<br>
 
-DMAE Bitartrate 150mg
+DMAE Bitartrate 150mg:<br>
+Prevents choline metabolism, boosting choline levels in the brain.<br>
+Boosts alertness, mood, and memory.<br>
+Some report energy boosts.  Others hyperactivity, loss of focus and motivation, and depression.<br>
+Most negative reports are associated with high dosages and prolonged use.<br>
+Start at 50 mg / day, going up to 200 mg.<br>
 
-Phosphatidylserine 100mg
+Phosphatidylserine 100mg:<br>
+Phospholipid in all cells, most concentrated in brain cell wall membranes.<br>
+Helps with storage and release of neurotransmitters, and the activity of their receptors.<br>
+Production declines with age, supplementation is critical.<br>
+Boosts cognition, focus, memory, and recall.<br>
+Dosage: 100 - 300 mg / day.
 
-Citicoline (CDP-Choline) 250mg
+Citicoline (CDP-Choline) 250mg:<br>
+Highly bioavailable source of choline, easily crosses blood-brain barrier.<br>
+Metabolized to form choline and cytidine.<br>
+Aids in synthesis of acetylcholine.<br>
+Cytidine converts to uridine, a necleotide important to neural membrane synthesis.<br>
+Boosts other nootropics, especially racetams.<br>
+Dosage: 250 - 750 mg / day.<br>
 
 ## B Vitamins
 This complex gets its own section because they're so fundamental and interrelated.
