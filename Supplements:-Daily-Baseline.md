@@ -41,51 +41,51 @@ I have multiple programs I use in combination to achieve different things:<br>
 This complex gets its own section because they're so fundamental and interrelated.
 
 B-Complex: (per 2 caps)
-- B1 (Thiamine) 100mg
-- B2 (Riboflavin, Riboflavin 5-phosphate) 75mg
-- B3 (Niacinamide, Niacin) 100mg
-- B5 (Pantothenic Acid as D-Calcium Pantothenate) 500mg
-- B6 (Pyridoxine HCl, Pyridoxal 5-phosphate) 100mg
+- B1 (Thiamine) 100 mg
+- B2 (Riboflavin, Riboflavin 5-phosphate) 75 mg
+- B3 (Niacinamide, Niacin) 100 mg
+- B5 (Pantothenic Acid as D-Calcium Pantothenate) 500 mg
+- B6 (Pyridoxine HCl, Pyridoxal 5-phosphate) 100 mg
 - B7 (Biotin) 1000 mcg
-- B8 (Inositol) 100mg
-- B9 (Folate as L-5-Methyltetrahydrofolate) 680mcg
-- B12 (Methylcobalamin)
-- Calcium (D-Calcium Pantothenate, Dicalcium Phosphate) 90mg
-- PABA (Para-Aminobenzoic Acid) 50mg
+- B8 (Inositol) 100 mg
+- B9 (Folate as L-5-Methyltetrahydrofolate) 680 mcg
+- B10 (PABA: Para-Aminobenzoic Acid) 50 mg
+- B12 (Methylcobalamin) 300 mcg
+- Calcium (D-Calcium Pantothenate, Dicalcium Phosphate) 90 mg (Rides along with many B Vitamin salts)
 
 
 #### Thiamine (B1):
 Required to produce ATP and for DNA and RNA synthesis.<br>
 Deficiency (14 day retention window): irritability, confusion, memory problems.<br>
 RDA: 1.4mg/day.<br>
-Nootropic Dosage: 50-100mg/day.<br>
+Nootropic Dosage: 50-100 mg/day.<br>
 
 #### Riboflavin (B2):
 Includes coenzymes essential to most enzyme processes: FMN (flavin mononucleotide) and FAD (flavin adenine dinucleotide).<br>
 FAD: required for pyridoxic acid production (with B6).<br>
 FAD+FMN are cofactors in metabolism of fatty acids in brain membranes and thyroid hormone regulation.<br>
 B2 is essential to ATP production.<br>
-RDA: 1.1-1.3mg.<br>
+RDA: 1.1-1.3 mg.<br>
 
 #### Niacin (B3):
 Used to synthesize Coenzyme A which helps form Atetyl-CoA, which joins with choline to form Acetylcholine.<br>
 Widely used in body (over 200 chemical reactions) including cellular energy production and fatty acid synthesis.<br>
 Vasodilator.<br>
-Nootropic: 1000mg 3x/day can improve memory.  Before bed help sleep.<br>
+Nootropic: 1000 mg 3x/day can improve memory.  Before bed help sleep.<br>
 
 #### Pantothenic Acid (B5):
 helps synthesize coenzyme-A for acetylcholine production.<br>
 Potentiates other nootropics like Alpha GPC, CDP-Choline, Acetyl-L-Carnitine, racetams.<br>
 Supports fatty acid synthesis and cellular energy production.<br>
 Can boost focus, memory, learning, and reduce brain fog.<br>
-RDA: 5mg/day.  Nootropics 250mg (in 1:2 combo with CDP-Choline).<br>
+RDA: 5mg/day.  Nootropics 250 mg (in 1:2 combo with CDP-Choline).<br>
 
 #### Pyridoxine (B6):
 helps synthesize seratonin, norepinephrine, and melatonin.<br>
 Helps control homocysteine in blood (associated with heart disease).<br>
 Required to absorb B12 and make red blood cells and immune blood cells.<br>
-Nootropic: 100mg/day.<br>
-TOXICITY: exceeding 200mg/day can cause neurological disorders and loss of feeling in legs.<br>
+Nootropic: 100 mg/day.<br>
+TOXICITY: exceeding 200 mg/day can cause neurological disorders and loss of feeling in legs.<br>
 
 #### Biotin (B7/H):
 Coenzyme involved in metabolism of fatty acids, amino acids, and glucose.<br>
@@ -106,7 +106,17 @@ Participates in DNA / RNA synthesis.<br>
 Converts homocysteine to methionine, which helps synthesize S-Adenosyl-methionine (SAMe).<br>
 Involved in general amino acid synthesis and myelin growth and repair.<br>
 NOT folic acid.<br>
-Nootropic: 400mcg/day<br>
+Nootropic: 400 mcg/day<br>
+
+#### PABA: Para-Aminobenzoic Acid (B10):
+
+Side Effects:  Nausea, vomiting, upset stomach, diarrhea, and loss of appetite might sometimes occur.<br>
+WARNING: PABA might build up in the kidneys making kidney disease worse. Do not use it if you have kidney problems.<br>
+WARNING: Using PABA intravenously (by IV) might increase the risk of bleeding during surgery. Stop taking PABA 2 weeks before surgery.<br>
+WARNING: Sulfonamide antibiotics interaction: PABA can decrease the effectiveness of sulfonamides.<br>
+WARNING: POSSIBLY UNSAFE when taken by mouth in high doses. Taking more than 12 grams per day can cause serious side effects such as liver, kidney, and blood problems.<br>
+Dosage: 100 mg / day<br>
+
 
 #### Methylcobalamin (B12):
 Higher quality form of B12 than Cobalamin.<br>
@@ -118,6 +128,4 @@ Best way to dose is sublingually, or via injection.<br>
 Deficiency dosage: 2,000 mcg /day, 1 week.<br>
 Maintenance dosage: 1,000 mcg /month.<br>
 
-#### Calcium (D-Calcium Pantothenate, Dicalcium Phosphate) 90mg<br>
-
-#### PABA (Para-Aminobenzoic Acid) 50mg<br>
+#### Calcium (D-Calcium Pantothenate, Dicalcium Phosphate):
