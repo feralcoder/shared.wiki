@@ -109,7 +109,10 @@ NOT folic acid.<br>
 Nootropic: 400 mcg/day<br>
 
 #### PABA: Para-Aminobenzoic Acid (B10):
-
+Found in folic acid.  Causes sweat to be UV-resistant, natural sunscreen. May darken hair and prevent hair loss.<br>
+Taken for many skin conditions (eg  vitiligo, pemphigus, dermatomyositis, morphea, lymphoblastoma cutis, Peyronie's disease, and scleroderma).<br>
+Also taken for arthritis, "tired blood" (anemia), rheumatic fever, constipation, systemic lupus erythematosus (SLE), and headaches.<br>
+Demonstrated to decrease risk of skin cancers.<br>
 Side Effects:  Nausea, vomiting, upset stomach, diarrhea, and loss of appetite might sometimes occur.<br>
 WARNING: PABA might build up in the kidneys making kidney disease worse. Do not use it if you have kidney problems.<br>
 WARNING: Using PABA intravenously (by IV) might increase the risk of bleeding during surgery. Stop taking PABA 2 weeks before surgery.<br>
