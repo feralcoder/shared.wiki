@@ -7,6 +7,8 @@ Much info here is sourced from https://nootropicsexpert.com/.<br>
 Thank you, experts, this is a great resource!
 
 ## Replace Brain Quick / Body Quick
+I had great workout and project-time results with this pre-formulated stack, but it was too expensive and is now hard to even find.  Time to make my own.
+
 Per-Pill (x2-4 / serving):
 - Niacin (Niacinamide) 10mg
 - B6 (Pyridoxal 5 Phosphate) 12.5mg
