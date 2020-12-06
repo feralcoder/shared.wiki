@@ -11,6 +11,14 @@ I have multiple programs I use in combination to achieve different things:<br>
 [[Supplements: Metabolism]]<br>
 [[Supplements: Occams Workout Stack]]<br>
 
+
+## Nootropic Stack
+Some of this stack will be harnessed on workout days, as many of these improve capacity to work or muster effort.<br>
+
+Much info here is sourced from https://nootropicsexpert.com/.<br>
+Thank you, experts, this is a great resource!
+
+
 ## Replace Brain Quick / Body Quick
 I had great workout and project-time results with this pre-formulated stack, but it was too expensive and is now hard to even find.  Time to make my own.
 
