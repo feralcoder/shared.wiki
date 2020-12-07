@@ -12,7 +12,7 @@ I have multiple programs I use in combination to achieve different things:<br>
 [[Supplements: Occams Workout Stack]]<br>
 
 
-## Nootropic Stack
+# Nootropic Stack
 Some of this stack will be harnessed on workout days, as many of these improve capacity to work or muster effort.<br>
 
 Much info here is sourced from https://nootropicsexpert.com/.<br>
@@ -21,7 +21,17 @@ Thank you, experts, this is a great resource!
 Info also collected more skeptically from the larger internet, preserving warnings, interactions, and indications.
 
 
-## Replace Brain Quick / Body Quick
+# Baseline
+These fundamentals are my baseline daily and probably won't change as I experiment with the rest of the stack.
+
+#### DHA
+The dominant fatty acid in brain and retina, by far.<br>
+This is the best part of fish oil.  It's best to consume more DHA than EPA (another Omega-3 in fish oil), to overcome transport competition.<br>
+Every aspect of brain health depends on adequate DHA supply.<br>
+Dosage: 1,000 mg/day.<br>
+
+
+# Replace Brain Quick / Body Quick
 I had great workout and project-time results with this pre-formulated stack, but it was too expensive and is now hard to even find.  Time to make my own.
 
 Per-Pill (x2-4 / serving):
