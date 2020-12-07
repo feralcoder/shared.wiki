@@ -26,7 +26,7 @@ These fundamentals are my baseline daily and probably won't change as I experime
 
 #### DHA
 The dominant fatty acid in brain and retina, by far.<br>
-This is the best part of fish oil.  It's best to consume more DHA than EPA (another Omega-3 in fish oil), to overcome transport competition.<br>
+This is the best and least abundant Omega-3 in fish oil.  It's best to consume more DHA than EPA (the most abundant Omega-3 in fish oil), to overcome transport competition.<br>
 Every aspect of brain health depends on adequate DHA supply.<br>
 Dosage: 1,000 mg/day.<br>
 
