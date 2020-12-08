@@ -46,7 +46,7 @@ If done perfectly (a hard target) these will fall apart if you flip them out of 
 Pull the cups out of the tins and leave them on the counter to cool.  Once cooled they can be flipped out of the cups.  Even then, some may break apart.  Eat those now.
 
 #### Watch the Real Temperature!
-The rack near the burner can get considerably hotter than the further one.  There's a real threshold difference here.  It's possible to boil the water even when the oven's set under the boiling point.  This can cause your eggs to poof up as the steam cooks then expands them.  Feed them to the dogs. Or eat them, cave-man.
+The rack near the burner can get considerably hotter than the further one.  There's a real threshold difference here.  It's possible to boil the water even when the oven's set under the boiling point.  This can cause your eggs to poof up as the steam cooks then expands them.  Feed them to the dogs. Or eat them, cave-man.  HINT: This is a big reason I use silicone.
 
 An oven thermometer can be handy here.
 
