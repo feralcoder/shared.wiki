@@ -13,12 +13,12 @@ I slice up the meat, baste in sauce, and dry.<br>
 ## Recipes
 
 ### Chili Colorado
-#### Meat Cleaner
+##### Meat Cleaner
 - 1/8 cup White Wine Vinegar
 - 1/8 cup Soy Sauce
 - 1 tsp Prague #1
 
-#### Remaining Sauce
+##### Remaining Sauce
 - 1.5 cup Valentina
 - 1/8 cup Onion Powder
 - 1/8 cup Garlic Powder
@@ -27,12 +27,12 @@ I slice up the meat, baste in sauce, and dry.<br>
 
 
 ### Chili Verde
-#### Meat Cleaner
+##### Meat Cleaner
 - 1/8 cup White Wine Vinegar
 - 1/4 cup Lime Juice
 - 1 tbsp Prague #1
 
-#### Remaining Sauce
+##### Remaining Sauce
 - 4 oz Can Jalapenos (NOT pickled)
 - 4 oz Can Green Chilis
 1/2 cup Green Chili Flakes
@@ -40,5 +40,5 @@ I slice up the meat, baste in sauce, and dry.<br>
 1/4 cup Onion Powder
 1/4 cup Garlic Powder
 
-#### Notes
+##### Notes
 This may have too much garlic and onion powders, and I think needs more salt.
