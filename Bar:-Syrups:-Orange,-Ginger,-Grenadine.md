@@ -1,6 +1,7 @@
 #### Up Links
 [[feralcoder Shared Top Level|Home]]<br>
-[[Miscellaneous Projects]]
+[[Miscellaneous Projects]]<br>
+[[Kitchen and Bar]]<br>
 
 ## Orange and Ginger Syrups
 These are simple syrups infused with rind or root.
