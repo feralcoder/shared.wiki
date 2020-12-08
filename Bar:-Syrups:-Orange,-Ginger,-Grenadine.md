@@ -30,12 +30,12 @@ Put half the peels into the hot syrup and steep on low heat for 20 minutes.<br>
 Don't boil, and don't do it too long, or you will drive off the best oils.<br>
 Let peels sit in the cooling pan for another hour or two.  Strain and toss.<br>
 
+Put remaining peels into jars, pour syrup into jars, cap, and refrigerate.<br>
+
 #### Optional - Add Clarified Juice Syrup
 While the first peel batch is steeping, juice a couple oranges, then let the juice sit.<br>
 Allow the solids to settle, and pour off 1 cup of clarified juice.  Or use a filter cone.<br>
 Mix 1 cup sugar in clarified juice.  Add to syrup.<br>
-
-Put remaining peels into jars, pour syrup into jars, cap, and refrigerate.<br>
 
 
 ## Ginger Syrup
