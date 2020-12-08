@@ -70,7 +70,7 @@ Whatever you want.  I recommend:
 
 ## NOTES
 
-### Dry Ingredients
+### Veggies Make Water
 Veggies can shed a lot of water in cooking.  This is a problem - these custards are so soft and delicate, any extra water ruins them.  Or, if you overcook them, you get an firm spongey matrix of water and veggie juice, also gross.
 
 Even pre-cooked ham benefits from a brief microwaving to force out some juice.
