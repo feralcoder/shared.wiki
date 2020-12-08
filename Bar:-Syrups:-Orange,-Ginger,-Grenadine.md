@@ -3,10 +3,10 @@
 [[Miscellaneous Projects]]<br>
 [[Kitchen and Bar]]<br>
 
-## Orange and Ginger Syrups
+# Orange and Ginger Syrups
 These are simple syrups infused with rind or root.
 
-### Orange Syrup
+## Orange Syrup
 Use thick-rind oranges which can shed a lot of oil.<br>
 Naval oranges work well, but you should scratch-sniff-test before you buy.<br>
 
@@ -38,7 +38,7 @@ Mix 1 cup sugar in clarified juice.  Add to syrup.<br>
 Put remaining peels into jars, pour syrup into jars, cap, and refrigerate.<br>
 
 
-### Ginger Syrup
+## Ginger Syrup
 Divide the ginger in half: bigger knobs and miscellaneous.  Peel and slice the big knobs, about 1/8" thick.  Grate the smaller stuff into stringy mash.
 
 My ideal ratios:
@@ -54,6 +54,16 @@ Squeeze out remaining syrup from mash, toss the mash.<br>
 Put remaining ginger slices into jars, pour syrup into jars, cap, and refrigerate.<br>
 
 
-## Make Them Shelf Stable
+# Grenadine
+Is just pomegranate juice and sugar.  Fresh juice tastes much better than, eg, Pom Wonderful (from concentrate).
+
+1 part pomegranate juice
+1 part sugar
+
+Dissolve sugar into juice.  You may heat to accelerate this - but I don't.<br>
+You may boil off water to thicken - use a very wide pan for fastest effect.  Fast is important, the taste degrades quickly.<br>
+
+
+# Make Them Shelf Stable
 A 1:1 sugar-water syrup (AKA "simple") is not shelf stable.  Add some alcohol and it is.  The same principles can stabilize infused or juice syrups.<br>
 [[Bar: Stabilizing Syrups]]<br>
