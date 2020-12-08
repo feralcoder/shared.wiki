@@ -19,6 +19,8 @@ Collection of resources for my racism-smashing friends.
 [[Stabilizing Syrups]]<br>
 [[Dry Aging Beef]]<br>
 [[Supplement Audit]]<br>
+[[Cooking: Egg Bites]]<br>
+[[Cooking: Jerky]]<br>
 
 
 ## Code & Electronics
