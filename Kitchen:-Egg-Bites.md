@@ -9,6 +9,8 @@ Like Starbucks' "Sous Vide Egg Bites", but a million times cheaper, and better. 
 ## Process
 This is the most process-finicky recipe I do.  It's taken a lot of experimentation to dial it in, and it's tuned to my oven and equipment.  You'll need to do the same experimentation to figure it out for your situation, but my process can get you started.
 
+Or they're easy, if you don't fuss over nailing the custard stage.
+
 I use cake pans of water under cupcake tins to provide a stable temperature buffer.
 
 In the tins I place silicone cupcake cups:
