@@ -2,7 +2,7 @@
 [[feralcoder Shared Top Level|Home]]<br>
 
 ## Miscellaneous Projects
-[[Stabilizing Syrups]]<br>
+[[Kitchen and Bar]]<br>
 [[Dry Aging Beef]]<br>
 [[Supplement Audit]]<br>
 
