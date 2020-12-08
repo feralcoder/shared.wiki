@@ -69,6 +69,7 @@ Add-Ins:
 Whatever you want.  I recommend:
 - Bacon with Yellow Cheddar.
 - Ham with Swiss.  MILD swiss - Ementaler can be overpowering, go lightly.
+- Chorizo and Feta.
 
 ## NOTES
 
