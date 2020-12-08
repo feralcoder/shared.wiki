@@ -10,7 +10,7 @@ These are simple syrups infused with rind or root.
 Use thick-rind oranges which can shed a lot of oil.<br>
 Naval oranges work well, but you should scratch-sniff-test before you buy.<br>
 
-Peel the rinds off the oranges.  If there is a lot of pith, you should probably use a peeler.<br>
+Peel the rinds off the oranges.  If there is a thick pith, you should probably use a peeler.<br>
 If you don't want any bitter in your syrup, you should peel thin slices and minimize the pith.<br>
 
 Optionally you can add some juice to the syrup.  This changes the taste profile of the rind syrup considerably.
