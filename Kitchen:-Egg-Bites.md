@@ -16,8 +16,8 @@ In the tins I place silicone cupcake cups:
 - Easy release.  This is critically important!  If cooked properly they will fall apart if there's ANY adhesion.
 
 I've switched from aluminum foil on top to silicone sheets for a few reasons:
-- The silicone seals each cup better, retaining top moisture and buffering against overheating.
-- More egg stays in each cup, almost no cleanup required on the tins.
+- The silicone seals each cup better, retaining top moisture and keeping the tins cleaner.
+- Silicone is a better buffer against fast cooking from the outside-in.
 - Less foil waste.
 - Very easy to peel back the silicone sheet to check doneness, then lay it back down.
 
