@@ -3,6 +3,9 @@
 [[Miscellaneous Projects]]<br>
 [[Kitchen and Bar]]<br>
 
+## Syrups
+This method works to preserve my [[Orange and Ginger Syrup, and Grenadine|Bar: Syrups: Orange, Ginger, and Grenadine]].
+
 ## Stabilizing Syrups
 I want to preserve homemade syrups for drinks and baking, so they are shelf-stable for extended periods.  These are basically simple syrup with various flavors, or juice syrups.
 
