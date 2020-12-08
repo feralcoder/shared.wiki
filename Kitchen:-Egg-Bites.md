@@ -60,7 +60,7 @@ Custard Base:
 - 1/2 cup Heavy Cream
 - 1 tbsp fresh ground black pepper
 
-I love pepper.  It's one of my very favorite spices.  Adjust to suit your taste.  Don't even think about low-fat cottage cheese.  And if you want to substitute out cream, go scramble some eggs, yuppie.
+I love pepper.  It's one of my very favorite spices.  Adjust to suit your taste.  Don't even think about low-fat cottage cheese.  And if you want to substitute out cream, go scramble some egg whites, yuppie.
 
 
 Add-Ins:
