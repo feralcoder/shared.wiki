@@ -1,6 +1,7 @@
 #### Up Links
 [[feralcoder Shared Top Level|Home]]<br>
-[[Miscellaneous Projects]]
+[[Miscellaneous Projects]]<br>
+[[Kitchen and Bar]]<br>
 
 ## Stabilizing Syrups
 I want to preserve homemade syrups for drinks and baking, so they are shelf-stable for extended periods.  These are basically simple syrup with various flavors, or juice syrups.
