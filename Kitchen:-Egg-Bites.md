@@ -9,15 +9,29 @@ Like Starbucks' "Sous Vide Egg Bites", but a million times cheaper.
 ## Process
 This is the most process-finicky recipe I do.  It's taken a lot of experimentation to dial it in, and it's tuned to my oven and equipment.  You'll need to do the same experimentation to figure it out for your situation, but my process can get you jumpstarted.
 
-I use a cake pan of water under cupcake tins to provide a stable temperature buffer.  In the tins I place silicone cupcake cups both to provide a heat buffer against the metal and for easy release.
+I use a cake pan of water under cupcake tins to provide a stable temperature buffer.
+
+In the tins I place silicone cupcake cups:
+- Silicone cups insulate against the metal tins which can cook the outsides too fast.
+- Easy release.  This is critically important!  If cooked properly they will fall apart if there's ANY adhesion.
 
 I've switched from aluminum foil on top to silicone sheets for a few reasons:
-- The silicone seals each cup better, retaining moisture and buffering against overheating.
+- The silicone seals each cup better, retaining top moisture and buffering against overheating.
 - More egg stays in each cup, almost no cleanup required on the tins.
 - Less foil waste.
 - Very easy to peel back the silicone sheet to check doneness, then lay it back down.
 
+
 Like I said, this process is finicky, and it's no use to experiment if your variables are changing.  I start by pre-heating the oven, along with the pans of water and tins, so each subsequent batch starts with the same conditions.
+
+### Process Details
+- Preheat oven, water, pans.
+- Insert silicone cups into tins.  Spray them with oil.  Yes.
+- Blend the custard mixture below, pour into each cup, leaving room for other ingredients.
+- Top with other ingredients.
+    - Cut small pieces, or they will split up the custard making it fall apart.
+    - Don't overdo it, or there won't be enough custard to hold it all together.
+    - Put the cheese on last.
 
 ## Recipe
 I mix an egg / cheese / cream base for the custard matrix and pour this into the cups.  I use the same mix regardless of the rest of the recipe.
