@@ -19,7 +19,7 @@ Collection of resources for my racism-smashing friends.
 [[Stabilizing Syrups]]<br>
 [[Dry Aging Beef]]<br>
 [[Supplement Audit]]<br>
-[[Cooking]]<br>
+[[Kitchen and Bar]]<br>
 
 ## Code & Electronics
 [[Automation Everywhere]] (placeholder)<br>
