@@ -62,7 +62,7 @@ Is just pomegranate juice and sugar.  Fresh juice tastes much better than, eg, P
 
 Dissolve sugar into juice.  You may heat to accelerate this - but I don't.<br>
 You may boil off water to thicken - use a very wide pan for fastest effect.  Fast is important, the taste degrades quickly.<br>
-
+Jar and refrigerate.<br>
 
 # Make Them Shelf Stable
 A 1:1 sugar-water syrup (AKA "simple") is not shelf stable.  Add some alcohol and it is.  The same principles can stabilize infused or juice syrups.<br>
