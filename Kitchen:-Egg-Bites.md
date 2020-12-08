@@ -31,7 +31,7 @@ Like I said, this process is finicky, and it's no use to experiment if your vari
 - Top with other ingredients.
     - Cut small pieces, or they will split up the custard making it fall apart.
     - Don't overdo it, or there won't be enough custard to hold it all together.
-    - Put the cheese on last.
+    - Put any cheese topping on last.
 - Put all back in the oven, covered with silicone or foil sheets.
 - Cook for 60 minutes.
     - Swap top / bottom racks at 30 minutes, then every 10 minutes.
