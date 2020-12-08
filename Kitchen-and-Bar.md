@@ -3,7 +3,8 @@
 [[Miscellaneous Projects]]
 
 ## Bar
-[[Bar: Stabilizing Syrups]]
+[[Bar: Stabilizing Syrups]]<br>
+[[Bar: Syrups: Orange, Ginger, Grenadine]]<br>
 
 ## Kitchen
 [[Kitchen: Egg Bites]]<br>
