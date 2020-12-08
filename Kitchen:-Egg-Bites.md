@@ -29,7 +29,7 @@ Like I said, this process is finicky, and it's no use to experiment if your vari
 - Insert silicone cups into tins.  Spray them with oil.  Yes.
 - Blend the custard mixture below, pour into each cup, leaving room for other ingredients.
 - Top with other ingredients.
-    - Cut small pieces, or they will split up the custard making it fall apart.
+    - Cut small pieces, or they will divide the custard making it fall apart.
     - Don't overdo it, or there won't be enough custard to hold it all together.
     - Put any cheese topping on last.
 - Put in the oven, covered with silicone or foil sheets.
