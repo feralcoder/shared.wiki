@@ -4,7 +4,7 @@
 [[Kitchen and Bar]]<br>
 
 ## Egg Bites
-Like Starbucks' "Sous Vide Egg Bites", but a million times cheaper, and better.  I can make mine to be far more delicate than their logistics requirements would allow for.
+Like Starbucks' "Sous Vide Egg Bites", but a million times cheaper, and better.  I can make mine to be far more delicate than Starbucks could logistically serve.
 
 ## Process
 This is the most process-finicky recipe I do.  It's taken a lot of experimentation to dial it in, and it's tuned to my oven and equipment.  You'll need to do the same experimentation to figure it out for your situation, but my process can get you started.
