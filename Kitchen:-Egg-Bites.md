@@ -4,12 +4,12 @@
 [[Kitchen and Bar]]<br>
 
 ## Egg Bites
-Like Starbucks' "Sous Vide Egg Bites", but a million times cheaper.
+Like Starbucks' "Sous Vide Egg Bites", but a million times cheaper, and better.  I can make mine to be far more delicate than their logistics requirements would allow for.
 
 ## Process
-This is the most process-finicky recipe I do.  It's taken a lot of experimentation to dial it in, and it's tuned to my oven and equipment.  You'll need to do the same experimentation to figure it out for your situation, but my process can get you jumpstarted.
+This is the most process-finicky recipe I do.  It's taken a lot of experimentation to dial it in, and it's tuned to my oven and equipment.  You'll need to do the same experimentation to figure it out for your situation, but my process can get you started.
 
-I use a cake pan of water under cupcake tins to provide a stable temperature buffer.
+I use cake pans of water under cupcake tins to provide a stable temperature buffer.
 
 In the tins I place silicone cupcake cups:
 - Silicone cups insulate against the metal tins which can cook the outsides too fast.
@@ -24,17 +24,32 @@ I've switched from aluminum foil on top to silicone sheets for a few reasons:
 
 Like I said, this process is finicky, and it's no use to experiment if your variables are changing.  I start by pre-heating the oven, along with the pans of water and tins, so each subsequent batch starts with the same conditions.
 
-### Process Details
-- Preheat oven, water, pans.
+#### Process Details
+- Preheat oven, water, pans, to 200 F (210 on my dial...)
 - Insert silicone cups into tins.  Spray them with oil.  Yes.
 - Blend the custard mixture below, pour into each cup, leaving room for other ingredients.
 - Top with other ingredients.
     - Cut small pieces, or they will split up the custard making it fall apart.
     - Don't overdo it, or there won't be enough custard to hold it all together.
     - Put the cheese on last.
+- Put all back in the oven, covered with silicone or foil sheets.
+- Cook for 60 minutes.
+    - Swap top / bottom racks at 30 minutes, then every 10 minutes.
+    - Start checking for doneness at 50 minutes
+    - Pull out of oven the instant the tops aren't runny.
+
+#### Post-Cook Handling
+If done perfectly (a hard target) these will fall apart if you flip them out of the cups while hot.  But they'll keep cooking if you leave them in the pans over the hot water.
+
+Pull the cups out of the tins and leave them on the counter to cool.  Once cooled they can be flipped out of the cups.  Even then, some may break apart.  Eat those now.
+
+#### Watch the Temperature!
+The rack near the burner can get considerably hotter than the further one.  This makes a huge difference.  It's possible to boil the water even when the oven's set under the boiling point.  This can cause your eggs to poof up as the steam cooks then expands them.  Feed them to the dogs. Or eat them, cave-man.
+
+An oven thermometer can be handy here.
 
 ## Recipe
-I mix an egg / cheese / cream base for the custard matrix and pour this into the cups.  I use the same mix regardless of the rest of the recipe.
+I mix an egg / cheese / cream base for the custard and pour this into the cups.  I use the same mix regardless of the rest of the recipe.
 
 Then I differentiate by adding different meats, veggies, and cheeses.
 
