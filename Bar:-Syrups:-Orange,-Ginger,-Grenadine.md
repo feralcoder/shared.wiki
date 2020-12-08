@@ -54,5 +54,5 @@ Put remaining ginger slices into jars, pour syrup into jars, cap, and refrigerat
 
 
 ## Make Them Shelf Stable
-A 1:1 sugar-water syrup (AKA "simple") is not shelf stable.  Add some alcohol and it is.  The same principles can stabilize infused or juice syrups.<br.
+A 1:1 sugar-water syrup (AKA "simple") is not shelf stable.  Add some alcohol and it is.  The same principles can stabilize infused or juice syrups.<br>
 [[Bar: Stabilizing Syrups]]<br>
