@@ -57,8 +57,8 @@ Put remaining ginger slices into jars, pour syrup into jars, cap, and refrigerat
 # Grenadine
 Is just pomegranate juice and sugar.  Fresh juice tastes much better than, eg, Pom Wonderful (from concentrate).
 
-1 part pomegranate juice
-1 part sugar
+- 1 part pomegranate juice
+- 1 part sugar
 
 Dissolve sugar into juice.  You may heat to accelerate this - but I don't.<br>
 You may boil off water to thicken - use a very wide pan for fastest effect.  Fast is important, the taste degrades quickly.<br>
