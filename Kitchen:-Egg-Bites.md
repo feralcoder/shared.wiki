@@ -54,11 +54,11 @@ I mix an egg / cheese / cream base for the custard and pour this into the cups. 
 Then I differentiate by adding different meats, veggies, and cheeses.
 
 Custard Base:
-10 Medium-Large Eggs
-1 cup Full-Fat Cottage Cheese
-1 cup Mild Cheese (Costco Comte works well)
-1/2 cup Heavy Cream
-1 tbsp fresh ground black pepper
+- 10 medium-large Eggs
+- 1 cup Full-Fat Cottage Cheese
+- 1 cup Mild Cheese (Costco Comte works well)
+- 1/2 cup Heavy Cream
+- 1 tbsp fresh ground black pepper
 
 I love pepper.  It's one of my very favorite spices.  Adjust to suit your taste.  Don't even think about low-fat cottage cheese.  And if you want to substitute out cream, go scramble some eggs, yuppie.
 
