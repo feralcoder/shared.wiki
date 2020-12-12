@@ -11,7 +11,7 @@
 [[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
 
 #### Related
-[[Servers: HP]]
+[[Servers: HP Proliant DL380p Gen8]]
 
 #### Management
 [[(private) Server Management|https://github.com/feralcoder/workstation/wiki/Server-Management]]<br>
