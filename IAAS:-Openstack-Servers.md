@@ -34,7 +34,7 @@ For the controller nodes (future).<br>
 
 #### BLC7000 Blade Enclosure
 This is where the Blades live.<br>
-[[HP BLC7000 Blade Enclosure|Servers: BLC7000 Blade Enclosure]].  Every OpenStack server is some form of this, in the end.<br>
+[[HP BLC7000 Blade Enclosure|Servers: BLC7000 Blade Enclosure]]<br>
 [[HP BLC7000 Blade Enclosure Management|Servers: HP BLC7000 Blade Enclosure Management]]<br>
 [[HP BLC7000 Firmware and Utilities|Servers: HP BLC7000 Blade Enclosure Firmware and Utilities]]<br>
 
