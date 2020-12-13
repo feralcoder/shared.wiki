@@ -23,19 +23,19 @@ Because Dell sucks and Supermicro is trash.
 For the resource nodes and undercloud.<br>
 For now, the controllers live here, also.<br>
 [[HP Proliant DL380p Gen8|Servers: HP Proliant DL380p Gen8]]<br>
-[[HP Proliant DL380p Gen8 Management|Servers: HP Proliant DL380p Gen8 Management]]<br>
+[[HP Proliant DL380p Gen8 Management|https://github.com/feralcoder/workstation/wiki/Server-Management:-dl380p-Gen8-Management]]<br>
 [[HP Proliant DL380p Gen8 Firmware and Utilities|Servers: HP Proliant DL380p Gen8 Firmware and Utilities]]<br>
 
 #### Proliant BL460c G6 Blades
 For the controller nodes (future).<br>
 [[HP Proliant BL460c G6|Servers: HP Proliant BL460c G6]]<br>
-[[HP Proliant BL460c G6 Management|Servers: HP Proliant BL460c G6 Management]]<br>
+[[FIXME HP Proliant BL460c G6 Management|Servers: HP Proliant BL460c G6 Management]]<br>
 [[HP Proliant BL460c G6 Firmware and Utilities|Servers: HP Proliant BL460c G6 Firmware and Utilities]]<br>
 
 #### BLC7000 Blade Enclosure
 This is where the Blades live.<br>
 [[HP BLC7000 Blade Enclosure|Servers: HP BLC7000 Blade Enclosure]]<br>
-[[HP BLC7000 Management|Servers: HP BLC7000 Management]]<br>
+[[FIXME HP BLC7000 Management|Servers: HP BLC7000 Management]]<br>
 [[HP BLC7000 Firmware and Utilities|Servers: HP BLC7000 Firmware and Utilities]]<br>
 
 
