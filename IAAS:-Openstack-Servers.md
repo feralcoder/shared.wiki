@@ -30,7 +30,7 @@ For now, the controllers live here, also.<br>
 For the controller nodes (future).<br>
 [[HP Proliant BL460c G6|Servers: HP Proliant BL460c G6]]<br>
 [[FIXME HP Proliant BL460c G6 Management|Servers: HP Proliant BL460c G6 Management]]<br>
-[[HP Proliant BL460c G6 Firmware and Utilities|Servers: HP Proliant BL460c G6 Firmware and Utilities]]<br>
+[[HP Proliant BL460c Gen6 Firmware and Utilities|Servers: HP Proliant BL460c G6 Firmware and Utilities]]<br>
 
 #### BLC7000 Blade Enclosure
 This is where the Blades live.<br>
