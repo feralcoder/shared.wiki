@@ -28,7 +28,7 @@ For now, the controllers live here, also.<br>
 
 #### Proliant BL460c G6 Blades
 For the controller nodes (future).<br>
-[[HP Proliant BL460c G6|Servers: HP Proliant BL460c G6]]<br>
+[[HP Proliant BL460c Gen6|Servers: HP Proliant BL460c Gen6]]<br>
 [[(private) HP Proliant BL460c G6 Management|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-bl460c-Gen6-Management]]<br>
 [[HP Proliant BL460c Gen6 Firmware and Utilities|Servers: HP Proliant bl460c Gen6 Firmware and Utilities]]<br>
 
