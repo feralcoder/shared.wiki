@@ -14,6 +14,9 @@
 [[Servers: HP BLC7000 Blade Enclosure]]<br>
 [[Servers: HP Proliant DL380p Gen8]]<br>
 
+
+
+# FROM DL380p PAGE
 #### Management
 [[(private) Server Management|https://github.com/feralcoder/workstation/wiki/Server-Management]]<br>
 [[(private) Server Management: dl380p Gen8 Management|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-dl380p-Gen8-Management]]<br>
