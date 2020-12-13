@@ -23,7 +23,7 @@ Because Dell sucks and Supermicro is trash.
 For the resource nodes and undercloud.<br>
 For now, the controllers live here, also.<br>
 [[HP Proliant DL380p Gen8|Servers: HP Proliant DL380p Gen8]]<br>
-[[HP Proliant DL380p Gen8 Management|https://github.com/feralcoder/workstation/wiki/Server-Management:-dl380p-Gen8-Management]]<br>
+[[(private) HP Proliant DL380p Gen8 Management|https://github.com/feralcoder/workstation/wiki/Server-Management:-dl380p-Gen8-Management]]<br>
 [[HP Proliant DL380p Gen8 Firmware and Utilities|Servers: HP Proliant DL380p Gen8 Firmware and Utilities]]<br>
 
 #### Proliant BL460c G6 Blades
