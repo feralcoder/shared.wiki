@@ -16,10 +16,27 @@
 [[(private) feralcoder Network|https://github.com/feralcoder/workstation/wiki/feralcoder-Network]]<br>
 [[(private) Network: HP ProCurve 2910al|https://github.com/feralcoder/workstation/wiki/Network:-HP-Procurve-2910al]]<br>
 
-## Proliant DL380p G8
+## All HP All Day
+Because Dell sucks and Supermicro is trash.
+
+#### Proliant DL380p G8
+For the resource nodes and undercloud.<br>
+For now, the controllers live here, also.<br>
 [[HP Proliant DL380p Gen8|Servers: HP Proliant DL380p Gen8]].  Every OpenStack server is some form of this, in the end.<br>
 [[HP Proliant DL380p Gen8 Management|Servers: HP Proliant DL380p Gen8 Management]]<br>
 [[HP Proliant DL380p Gen8 Firmware and Utilities|Servers: HP Proliant DL380p Gen8 Firmware and Utilities]]<br>
+
+#### Proliant BL460c G6 Blades
+For the controller nodes (future).<br>
+[[HP Proliant BL460c G6|Servers: HP Proliant BL460c G6]].  Every OpenStack server is some form of this, in the end.<br>
+[[HP Proliant BL460c G6 Management|Servers: HP Proliant BL460c G6 Management]]<br>
+[[HP Proliant BL460c G6 Firmware and Utilities|Servers: HP Proliant BL460c G6 Firmware and Utilities]]<br>
+
+#### BLC7000 Blade Enclosure
+This is where the Blades live.<br>
+[[HP BLC7000 Blade Enclosure|Servers: BLC7000 Blade Enclosure]].  Every OpenStack server is some form of this, in the end.<br>
+[[HP BLC7000 Blade Enclosure Management|Servers: HP BLC7000 Blade Enclosure Management]]<br>
+[[HP BLC7000 Firmware and Utilities|Servers: HP BLC7000 Blade Enclosure Firmware and Utilities]]<br>
 
 
 ## Standardized Design
