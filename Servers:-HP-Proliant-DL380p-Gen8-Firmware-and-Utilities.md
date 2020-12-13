@@ -13,7 +13,7 @@
 
 #### Related
 [[Servers: HP BLC7000 Firmware and Utilities]]<br>
-[[Servers: HP bl460c Gen6 Firmware and Utilities]]<br>
+[[Servers: HP Proliant bl460c Gen6 Firmware and Utilities]]<br>
 
 # Server Update Status
 [[(private) Server Management: dl380p G8 System Update Status|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-dl380p-G8-System-Update-Status]]
