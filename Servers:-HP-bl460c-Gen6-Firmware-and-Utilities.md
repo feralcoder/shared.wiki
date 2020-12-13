@@ -13,7 +13,7 @@
 
 #### Related
 [[Servers: HP BLC7000 Firmware and Utilities]]<br>
-[[Servers: HP dl380p Gen8 Firmware and Utilities]]<br>
+[[Servers: HP Proliant dl380p Gen8 Firmware and Utilities]]<br>
 
 
 # FROM dl380p page
