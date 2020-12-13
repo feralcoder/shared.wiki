@@ -35,8 +35,8 @@ For the controller nodes (future).<br>
 #### BLC7000 Blade Enclosure
 This is where the Blades live.<br>
 [[HP BLC7000 Blade Enclosure|Servers: BLC7000 Blade Enclosure]]<br>
-[[HP BLC7000 Blade Enclosure Management|Servers: HP BLC7000 Blade Enclosure Management]]<br>
-[[HP BLC7000 Firmware and Utilities|Servers: HP BLC7000 Blade Enclosure Firmware and Utilities]]<br>
+[[HP BLC7000 Management|Servers: HP BLC7000 Management]]<br>
+[[HP BLC7000 Firmware and Utilities|Servers: HP BLC7000 Firmware and Utilities]]<br>
 
 
 ## Standardized Design
