@@ -11,7 +11,8 @@
 [[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
 
 #### Related
-[[Servers: HP Proliant DL380p Gen8]]
+[[Servers: HP Proliant BL460c Gen6]]<br>
+[[Servers: HP Proliant DL380p Gen8]]<br>
 
 #### Enclosure Management
 [[Servers: HP BLC7000 Firmware and Utilities]]<br>
