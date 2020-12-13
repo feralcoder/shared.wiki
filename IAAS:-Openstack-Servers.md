@@ -40,18 +40,20 @@ This is where the Blades live.<br>
 
 
 ## Standardized Design
-All servers use the same Flex-LOM module and NIC expansions, with identical cabinet cabling (*undercloud special and doc'd).<br>
+#### Compute Nodes
+All compute servers use the same Flex-LOM module and NIC expansions, with identical cabinet cabling.<br>
 All have same SAS controller in same slot on same riser: a [[(private) perc H310|https://github.com/feralcoder/workstation/wiki/LSI-SAS-Controller-Specs]] [[(private) crossflashed|https://github.com/feralcoder/workstation/wiki/Perc-Crossflash]] into HBA mode.<br>
 
-#### Overcloud Server Design
-Currently all [[Proliant DL380p Gen8's|Servers: HP Proliant DL380p Gen8]], I also tried:<br>
+#### Controller Nodes
+Currently the same as compute nodes, but will be moving to [[Proliant BL460c Gen6|Servers: HP Proliant BL460c Gen6]] blades.
+
+#### Server Platforms
+Currently all [[Proliant DL380p Gen8's|Servers: HP Proliant DL380p Gen8]], and soon also [[Proliant BL460c Gen6|Servers: HP Proliant BL460c Gen6]] blades.  I also tried:<br>
 
 ~~[[Supermicro X9DRx-xx|Servers: Supermicro X9DRx-xx]]~~ - This was a mistake, Supermicro is a total fraud.  All other misrepresentations and failures aside, the physical build quality on their "server" boards is lower than on any home-grade crap I've ever used.  For example, wafer-thin VGA ports snap and die when cats step on cables.
 
-Controllers will be moving to [[Proliant BL460c Gen6|Servers: HP Proliant BL460c Gen6]] blades.
-
 #### Undercloud Server Design
-Currently all [[Proliant DL380p Gen8's|Servers: HP Proliant DL380p Gen8]]
+[[Proliant DL380p Gen8's|Servers: HP Proliant DL380p Gen8]]
 
 The first solution ([[HP Elitedesk 800 G3|Servers: HP Elitedesk 800 G3]]) was insufficient - I started getting corruption, most likely due to memory, but possibly disk.
 
@@ -59,9 +61,9 @@ A Proliant server solves all problems and more, at the cost of noise.
 
 
 ## Storage
-Only HP drives will be attached to the Proliants' i420 controllers, in the interest of quietude.  These will be kept to a minimum, in the interest of power.
+Only HP drives will be attached to the Proliants' i410/i420 controllers, in the interest of quietude.  These will be kept to a minimum, in the interest of power.
 
-EDIT - The Seagate 3TB ST3000NM0023 seems to be noise-neutral in the Proliants, WRT fans.  Similar 6TB drives available, will test.
+EDIT - The Seagate 3TB ST3000NM0023 and 6TB STXXXXXXXX seems to be noise-neutral in the Proliants, WRT fans.
 
-Each server has a SAS controller on the PCI-E riser, a [[(private) perc H310|https://github.com/feralcoder/workstation/wiki/LSI-SAS-Controller-Specs]] [[(private) crossflashed|https://github.com/feralcoder/workstation/wiki/Perc-Crossflash]] into HBA mode.<br>
+Each dl380p server has a SAS controller on the PCI-E riser, a [[(private) perc H310|https://github.com/feralcoder/workstation/wiki/LSI-SAS-Controller-Specs]] [[(private) crossflashed|https://github.com/feralcoder/workstation/wiki/Perc-Crossflash]] into HBA mode.<br>
 [[Servers: External Storage Chassis]]<br>
