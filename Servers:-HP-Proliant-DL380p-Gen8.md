@@ -11,7 +11,8 @@
 [[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
 
 #### Related
-[[Servers: HP BLC7000 Blade Enclosure]]
+[[Servers: HP BLC7000 Blade Enclosure]]<br>
+[[Servers: HP Proliant BL460c Gen6]]
 
 #### Management
 [[(private) Server Management|https://github.com/feralcoder/workstation/wiki/Server-Management]]<br>
