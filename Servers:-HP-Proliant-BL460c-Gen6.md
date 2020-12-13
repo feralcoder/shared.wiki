@@ -15,9 +15,7 @@
 [[Servers: HP Proliant DL380p Gen8]]<br>
 
 
-<red>
 # FROM DL380p PAGE
-</red>
 
 #### Management
 [[(private) Server Management|https://github.com/feralcoder/workstation/wiki/Server-Management]]<br>
