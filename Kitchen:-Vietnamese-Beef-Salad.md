@@ -25,3 +25,6 @@ Jalapeno, chopped<br>
 ## Beef
 It's important to serve this beef as raw as possible, so choose a quality tender cut with little fat, or fine marbling.<br>
 Sear the outside, cooking inside raw to rare.<br>
+
+## Serve
+You might combine greens (or cabbage), carrots, and cucumbers.  Leave the remaining plants as condiments for people to throw onto their salad to suit their tastes.  Put thinly sliced beef on top of the plants, sprinkle peanuts on top, and pour on the dressing.
