@@ -9,6 +9,11 @@ When I get meat home, I open it right up and throw it into a simple "cleaning" s
 When I'm ready to turn it into jerky, I mix the cleaning solution in with the rest of the sauce recipe.<br>
 I slice up the meat, baste in sauce, and dry.<br>
 
+## Cuts
+Tri-Tip is super flavorful and retains pliability.<br>
+Eye of round can dry faster, and also becomes brittle.<br>
+
+Use a sauce with a little sugar or oil on the eye of round to preserve some pliability.<br>
 
 ## Recipes
 
@@ -42,3 +47,13 @@ I slice up the meat, baste in sauce, and dry.<br>
 
 ##### Notes
 This may have too much garlic and onion powders, and I think needs more salt.
+
+### Rock the Chaka
+##### Meat Cleaner
+- 1/8 cup White Wine Vinegar
+- 1/8 cup Soy Sauce
+- 1 tsp Prague #1
+
+##### Remaining Sauce
+- 1 cup Chaka's Mmmmmm Sauce
+- 2 tsp Liquid Smoke
