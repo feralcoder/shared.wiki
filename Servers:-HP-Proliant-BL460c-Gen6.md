@@ -15,6 +15,38 @@
 [[Servers: HP Proliant DL380p Gen8]]<br>
 
 
+
+
+
+
+
+#### Private
+[[(private) Top Level Wiki|https://github.com/feralcoder/workstation/wiki]]<br>
+[[(private) Feralcoder IT|https://github.com/feralcoder/workstation/wiki/feralcoder-IT]]<br>
+[[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
+
+#### Related
+[[Servers: HP Proliant BL460c Gen6]]<br>
+[[Servers: HP Proliant DL380p Gen8]]<br>
+
+#### Enclosure Management
+[[(private) BLC7000 Management|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-BLC7000-Management]]<br>
+[[Servers: HP BLC7000 Firmware and Utilities]]<br>
+
+#### Blade Management
+[[(private) Server Management|https://github.com/feralcoder/workstation/wiki/Server-Management]]<br>
+[[(private) BL460c Gen6 Management|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-bl460c-Gen6-Management]]<br>
+[[(private) Server Management: Server Details|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-Server-Details]]<br>
+
+
+
+
+
+
+
+
+
+
 # FROM DL380p PAGE
 
 #### Management
