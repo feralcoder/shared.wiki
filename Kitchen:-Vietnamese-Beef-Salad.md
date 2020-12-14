@@ -24,6 +24,7 @@ Jalapeno, chopped<br>
 
 ## Beef
 It's important to serve this beef as raw as possible, so choose a quality tender cut with little fat, or fine marbling.<br>
+Flat iron or sirloin are perfect.<br>
 Sear the outside, cooking inside raw to rare.<br>
 
 ## Serve
