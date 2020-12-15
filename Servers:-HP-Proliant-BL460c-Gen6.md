@@ -71,11 +71,10 @@ These mezzanine card options are VC-enabled:
 A VC-enabled network module is required on each VC NIC to use this feature.<br>
 
 ## The Bads
-#### Noise
-The enclosure might be louder than the DL380p's.<br>
-Limited to 2 SAS drives without expansion blade.<br>
-Lower performance per-watt than G8 servers.<br>
-Ilo 2<br>
+- The enclosure might be louder than the DL380p's.<br>
+- Limited to 2 SAS drives without expansion blade.<br>
+- Lower performance per-watt than G8 servers.<br>
+- Ilo 2<br>
 
 
 ## Memory
