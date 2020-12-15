@@ -5,7 +5,7 @@ One level up: [[Infrastructure as a Service]]
 [[Servers: Ivy Bridge]]
 
 # Where Used
-[[IAAS: Openstack Servers]]<br>
+[[IAAS: Openstack Servers]] (controller nodes)<br>
 [[Servers: HP Proliant BL460c Gen6]]<br>
 
 # WHY Westmere
