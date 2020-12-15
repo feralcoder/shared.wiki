@@ -26,6 +26,8 @@
 #### Blade Management
 [[(private) Server Management|https://github.com/feralcoder/workstation/wiki/Server-Management]]<br>
 [[(private) BL460c Gen6 Management|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-bl460c-Gen6-Management]]<br>
+[[Servers: HP Proliant BL460c Gen6 Firmware and Utilities]]<br>
+
 [[(private) Server Management: Server Details|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-Server-Details]]<br>
 
 
@@ -42,7 +44,6 @@
 #### Management
 [[(private) Server Management|https://github.com/feralcoder/workstation/wiki/Server-Management]]<br>
 [[(private) Server Management: dl380p Gen8 Management|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-dl380p-Gen8-Management]]<br>
-[[Servers: HP Proliant DL380p Gen8 Firmware and Utilities]]<br>
 [[(private) Server Management: Server Details|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-Server-Details]]<br>
 
 
