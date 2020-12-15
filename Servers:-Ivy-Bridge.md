@@ -1,6 +1,9 @@
 Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 One level up: [[Infrastructure as a Service]]
 
+#### Related
+[[Servers: Nehalem Westmere EP]]
+
 # Where Used
 [[IAAS: Openstack Servers]]<br>
 [[Servers: HP Proliant DL380p Gen8]]<br>
