@@ -47,9 +47,10 @@ Based on Intel [[Nehalem Westmere-EP|Servers: Nehalem Westmere-EP]] architecture
 This server (the BL460c g6) has:
 - 2 LGA-1366 sockets supporting any Xeon 5500/5600-series CPU (E5xxx, L5xxx X5xxx)
 - 12 DDR3 slots supporting up to 192GB RDIMM RAM
-- NC532i Embedded Dual 10Gb Flex-10 Virtual Connect Adapter (2 of 8 Virtual NICs may be FCoE or iSCSI)
+- NC532i Embedded Dual 10Gb Flex-10 Virtual Connect Adapter
+    - Virtual Connect: 2 physical NICs may become 8 virtual NICs
+    - 2 of the VC NICs may be FCoE or iSCSI
 - 2 Mezzanine Slots
-- 2x 10Gb Virtual Connect ports onboard
 - ILO 2 management
 - Smart Array P410i
 - Internal USB + SD Card slot
@@ -67,6 +68,7 @@ These mezzanine card options are VC-enabled:
 - NC551m Dual Port FlexFabric 10Gb Converged Network Adapter (1/4 of VC NICs may be storage adapters (FCoE or iSCSI))
 - NC553m 10Gb 2-port FlexFabric Adapter (1/4 of VC NICs may be storage adapters (FCoE or iSCSI))
 
+A VC-enabled network module is required on each VC NIC to use this feature.<br>
 
 ## The Bads
 #### Noise
