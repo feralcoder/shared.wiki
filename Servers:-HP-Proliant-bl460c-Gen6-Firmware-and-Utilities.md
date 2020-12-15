@@ -9,7 +9,7 @@
 [[(private) Top Level Wiki|https://github.com/feralcoder/workstation/wiki]]<br>
 [[(private) Feralcoder IT|https://github.com/feralcoder/workstation/wiki/feralcoder-IT]]<br>
 [[(private) Server Management|https://github.com/feralcoder/workstation/wiki/Server-Management]]<br>
-[[(private) Server Management: dl380p Gen8 Management|https://github.com/feralcoder/workstation/wiki/Server-Management:-dl380p-Gen8-Management]]<br>
+[[(private) Server Management: bl460c Gen6 Management|https://github.com/feralcoder/workstation/wiki/Server-Management:-bl460c-Gen6-Management]]<br>
 
 #### Related
 [[Servers: HP BLC7000 Firmware and Utilities]]<br>
