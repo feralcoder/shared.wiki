@@ -20,9 +20,9 @@
 
 
 
-#### Enclosure Management
+#### Enclosure
+[[Servers: HP BLC7000 Blade Enclosure]]<br>
 [[(private) BLC7000 Management|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-BLC7000-Management]]<br>
-[[Servers: HP BLC7000 Firmware and Utilities]]<br>
 
 #### Blade Management
 [[(private) Server Management|https://github.com/feralcoder/workstation/wiki/Server-Management]]<br>
