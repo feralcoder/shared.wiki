@@ -5,7 +5,7 @@ One level up: [[Infrastructure as a Service]]
 [[Servers: Nehalem Westmere EP]]
 
 # Where Used
-[[IAAS: Openstack Servers]]<br>
+[[IAAS: Openstack Servers]] (compute, ceph nodes)<br>
 [[Servers: HP Proliant DL380p Gen8]]<br>
 ~~[[Servers: Supermicro X9DRx-xx]]~~ (hack boxes, not approved for infrastructure)<br>
 
