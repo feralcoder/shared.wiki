@@ -14,12 +14,6 @@
 [[Servers: HP BLC7000 Blade Enclosure]]<br>
 [[Servers: HP Proliant DL380p Gen8]]<br>
 
-
-
-
-
-
-
 #### Enclosure Management
 [[(private) BLC7000 Management|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-BLC7000-Management]]<br>
 
@@ -38,72 +32,48 @@
 
 
 
-
-# FROM DL380p PAGE
-
-#### Management
-[[(private) Server Management|https://github.com/feralcoder/workstation/wiki/Server-Management]]<br>
-[[(private) Server Management: dl380p Gen8 Management|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-dl380p-Gen8-Management]]<br>
-[[(private) Server Management: Server Details|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-Server-Details]]<br>
-
-
-
-
 ## Background
-I avoided enterprise servers at home, because they're loud AF.
-
-#### But
-Here we are.
-
+These are far less powerful per-watt than the [[Proliant DL380p Gen8's|Servers: HP Proliant DL380p Gen8]], but they get the job done (as controller nodes) in a much more compact way with a lot less management headache.  They also accept 40W CPU's, 20W lower than the DL380p's.
 
 
 ## Where Used
-[[IAAS: Openstack Servers]]<br>
-[[Servers: External Storage Chassis]] - Gutted and hacked, use for drive cages and backplanes?<br>
+[[IAAS: Openstack Servers]] (controller nodes)<br>
 
 ## The Goods
 Product Overview: https://support.hpe.com/hpesc/public/docDisplay?docId=emr_na-c03235277<br>
 
-Based on Intel [[Ivy Bridge|Servers: Ivy Bridge]] architecture.
+Based on Intel [[Nehalem Westmere-EP|Servers: Nehalem Westmere-EP]] architecture.
 
-This server (the DL380p g8) has:
-- 2 LGA-2011 sockets supporting any E5-26XXv2 CPU
-- 24 DDR3 slots supporting up to 3TB LRDIMM RAM
-- 2 PCI risers each supporting (2x8 + 1x16) PCI-E
-- 4x GB Ethernet OR 2x 10GB Ethernet
-- ILO 4 management
+This server (the BL460c g6) has:
+- 2 LGA-1366 sockets supporting any Xeon 5500/5600-series CPU (E5xxx, L5xxx X5xxx)
+- 12 DDR3 slots supporting up to 192GB RDIMM RAM
+- NC532i Embedded Dual 10Gb Flex-10 Virtual Connect Adapter (2 of 8 Virtual NICs may be FCoE or iSCSI)
+- 2 Mezzanine Slots
+- 2x 10Gb Virtual Connect ports onboard
+- ILO 2 management
+- Smart Array P410i
+- Internal USB + SD Card slot
+- Intel 5500 Chipset
+https://h20195.www2.hpe.com/V2/GetPDF.aspx/c04282677.pdf
+See: https://support.hpe.com/hpesc/public/docDisplay?docLocale=en_US&docId=c01725614
 
+#### Virtual Connect
+Virtual Connect enables a VC port connected to a VC module to virtualize 4 NICs from the 1.<br>
+In addition to the 2 onboard VC ports, up to 4 more VC ports may be added, giving each blade up to 24 (24!) ports.<br>
+These mezzanine card options are VC-enabled:
+- NC532m Dual Port 10 GbE Adapter
+- NC542m Dual Port Flex-10 10GbE Multifunction Adapter
+- NC550m 10GbE 2-port PCIe x8 Flex-10
+- NC551m Dual Port FlexFabric 10Gb Converged Network Adapter (1/4 of VC NICs may be storage adapters (FCoE or iSCSI))
+- NC553m 10Gb 2-port FlexFabric Adapter (1/4 of VC NICs may be storage adapters (FCoE or iSCSI))
 
 
 ## The Bads
 #### Noise
-Yes they're loud, potentially AF.  But they're also quiet, as far as datacenter servers go.  Still not quiet enough.
-
-The front drive bays, by default, require HP SAS drives - small and expensive.  If we use cheaper options, the fans go to max and scream.  We can add external array storage via HBA-mode perc H310 cards.  This is tested, and required for any large storage expansion.
-
-#### Assisted Cooling Required
-We already have:
-- sealed cabinets (to develop pressure and vacuum)
-- front fans and filters on the cabinets
-- rear exhaust barrel fan on cabinet exhaust vent
-- 90F cabinet temp trigger to max exhaust pressure and alarm
-
-These make a big difference, but not enough.  More options I'm exploring include:
-- sealing air flow around servers within cabinet (required)
-- sound-deadening screens
-
-If I have to quiet these servers more, I can run them open-case with my modified narrow-ILM CPU coolers.  I should then be able to remove the stock hot-swap fans which can make so much noise.  Add a fiberglass air shroud for fun, learning, and efficiency.
-
-
-
-## Network
-FlexLOM options:<br>
-- 366FLR: 1 Gbit x4<br>Intel i350-T4v2<br>
-- 331FLR: 1 Gbit x4<br>Broadcom BCM5719<br>
-- 533FLR-T: 10 Gbit x2<br>FlexFabric, QLogic 57810S<br>
-   Broadcom Limited NetXtreme II BCM57810
-- 561FLR-T: 10 Gbit x2<br>HP Ethernet, Intel X540<br>
-
+The enclosure might be louder than the DL380p's.<br>
+Limited to 2 SAS drives without expansion blade.<br>
+Lower performance per-watt than G8 servers.<br>
+Ilo 2<br>
 
 
 ## Memory
@@ -118,9 +88,3 @@ Sharp demand surge for the cheapest options.
 - 128GB: $370
 - 64GB: $110
 - 32GB: $45
-
-2020 24-Stick MaxOut Cost:
-- 3TB: $8880
-- 1.5TB: $2640
-- .75TB: $1080
-
