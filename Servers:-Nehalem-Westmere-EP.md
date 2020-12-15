@@ -1,6 +1,9 @@
 Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 One level up: [[Infrastructure as a Service]]
 
+#### Related
+[[Servers: Ivy Bridge]]
+
 # Where Used
 [[IAAS: Openstack Servers]]<br>
 [[Servers: HP Proliant BL460c Gen6]]<br>
@@ -8,6 +11,7 @@ One level up: [[Infrastructure as a Service]]
 # WHY Westmere
 https://en.wikipedia.org/wiki/Westmere_(microarchitecture)
 - Nehalem (and Westmere) allow much lower TDP CPU's than Sandy Bridge and Ivy Bridge (40W vs 60W).
+- Die shrink of Nehalem, which reintroduced hyperthreading.
 
 # CPU OPTIONS
 I'm using only sub-60W CPU's in my own builds to drive down noise and power...<br>
@@ -21,4 +25,3 @@ L5640 6c 60w xxx 4841 (1155)<br>
 DUAL L5630 4c 40w xxx 6450 (964)<br>
 DUAL L5640 6c 60w xxx 8586 (1206)<br>
 </pre>
-[[Servers: Sandy Bridge to Ivy Bridge Options]]
