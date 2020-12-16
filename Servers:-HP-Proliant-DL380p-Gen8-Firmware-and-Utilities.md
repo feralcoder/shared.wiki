@@ -31,6 +31,8 @@ https://support.hpe.com/hpesc/public/km/product/5194969/HPE-ProLiant-DL380p-Gen8
 # Do It To It
 
 ## All-In-One: Service Pack for Proliant (SPP)
+[[Server Management: SPP Versions]]<br>
+
 Use Service Pack for ProLiant (SPP) Version 2017.04.0 to update all firmware at once.<br>
 This software requires an active license...  Somebody somewhere has an active license right now...<br>
 https://www.brainattic.org/download/hpe-spp/Gen8.1/<br>
