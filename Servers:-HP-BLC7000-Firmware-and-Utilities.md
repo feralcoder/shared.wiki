@@ -114,7 +114,13 @@ See firmware update section below to update these:
 
 ## Smart Update Manager
 HPE Smart Update Manager can be found in the [[(private) HPE Service Pack for ProLiant (SPP)|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-SPP-Versions]].<br>
-This utility can be used to deploy all other enclosure module firmwares.<br>
+This utility can be used to remotely deploy all other enclosure module firmwares.<br>
+
+## Virtual Connect Support Utility
+This tool can be used to remotely upgrade firmware for VC modules.<br>
+Latest Version: 1.15.0 (2019-12-17)<br>
+Support Utility v1.15.0: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_fda9781b5df64f20aa0feb7324#tab3<br>
+Support Utility User Guide v1.15.0: https://support.hpe.com/hpesc/public/docDisplay?docLocale=en_US&docId=a00094030en_us<br>
 
 # Firmware
 ## Onboard Administrator
@@ -125,30 +131,29 @@ SHA-256: 962545f29b31431670f2053f2f9ca00ccacf3f483e41401bc00d18b372867aa4<br>
 User Guide: https://support.hpe.com/hpesc/public/docDisplay?docLocale=en_US&docId=c00705292<br>
 CLI User Guide: https://support.hpe.com/hpesc/public/docDisplay?docId=a00069672en_us<br>
 
-#### Firmware Installation
+### Firmware Installation
 Installation can be done in one of three ways:
 - As a standalone component that can be used to script the deployment of the Onboard Administrator firmware
 - Via the HPE Smart Update Manager found on [[(private) HPE Service Pack for ProLiant (SPP)|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-SPP-Versions]]
 - Firmware extracted from the component can be deployed using the web-based user interface for the Onboard Administrator
 
-To install via the standalone component:
+#### To install via the standalone component:
 This SCEXE component is a self-extracting executable. The SCEXE file unpacks itself, flashes the firmware on the HPE BladeSystem c-Class Onboard Administrator, and cleans up.
 
-The general command line syntax for this smart component is
+Download the SCEXE file to a server which is on the same network as the Onboard Administrator to be updated.<br>
+
+Run the following command:
 <pre>
 sh cpxxxxxx.scexe -target <netAddress> -user <username> -passwd <password> [-s[ilent]] [-f[orce]] [-logdir <path>]
 
--target <netAddress>          The netAddress parameter is the IP address or DNS name of the OA to target. This should be the Active OA if two OA’s are in an enclosure. There is a space between the -target and the netAddress parameter.
--user <username>              The username is the userid to use when attempting to login to the OA. There is a space between the -user and the username parameter.
--passwd <password>           The password is the password for the userid to login to the OA. There is a space between the -passwd and the password parameter.
--s[ilent]                               The silent option will silently install the firmware, if needed.
--f[orce]                               The force option will cause the OA Flash utility to either downgrade the existing firmware or reinstall the same version of firmware on the target OA.
--logdir <path>                     This optional parameter is used to redirect the output from the OA flash utility to a different directory than the default location of /var/hp/log/<netAddress>. The redirected location is <path>/hp/log/<netAddress>.
-To flash the firmware:
+    -target <netAddress>          The netAddress parameter is the IP address or DNS name of the OA to target. This should be the Active OA if two OA’s are in an enclosure. There is a space between the -target and the netAddress parameter.
+    -user <username>              The username is the userid to use when attempting to login to the OA. There is a space between the -user and the username parameter.
+    -passwd <password>           The password is the password for the userid to login to the OA. There is a space between the -passwd and the password parameter.
+    -s[ilent]                               The silent option will silently install the firmware, if needed.
+    -f[orce]                               The force option will cause the OA Flash utility to either downgrade the existing firmware or reinstall the same version of firmware on the target OA.
+    -logdir <path>                     This optional parameter is used to redirect the output from the OA flash utility to a different directory than the default location of /var/hp/log/<netAddress>. The redirected location is <path>/hp/log/<netAddress>.
 </pre>
 
-Download the SCEXE file to a server which is on the same network as the Onboard Administrator to be updated.<br>
-Run the above deployment command.<br>
 The return codes are:
 - 0 Success
 - 1 Reserved
@@ -202,8 +207,8 @@ Support Utility v1.9.1: https://support.hpe.com/hpesc/public/docDisplay?docId=c0
 
 ### Firmware Installation
 Installation can be done in one of two ways:
-- In conjunction with the Smart Update Manager found on the SPP, the component can be used to deploy the firmware to the HPE BladeSystem c-Class Virtual Connect module.
-- Firmware extracted from the component can be deployed using the Virtual Connect Support Utility for the HPE BladeSystem c-Class Virtual Connect modules.
+- Via the HPE Smart Update Manager found on [[(private) HPE Service Pack for ProLiant (SPP)|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-SPP-Versions]]
+- Via the Virtual Connect Support Utility for Virtual Connect modules.
 
 #### Smart Update Manager and SPP:
 - Extract the contents of the SPP ISO, locate the directory, /usb, and run the hpusbkey.exe file.
