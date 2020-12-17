@@ -16,7 +16,7 @@
 [[Servers: HP Proliant DL380p Gen8 Firmware and Utilities]]<br>
 
 # Server Update Status
-[[(private) Server Management: dl380p G8 System Update Status|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-dl380p-G8-System-Update-Status]]
+[[(private) Server Management: BLC7000 System Update Status|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-BLC7000-System-Update-Status]]
 
 # Upstream Resources
 
