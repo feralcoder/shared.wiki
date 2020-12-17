@@ -33,6 +33,19 @@ Latest Version: 1.15.0 (2019-12-17)<br>
 Support Utility v1.15.0: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_fda9781b5df64f20aa0feb7324#tab3<br>
 Support Utility User Guide v1.15.0: https://support.hpe.com/hpesc/public/docDisplay?docLocale=en_US&docId=a00094030en_us<br>
 
+## HP System Insight Manager
+This tool can be used to remotely upgrade firmware on Cisco network modules.<br>
+Latest Version: 7.6<br>
+User Guide: https://support.hpe.com/hpesc/public/docDisplay?docId=c05330372<br>
+
+For linux, v7.6: https://myenterpriselicense.hpe.com/cwp-ui/download/swd/product/details/HPSIM-Linux-7.x<br>
+SHA-256: b7e742855d68d63eb2d8b4ee08f41719fc5015b16bf717afa04746ada87897c7<br>
+Installation and Configuration Guide: https://support.hpe.com/hpesc/public/docDisplay?docId=c05330369<br>
+
+For windows, v7.6: https://myenterpriselicense.hpe.com/cwp-ui/download/swd/product/details/HPSIM-Win-7.x<br>
+SHA-256: 1a89aa1dbb7fea02806dfff83ca3843fe0cd2e45dbf0ffeec8fdd5773e566b27<br>
+Installation and Configuration Guide: https://support.hpe.com/hpesc/public/docDisplay?docId=c05330370<br>
+
 # Firmware
 ## Onboard Administrator
 Current Version: 4.96 (2020-10-05)<br>
@@ -122,7 +135,13 @@ Installation can be done in one of two ways:
 
 ## Cisco Catalyst 3020 Gigabit Switch Module
 Cisco Catalyst 3020 HP BladeSystem Integrated Manager for Linux<br>
+Latest Version: 3.3 (2008-05-19)<br>
+Filename: BSIM-LINUX-3.3.tar<br>
+SHA-256: d4590826d13aa238f21172a973c50e7d50df442520afc406c118dce700284fa3<br>
 https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_5c563ac395d4447096b578494e#tab-history<br>
+BSIM will not work if HP System Insight Manager 5.1 is not installed.<br>
+
+
 Cisco Catalyst 3020 Firmware Upgrade v15.02.SE11 (ONLY WINDOWS!!)<br>
 https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_39438d879f584f4dbebaeb8a4b<br>
 Cisco Catalyst 3020 Management Utilities for Linux v12.2(25)SEF1 (2006-08-21)<br>
