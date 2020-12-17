@@ -94,33 +94,18 @@ The return codes are:
 - 7 General failure
 
 #### To install via Smart Update Manager:
-Obtain the latest version of the SPP.
-Place the SPP on a USB key using the HPE USB Key Utility.
-Place this component in the directory, /packages on the USB key.
-Place the USB key in a system which is on the same network as the Onboard Administrator to be updated.
-Launch hpsum from /packages.
-Follow the GUI to install the firmware on the Onboard Adminstrator.
-Installation Notes for using the firmware extracted from the component
+- Obtain the latest version of the SPP.
+- Place the SPP on a USB key using the HPE USB Key Utility.
+- Place this component in the directory, /packages on the USB key.
+- Place the USB key in a system which is on the same network as the Onboard Administrator to be updated.
+- Launch hpsum from /packages.
+- Follow the GUI to install the firmware on the Onboard Adminstrator.
 
-Extract the firmware binary out of the component.
-Place the firmware image file onto a system on the same network as the HPE BladeSystem c-Class Onboard Administrator.
-Log in to the Onboard Administrator's web-based user interface as an administrator. Firmware Update is available under the Active Onboard Administrator category. You may select the firmware image by entering a path to the file in the "Local File" field or by clicking on the "Browse" button to locate the firmware image on the local machine, a mapped drive, or a network share.
-Click "Upload" to begin the firmware update process.
-The user guide for the Onboard Administrator is located here.
-The user guide for the Onboard Administrator command line interface is located here.
-
-
-
-
-
-
-
-
-
-Firmware Installation
-<pre>
-sh cpxxxxxx.scexe -target <netAddress> -user <username> -passwd <password> [-s[ilent]] [-f[orce]] [-logdir <path>]
-</pre>
+#### To install via Onboard Administrator web GUI:
+- Extract the firmware binary out of the component.
+- Place the firmware image file onto a system on the same network as the HPE BladeSystem c-Class Onboard Administrator.
+- Firmware Update is available under the Web GUI's Active Onboard Administrator category.
+- Select and upload the firmware image by entering a path to the file, which may be on the local machine, a mapped drive, or a network share.
 
 
 
@@ -132,7 +117,6 @@ SHA-256: 4a15e0a68515fcdc5ddca53e1d627aadc4a13fe8fcb2233839dc74a95c7d3855<br>
 Setup and Installation Guide: https://support.hpe.com/hpesc/public/docDisplay?docId=a00102212en_us<br>
 User Guide: https://support.hpe.com/hpesc/public/docDisplay?docId=a00102211en_us<br>
 Firmware Upgrade Guide: https://support.hpe.com/hpesc/public/docDisplay?docId=c02885443<br>
-Support Utility v1.9.1: https://support.hpe.com/hpesc/public/docDisplay?docId=c03926582<br>
 
 ### Firmware Installation
 Installation can be done in one of two ways:
@@ -151,11 +135,6 @@ Installation can be done in one of two ways:
 - Extract the firmware binary out of the component.
 - Place the firmware image file onto a system on the same network as the HPE BladeSystem c-Class Virtual Connect module.
 - Start the Virtual Connect Support Utility and deploy the firmware.
-
-
-
-
-
 
 
 
