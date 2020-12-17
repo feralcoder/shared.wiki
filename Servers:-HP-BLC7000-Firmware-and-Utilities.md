@@ -124,6 +124,6 @@ Installation can be done in one of two ways:
 Cisco Catalyst 3020 HP BladeSystem Integrated Manager for Linux<br>
 https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_5c563ac395d4447096b578494e#tab-history<br>
 Cisco Catalyst 3020 Firmware Upgrade v15.02.SE11 (ONLY WINDOWS!!)<br>
-https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_39438d879f584f4dbebaeb8a4b
+https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_39438d879f584f4dbebaeb8a4b<br>
 Cisco Catalyst 3020 Management Utilities for Linux v12.2(25)SEF1 (2006-08-21)<br>
 https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_fc5bd85dd27f45508a3e4460ab#tab-history<br>
