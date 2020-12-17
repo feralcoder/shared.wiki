@@ -76,11 +76,11 @@ Run the following command:
 sh cpxxxxxx.scexe -target <netAddress> -user <username> -passwd <password> [-s[ilent]] [-f[orce]] [-logdir <path>]
 
     -target <netAddress>        The netAddress parameter is the IP address or DNS name of the OA to target. This should be the Active OA if two OA’s are in an enclosure. There is a space between the -target and the netAddress parameter.
-    -user <username>            The username is the userid to use when attempting to login to the OA. There is a space between the -user and the username parameter.
-    -passwd <password>          The password is the password for the userid to login to the OA. There is a space between the -passwd and the password parameter.
-    -s[ilent]                   The silent option will silently install the firmware, if needed.
-    -f[orce]                    The force option will cause the OA Flash utility to either downgrade the existing firmware or reinstall the same version of firmware on the target OA.
-    -logdir <path>              This optional parameter is used to redirect the output from the OA flash utility to a different directory than the default location of /var/hp/log/<netAddress>. The redirected location is <path>/hp/log/<netAddress>.
+    -user <username>          The username is the userid to use when attempting to login to the OA. There is a space between the -user and the username parameter.
+    -passwd <password>        The password is the password for the userid to login to the OA. There is a space between the -passwd and the password parameter.
+    -s[ilent]              The silent option will silently install the firmware, if needed.
+    -f[orce]               The force option will cause the OA Flash utility to either downgrade the existing firmware or reinstall the same version of firmware on the target OA.
+    -logdir <path>         This optional parameter is used to redirect the output from the OA flash utility to a different directory than the default location of /var/hp/log/<netAddress>. The redirected location is <path>/hp/log/<netAddress>.
 </pre>
 
 The return codes are:
