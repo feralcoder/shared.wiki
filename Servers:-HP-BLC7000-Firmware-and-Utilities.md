@@ -15,29 +15,11 @@
 [[Servers: HP Proliant BL460c Gen6 Firmware and Utilities]]<br>
 [[Servers: HP Proliant DL380p Gen8 Firmware and Utilities]]<br>
 
-# Server Update Status
+#### Server Update Status
 [[(private) Server Management: BLC7000 System Update Status|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-BLC7000-System-Update-Status]]
 
-# Upstream Resources
 
 
-# Basics
-
-# Docs
-Setup and Installation Guide<br>
-https://support.hpe.com/hpesc/public/docDisplay?docId=c00698286
-
-Maintenance and Service Guide<br>
-https://internal.support.hpe.com/hpesc/public/docDisplay?docLocale=en_US&docId=emr_na-c03275586<br>
-
-
-## Checklist
-#### Very First
-#### Update Firmwares
-See firmware update section below to update these:
-- HP Online Administrator
-- Blade Firmwares
-- VC Firmwares
 
 # Utilities
 
@@ -138,84 +120,10 @@ Installation can be done in one of two ways:
 
 
 
-
-
-
-
-
-# ORGANIZE THIS
-
-Document List<br>
-https://support.hpe.com/hpesc/public/docDisplay?docLocale=en_US&docId=a00027697en_us<br>
-Option Parts<br>
-https://support.hpe.com/hpesc/public/docDisplay?docLocale=en_US&docId=emr_na-c01735882<br>
-Spare Parts<br>
-https://support.hpe.com/hpesc/public/docDisplay?docLocale=en_US&docId=emr_na-c00804504<br>
-
-Cisco Catalyst 3020 (WS-CBS3020-HBQ) Setup Guide<br>
-https://www.cisco.com/c/en/us/td/docs/switches/blades/3020/hardware/quick/guide/3020GSG2.html<br>
-Cisco Catalyst 3020 Installation Guide<br>
-https://www.manualslib.com/download/28096/Cisco-Ie-3000-Series.html<br>
-Cisco Catalyst 3020 Configuration Manual<br>
-https://www.manualslib.com/manual/414324/Cisco-3020-Cisco-Catalyst-Blade-Switch.html<br>
-Cisco Catalyst 3020 Command Reference<br>
-https://www.manualslib.com/manual/414334/Cisco-3020-Cisco-Catalyst-Blade-Switch.html<br>
-
+## Cisco Catalyst 3020 Gigabit Switch Module
 Cisco Catalyst 3020 HP BladeSystem Integrated Manager for Linux<br>
 https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_5c563ac395d4447096b578494e#tab-history<br>
 Cisco Catalyst 3020 Firmware Upgrade v15.02.SE11 (ONLY WINDOWS!!)<br>
 https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_39438d879f584f4dbebaeb8a4b
 Cisco Catalyst 3020 Management Utilities for Linux v12.2(25)SEF1 (2006-08-21)<br>
 https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_fc5bd85dd27f45508a3e4460ab#tab-history<br>
-
-Virtual Connect v4.85 Setup and Installation Guide<br>
-https://support.hpe.com/hpesc/public/docDisplay?docId=a00102212en_us<br>
-Virtual Connect for c-Class BladeSystem UserGuide Version 4.85<br>
-https://support.hpe.com/hpesc/public/docDisplay?docId=a00102211en_us<br>
-Virtual Connect Manager v4.85 CLI User Guide<br>
-https://support.hpe.com/hpesc/public/docDisplay?docId=a00102213en_us<br>
-Virtual Connect Firmware Upgrade Guide<br>
-https://support.hpe.com/hpesc/public/docDisplay?docId=c02885443<br>
-
-Virtual Connect Support Utility v1.9.1<br>
-https://support.hpe.com/hpesc/public/docDisplay?docId=c03926582<br>
-
-Virtual Connect Multi-Enclosure Stacking Guide<br>
-https://support.hpe.com/hpesc/public/docDisplay?docId=c02102153<br>
-
-Virtual Connect Flex-10 Migration Guide<br>
-https://support.hpe.com/hpesc/public/docDisplay?docId=a00094341en_us<br>
-Virtual Connect Gigabit Migration Guide<br>
-https://support.hpe.com/hpesc/public/docDisplay?docId=c03885329<br>
-
-#### Cookbooks
-Virtual Connect 1Gb Ethernet Cookbook<br>
-https://support.hpe.com/hpesc/public/docDisplay?docId=c01990371<br>
-HP Virtual Connect FlexFabric Cookbook<br>
-https://support.hpe.com/hpesc/public/docDisplay?docId=c02616817<br>
-Virtual Connect FCoE Cookbook<br>
-https://support.hpe.com/hpesc/public/docDisplay?docId=c03808925<br>
-Virtual Connect Fiber Channel Cookbook<br>
-https://support.hpe.com/hpesc/public/docDisplay?docId=c01702940<br>
-Virtual Connect iSCSI Cookbook<br>
-https://support.hpe.com/hpesc/public/docDisplay?docId=c02533991<br>
-
-
-
-#### OTHER COMPONENTS, NOT MINE
-
-1:10Gb BL-c Switch Application Guide<br>
-https://support.hpe.com/hpesc/public/docDisplay?docId=c01055391<br>
-1:10Gb BL-c Switch Installation Instructions<br>
-https://support.hpe.com/hpesc/public/docDisplay?docId=c01055384<br>
-
-10Gb BL-c Switch Application Guide<br>
-https://support.hpe.com/hpesc/public/docDisplay?docId=c01096673<br>
-10Gb BL-c Switch Installation Instructions<br>
-https://support.hpe.com/hpesc/public/docDisplay?docId=c01096507<br>
-
-
-
-
-
-
