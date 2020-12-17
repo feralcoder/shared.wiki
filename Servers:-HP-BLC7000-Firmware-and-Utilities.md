@@ -46,6 +46,33 @@ For windows, v7.6: https://myenterpriselicense.hpe.com/cwp-ui/download/swd/produ
 SHA-256: 1a89aa1dbb7fea02806dfff83ca3843fe0cd2e45dbf0ffeec8fdd5773e566b27<br>
 Installation and Configuration Guide: https://support.hpe.com/hpesc/public/docDisplay?docId=c05330370<br>
 
+## HP BladeSystem Integrated Manager<br>
+This utility can be used to manage Cisco network modules.<br>
+Latest Version: 3.3 (2008-05-19)<br>
+User Guide: https://support.hpe.com/hpesc/public/docDisplay?docLocale=en_US&docId=c00850029<br>
+Install HP System Insight Manager first.<br>
+
+
+For Linux:
+Filename: BSIM-LINUX-3.3.tar<br>
+SHA-256: d4590826d13aa238f21172a973c50e7d50df442520afc406c118dce700284fa3<br>
+https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_5c563ac395d4447096b578494e<br>
+
+For Windows:
+Filename: BSIM-WIN-3.3.exe<br>
+SHA-256: cffe96f3e2a779da353bccfce031144cdbcf30993f6a62d0cd08dfa2b307ea27<br>
+https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_f241da84988e48409349a5a6df<br>
+
+
+## Cisco Catalyst 3020 Management Utilities for Linux
+Latest Version: v12.2(25)SEF1 (2006-08-21)<br>
+https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_fc5bd85dd27f45508a3e4460ab#tab-history<br>
+Filename: SP33015.tgz<br>
+SHA-256: 83589e36e3fce2837956859ae1f040bd9d2776e5e7f73ed2d77a293b9dc41425<br>
+
+Extract.  Refer to README for installation instructions.
+
+
 # Firmware
 ## Onboard Administrator
 Current Version: 4.96 (2020-10-05)<br>
@@ -134,15 +161,12 @@ Installation can be done in one of two ways:
 
 
 ## Cisco Catalyst 3020 Gigabit Switch Module
-Cisco Catalyst 3020 HP BladeSystem Integrated Manager for Linux<br>
-Latest Version: 3.3 (2008-05-19)<br>
-Filename: BSIM-LINUX-3.3.tar<br>
-SHA-256: d4590826d13aa238f21172a973c50e7d50df442520afc406c118dce700284fa3<br>
-https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_5c563ac395d4447096b578494e#tab-history<br>
-BSIM will not work if HP System Insight Manager 5.1 is not installed.<br>
-
-
 Cisco Catalyst 3020 Firmware Upgrade v15.02.SE11 (ONLY WINDOWS!!)<br>
 https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_39438d879f584f4dbebaeb8a4b<br>
-Cisco Catalyst 3020 Management Utilities for Linux v12.2(25)SEF1 (2006-08-21)<br>
-https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_fc5bd85dd27f45508a3e4460ab#tab-history<br>
+Filename: cp037162.exe<br>
+SHA-256: 1bdd952b8d0429db05dc5e6949ace4d99532d2e26df75ed6d70035d5b6fa9230<br>
+
+### Firmware Installation
+- Execute self extracting archive.
+- Place the firmware image file (*.tar) on a TFTP server that is network-accessible from the switch you wish to update.
+- Use the switch's command line interface (CLI) to update the firmware.
