@@ -39,12 +39,12 @@ Mix 1 cup sugar in clarified juice.  Add to syrup.<br>
 
 
 ## Ginger Syrup
-Divide the ginger in half: bigger knobs vs miscellaneous.  Peel and slice the big knobs, about 1/8" thick.  Grate the smaller stuff into stringy mash.
-
 My ideal ratios:
 - 4 cups water
 - 4 cups sugar
 - 1 lb ginger
+
+Divide the ginger in half: bigger knobs vs miscellaneous.  Peel and slice the big knobs, about 1/8" thick.  Grate the smaller stuff into stringy mash.
 
 Heat water to dissolve sugar.<br>
 Dump the mashed ginger into hot syrup.<br>
