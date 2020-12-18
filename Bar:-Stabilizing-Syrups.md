@@ -59,3 +59,4 @@ To each cup syrup we must add (9.56 oz * .042) = .4 oz ethanol = (.4 oz * 1.58) 
 
 1c syrup + .632 oz Everclear (< 2 tbsp) should be shelf stable.
 
+Can somebody test this for me?  I'll give you some stabilized syrups, tell me if there's mold next year.
