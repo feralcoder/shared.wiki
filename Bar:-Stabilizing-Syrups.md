@@ -23,7 +23,7 @@ A solution in water can be made stable by having all "free water" preserved by a
 My orange, ginger, and grenadine syrups are based on 1:1 _volumetric_ ratios of sugar and water.
 
 Considerations:
-- The grenadine is 1:1 with pomegranate juice, plus some lemon juice.
+- The grenadine is 1:1 with pomegranate juice, plus some molasses and a tiny bit of scented water.
 - The ginger and orange peel may add moisture, along with their own oils and solubles.
 
 The orange oils themselves are preservative, as are some ginger solubles, so I'll compute the total volume as water.  Because these preservation computations are based on eliminating all "free water", this overestimates our needs and we'll err on the side of caution.
