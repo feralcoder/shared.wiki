@@ -69,7 +69,8 @@ Add orange flower water last.<br>
 Jar and refrigerate.<br>
 
 # Make Them Shelf Stable
-A 1:1 sugar-water syrup (AKA "simple") is not shelf stable.  Add some alcohol and it is.  The same principles can stabilize infused or juice syrups.<br>
+A 1:1 sugar-water syrup (AKA "simple") is not shelf stable.  Add some alcohol and it is.<br>
+The same principles can stabilize infused or juice syrups.<br>
 The simple story: Add 2 tbsp 150 proof grain alcohol per cup syrup.<br>
 
 For details and equations:<br>
