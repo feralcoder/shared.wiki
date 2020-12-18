@@ -55,15 +55,22 @@ Put remaining ginger slices into jars, pour syrup into jars, cap, and refrigerat
 
 
 # Grenadine
-Is just pomegranate juice and sugar.  Fresh juice tastes much better than, eg, Pom Wonderful (from concentrate).
-
-- 1 part pomegranate juice
-- 1 part sugar
+Can be as simple as pomegranate juice and sugar.  Fresh juice tastes much better than, eg, Pom Wonderful (from concentrate).<br>
+Optionally, some orange flower water and pomegranate molasses add a lot of dimension.
+- 1 cup pomegranate juice
+- 1 cup sugar
+- 1 tsp Orange Flower Water
+- 2 tsp Pomegranate Molasses
 
 Dissolve sugar into juice.  You may heat to accelerate this - but I don't.<br>
 You may boil off water to thicken - use a very wide pan for fastest effect.  Fast is important, the taste degrades quickly.<br>
+Add molasses after any thickening - the water will boil off easier pre-thickening.<br>
+Add orange flower water last.<br>
 Jar and refrigerate.<br>
 
 # Make Them Shelf Stable
 A 1:1 sugar-water syrup (AKA "simple") is not shelf stable.  Add some alcohol and it is.  The same principles can stabilize infused or juice syrups.<br>
+The simple story: Add 2 tbsp 150 proof grain alcohol per cup syrup.<br>
+
+For details and equations:<br>
 [[Bar: Stabilizing Syrups]]<br>
