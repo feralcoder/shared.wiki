@@ -60,3 +60,11 @@ To each cup syrup we must add (9.56 oz * .042) = .4 oz ethanol = (.4 oz * 1.58) 
 1c syrup + .632 oz Everclear (< 2 tbsp) should be shelf stable.
 
 Can somebody test this for me?  I'll give you some stabilized syrups, tell me if there's mold next year.
+
+## Gotcha!
+All this reasoning breaks down with exposed solids.  As with pickling and brining, this reasoning only works as long as everything is under the solution.  The solids which float and are exposed to air change the equation.  Ginger tends to sink.  Orange peels tend to float.
+
+It's my opinion that the orange peels, boiled in sugar and containing their own oils, will last for a while.<br>
+It's also my opinion, based on my experience fermenting alcohol and fermenting in salt water, that any invisible mold growth is harmless.<br>
+
+YMMV.
