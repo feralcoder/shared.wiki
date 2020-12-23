@@ -29,3 +29,5 @@ I believe this can be done with my current hardware, once the OS cluster is oper
 ## [[Servers: Cooling]]
 I've been forced to use enterprise servers ([[Servers: HP Proliant DL380p Gen8]]).<br>
 I need to really work to move heat out of that system, because those 2u fans are screamers.
+
+## [[Sabertooth X79 BIOS Update]]
