@@ -6,6 +6,7 @@
 
 ## Sabertooth X79 Manual, BIOS
 https://dlcdnets.asus.com/pub/ASUS/mb/LGA2011/SABERTOOTH-X79/E8040_SABERTOOTH_X79_V3_WEB.pdf<br>
+
 https://www.asus.com/ca-en/Motherboards/P9X79_PRO/HelpDesk_BIOS/<br>
 Advised to not use BETA BIOS unless you need 16GB DIMM support.
 
