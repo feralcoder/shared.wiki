@@ -57,3 +57,5 @@ This may have too much garlic and onion powders, and I think needs more salt.
 ##### Remaining Sauce
 - 1 cup Chaka's Mmmmmm Sauce
 - 2 tsp Liquid Smoke
+- 1 tbsp White or Red Wine
+- 2 tbsp Pomegranate Juice
