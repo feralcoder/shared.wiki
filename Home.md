@@ -1,8 +1,5 @@
 Oh, wow.  A wiki.
 
-## [[BLACK LIVES MATTER]]
-Collection of resources for my racism-smashing friends.
-
 ## [[The Shop|Shop]]
 [[Car Work]]<br>
 [[Wood Shop]] (under construction)<br>
