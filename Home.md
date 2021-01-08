@@ -13,7 +13,7 @@ Oh, wow.  A wiki.
 [[Cooling|Servers: Cooling]]<br>
 
 ## [[Miscellaneous Projects]]
-[[Dry Aging Beef]]<br>
+[[Dry Ageing Beef]]<br>
 [[Supplement Audit]]<br>
 [[Kitchen and Bar]]<br>
 
