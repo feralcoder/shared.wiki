@@ -3,6 +3,6 @@
 
 ## Miscellaneous Projects
 [[Kitchen and Bar]]<br>
-[[Dry Aging Beef]]<br>
+[[Dry Ageing Beef]]<br>
 [[Supplement Audit]]<br>
 
