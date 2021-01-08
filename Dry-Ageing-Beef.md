@@ -16,6 +16,14 @@ Other setup details:
 - Each cut is lifted on a rack for airflow, over salt to keep drippings from getting funky.
 - I'm using one biscuit fan.  I'm afraid I may have _too much_ airflow, my first 2 cuts are getting pretty light...
 
+## Environmental Numbers
+
+#### Humidity
+Every time I check, humidity is between 40% and 43%.
+
+#### Temperature
+Temperature is holding between 35F and 40F.
+
 ## My Meat
 I currently have 3 cuts ageing:
 
@@ -44,10 +52,3 @@ Here's the Stewart's loin after 1 day:
 
 
 
-## Environmental Numbers
-
-#### Humidity
-Every time I check, humidity is between 40% and 43%.
-
-#### Temperature
-Temperature is holding between 35F and 40F.
