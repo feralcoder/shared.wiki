@@ -17,8 +17,14 @@ Other setup details:
 - I'm installing at least one fan.  I will smoke test and may add a second fan if I don't see adequate airflow all the way around the cut.
 
 ## My Meat
-I'm starting with an undersized "rack" of choice ribeye - only 2 bones.  I should have started larger, but wasn't fully committed when I bought it.<br>
+I currently have 3 ageing projects in motion.
 
-Then I did my research and filled my EBay cart with the implements, and my heart with regret.<br>
+#### 2020-12-05 2-bone Ribeye Roast (Costco Choice)
+I wasn't fully committed to this ageing experiment when I bought this, I should have gone bigger.  After 30 days this one is pretty light, I wish I'd weighed it at the beginning.
 
-Next time...
+#### 2020-12-12 NY Strip Loin (Costco Choice)
+I wish I'd weighed this at the start, because 30 days in it's _light_!  I hope I'm not overdrying it with this fan, it is moving a lot of air.
+
+
+#### 2021-01-06 NY Strip Loin (Stewart's Prime)
+I didn't weigh this at the very start, but after 2 days in the locker it's XXX kg.
