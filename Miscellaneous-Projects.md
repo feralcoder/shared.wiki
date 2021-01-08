@@ -3,6 +3,5 @@
 
 ## Miscellaneous Projects
 [[Kitchen and Bar]]<br>
-[[Dry Ageing Beef]]<br>
 [[Supplement Audit]]<br>
 
