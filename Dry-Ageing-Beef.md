@@ -1,6 +1,7 @@
 #### Up Links
 [[feralcoder Shared Top Level|Home]]<br>
-[[Miscellaneous Projects]]
+[[Miscellaneous Projects]]<br>
+[[Kitchen and Bar]]
 
 ## My Setup
 They say use a dedicated fridge to isolate smells, to control humidity fluctuation, and to limit bacterial introduction.<br>
