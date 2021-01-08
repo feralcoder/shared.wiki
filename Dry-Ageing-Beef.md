@@ -24,7 +24,8 @@ I wasn't fully committed to this ageing experiment when I bought this, I should 
 
 Here it is after 3 days in the locker:<br>
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/kitchen_bar/dryAgedBeef/2020-12-08%20dryAgingBeef%20002.jpg">
-<IMG SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/kitchen_bar/dryAgedBeef/2020-12-08%20dryAgingBeef%20002.jpg"></A>
+<IMG WIDTH='60%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/kitchen_bar/dryAgedBeef/2020-12-08%20dryAgingBeef%20002.jpg"></A>
+<BR CLEAR='RIGHT'>
 
 
 #### 2020-12-12 NY Strip Loin (Costco Choice)
@@ -32,7 +33,8 @@ I wish I'd weighed this at the start, because 30 days in it's _light_!  I hope I
 
 On the right is the loin after 3 days.  On the left is the rib roast after 10 days:<br>
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/kitchen_bar/dryAgedBeef/2020-12-15%20dryAgeBeef%20001.jpg">
-<IMG SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/kitchen_bar/dryAgedBeef/2020-12-15%20dryAgeBeef%20001.jpg"></A>
+<IMG WIDTH='60%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/kitchen_bar/dryAgedBeef/2020-12-15%20dryAgeBeef%20001.jpg"></A>
+<BR CLEAR='RIGHT'>
 
 
 #### 2021-01-06 NY Strip Loin (Stewart's Prime)
@@ -40,7 +42,8 @@ I didn't weigh this at the very start, but after 2 days in the locker it's XXX k
 
 Here's the Stewart's loin after 1 day:<br>
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/kitchen_bar/dryAgedBeef/2021-01-07%20dryAgeingBeef%20001.jpg">
-<IMG SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/kitchen_bar/dryAgedBeef/2021-01-07%20dryAgeingBeef%20001.jpg"></A>
+<IMG WIDTH='60%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/kitchen_bar/dryAgedBeef/2021-01-07%20dryAgeingBeef%20001.jpg"></A>
+<BR CLEAR='RIGHT'>
 
 
 
