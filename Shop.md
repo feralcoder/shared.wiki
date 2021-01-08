@@ -20,4 +20,4 @@ EG, cutting on legless tabletops was an upgrade from using the floor...
 
 These tables still aren't finished but they've changed everything...<br>
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/wood_shop/tables/shopTables_2020-05-09_015.JPG"><IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/wood_shop/tables/shopTables_2020-05-09_015.JPG"></A>
-<A HREF="https://fastly.feralcoder.org.global.prod.fastly.net/feralcoder/wiki_files/shop/wood_shop/tables/shopTables_2020-05-09_022.JPG"><IMG WIDTH='100%' SRC="https://fastly.feralcoder.org.global.prod.fastly.net/feralcoder/wiki_files/shop/wood_shop/tables/shopTables_2020-05-09_022.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/wood_shop/tables/shopTables_2020-05-09_022.JPG"><IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/wood_shop/tables/shopTables_2020-05-09_022.JPG"></A>
