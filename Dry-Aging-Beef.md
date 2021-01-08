@@ -28,3 +28,12 @@ I wish I'd weighed this at the start, because 30 days in it's _light_!  I hope I
 
 #### 2021-01-06 NY Strip Loin (Stewart's Prime)
 I didn't weigh this at the very start, but after 2 days in the locker it's XXX kg.
+
+
+## Environmental Numbers
+
+#### Humidity
+Every time I check, humidity is between 40% and 43%.
+
+#### Temperature
+Temperature is holding between 35F and 40F.
