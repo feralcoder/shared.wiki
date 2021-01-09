@@ -23,9 +23,9 @@ This is adequate (I hope) for controller nodes.<br>
 <pre>
 MODEL cores watts memspeed passmarkCPU passmarkThread
 
-L5630 6c 40w xxx 2836 (1031)
-L5640 6c 60w xxx 4841 (1155)
+L5630 6c 40w 1333 2836 (1031)
+L5640 6c 60w 1333 4841 (1155)
 
-DUAL L5630 4c 40w xxx 6450 (964)
-DUAL L5640 6c 60w xxx 8586 (1206)
+DUAL L5630 4c 40w 1333 6450 (964)
+DUAL L5640 6c 60w 1333 8586 (1206)
 </pre>
