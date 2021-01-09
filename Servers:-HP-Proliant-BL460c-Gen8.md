@@ -12,6 +12,7 @@
 
 #### Related
 [[Servers: HP BLC7000 Blade Enclosure]]<br>
+[[Servers: HP Proliant BL460c Gen6]]<br>
 [[Servers: HP Proliant DL380p Gen8]]<br>
 
 #### Enclosure Management
@@ -19,8 +20,8 @@
 
 #### Blade Management
 [[(private) Server Management|https://github.com/feralcoder/workstation/wiki/Server-Management]]<br>
-[[(private) BL460c Gen6 Management|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-bl460c-Gen6-Management]]<br>
-[[Servers: HP Proliant BL460c Gen6 Firmware and Utilities]]<br>
+CREATE: [[(private) BL460c Gen8 Management|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-bl460c-Gen8-Management]]<br>
+[[Servers: HP Proliant BL460c Gen8 Firmware and Utilities]]<br>
 
 [[(private) Server Management: Server Details|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-Server-Details]]<br>
 
@@ -33,7 +34,7 @@
 
 
 ## Background
-These are far less powerful per-watt than the [[Proliant DL380p Gen8's|Servers: HP Proliant DL380p Gen8]], but they get the job done (as controller nodes) in a much more compact way with a lot less management headache.  They also accept 40W CPU's, 20W lower than the DL380p's.
+These don't have the storage or expansion options of the [[Proliant DL380p Gen8's|Servers: HP Proliant DL380p Gen8]], but they are just as powerful (as controller nodes) in a much more compact way with a lot less management headache.  I'll run less core-dens but faster CPU's than the DL380p's.
 
 
 ## Where Used
