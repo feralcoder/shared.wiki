@@ -12,7 +12,8 @@
 
 #### Related
 [[Servers: HP BLC7000 Blade Enclosure]]<br>
-[[Servers: HP Proliant BL460c Gen6]]
+[[Servers: HP Proliant BL460c Gen6]]<br>
+[[Servers: HP Proliant BL460c Gen8]]<br>
 
 #### Management
 [[(private) Server Management|https://github.com/feralcoder/workstation/wiki/Server-Management]]<br>
