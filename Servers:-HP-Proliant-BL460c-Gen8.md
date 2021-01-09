@@ -26,13 +26,6 @@ CREATE: [[(private) BL460c Gen8 Management|https://github.com/feralcoder/worksta
 [[(private) Server Management: Server Details|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-Server-Details]]<br>
 
 
-
-
-
-
-# FROM BLC460C GEN6 PAGE
-
-
 ## Background
 These don't have the storage or expansion options of the [[Proliant DL380p Gen8's|Servers: HP Proliant DL380p Gen8]], but they are just as powerful (as controller nodes) in a much more compact way with a lot less management headache.  I'll run less core-dens but faster CPU's than the DL380p's.
 
@@ -41,23 +34,20 @@ These don't have the storage or expansion options of the [[Proliant DL380p Gen8'
 [[IAAS: Openstack Servers]] (controller nodes)<br>
 
 ## The Goods
-Product Overview: https://support.hpe.com/hpesc/public/docDisplay?docId=emr_na-c03235277<br>
+Product Overview: https://support.hpe.com/hpesc/public/docDisplay?docLocale=en_US&docId=c03241047<br>
 
-Based on Intel [[Nehalem Westmere-EP|Servers: Nehalem Westmere-EP]] architecture.
+Based on Intel [[Ivy Bridge|Servers: Ivy Bridge]] architecture.
 
-This server (the BL460c g6) has:
-- 2 LGA-1366 sockets supporting any Xeon 5500/5600-series CPU (E5xxx, L5xxx X5xxx)
-- 12 DDR3 slots supporting up to 192GB RDIMM RAM
-- NC532i Embedded Dual 10Gb Flex-10 Virtual Connect Adapter
-    - Virtual Connect: 2 physical NICs may become 8 virtual NICs
-    - 2 of the VC NICs may be FCoE or iSCSI
-- 2 Mezzanine Slots
-- ILO 2 management
-- Smart Array P410i
-- Internal USB + SD Card slot
-- Intel 5500 Chipset
-https://h20195.www2.hpe.com/V2/GetPDF.aspx/c04282677.pdf
-See: https://support.hpe.com/hpesc/public/docDisplay?docLocale=en_US&docId=c01725614
+This server has:
+- 2 LGA-2011 sockets supporting any E5-26XXv2 CPU
+- 16 DDR3 slots supporting up to 512GB LRDIMM / 256GB RDIMM
+- 2 PCIEx16 Mezzanine expansions (1x type A, 1x type A/B)
+- CONFUSED, from Overview doc:
+    - One (1) HPE FlexFabric 10Gb 2-port 534FLB FlexibleLOM, HPE FlexFabric 10Gb 2-port 554FLB FlexibleLOM, HPEFlexFabric 20Gb 2-port 650FLB DlexibleLOM, or HPE FlexFabric 20Gb 2-port 630FLB FlexibleLOM
+    - One (1) HPE Flex-10 10Gb 2-port 530FLB FlexibleLOM
+    - One (1) HPE Ethernet 10Gb 2-port 560FLB FlexibleLOM
+- Intel C600 Chipset
+- ILO 4 management
 
 #### Virtual Connect
 Virtual Connect enables a VC port connected to a VC module to virtualize 4 NICs from the 1.<br>
@@ -73,9 +63,8 @@ A VC-enabled network module is required on each VC NIC to use this feature.<br>
 
 ## The Bads
 - The enclosure might be louder than the DL380p's.<br>
+- The CPUs available to bl460c Gen8 have a higher TDP floor than Gen6 (though idle power usage is lower...)
 - Limited to 2 SAS drives without expansion blade.<br>
-- Lower performance per-watt than G8 servers.<br>
-- Ilo 2<br>
 
 
 ## Memory
