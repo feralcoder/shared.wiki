@@ -23,7 +23,10 @@
 CREATE: [[(private) BL460c Gen8 Management|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-bl460c-Gen8-Management]]<br>
 [[Servers: HP Proliant BL460c Gen8 Firmware and Utilities]]<br>
 
+
+#### Server Specifics
 [[(private) Server Management: Server Details|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-Server-Details]]<br>
+[[(private) Server Management: DDR3 RAM Inventory|https://github.com/feralcoder/workstation/wiki/Server-Management:-DDR3-RAM-Inventory]]<br>
 
 
 ## Background
@@ -46,6 +49,8 @@ This server has:
     - One (1) HPE FlexFabric 10Gb 2-port 534FLB FlexibleLOM, HPE FlexFabric 10Gb 2-port 554FLB FlexibleLOM, HPEFlexFabric 20Gb 2-port 650FLB DlexibleLOM, or HPE FlexFabric 20Gb 2-port 630FLB FlexibleLOM
     - One (1) HPE Flex-10 10Gb 2-port 530FLB FlexibleLOM
     - One (1) HPE Ethernet 10Gb 2-port 560FLB FlexibleLOM
+- Smart Array P220i Controller w/ 512MB FBWC
+- Internal SDHC + USB 2.0
 - Intel C600 Chipset
 - ILO 4 management
 
@@ -65,17 +70,3 @@ A VC-enabled network module is required on each VC NIC to use this feature.<br>
 - The enclosure might be louder than the DL380p's.<br>
 - The CPUs available to bl460c Gen8 have a higher TDP floor than Gen6 (though idle power usage is lower...)
 - Limited to 2 SAS drives without expansion blade.<br>
-
-
-## Memory
-Memory pricing is surprisingly dynamic and responsive to uncertainty about our survival:
-- In 2018 the 128GB sticks were 10x the price of 64GB
-- Since then the top end has dropped faster than the bottom:<br>
-Sustained demand drop for the highest-density options.
-- In 2020, after Covid-19 all used prices jumped, but much more in the mid-sized sticks:<br>
-Sharp demand surge for the cheapest options.
-
-2020 Single-Stick Prices: (ECC DDR3 LRDIMM)
-- 128GB: $370
-- 64GB: $110
-- 32GB: $45
