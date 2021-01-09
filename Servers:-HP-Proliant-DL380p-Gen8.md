@@ -19,7 +19,11 @@
 [[(private) Server Management|https://github.com/feralcoder/workstation/wiki/Server-Management]]<br>
 [[(private) Server Management: dl380p Gen8 Management|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-dl380p-Gen8-Management]]<br>
 [[Servers: HP Proliant DL380p Gen8 Firmware and Utilities]]<br>
+
+
+#### Server Specifics
 [[(private) Server Management: Server Details|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-Server-Details]]<br>
+[[(private) Server Management: DDR3 RAM Inventory|https://github.com/feralcoder/workstation/wiki/Server-Management:-DDR3-RAM-Inventory]]<br>
 
 
 
@@ -80,23 +84,4 @@ FlexLOM options:<br>
    Broadcom Limited NetXtreme II BCM57810
 - 561FLR-T: 10 Gbit x2<br>HP Ethernet, Intel X540<br>
 
-
-
-## Memory
-Memory pricing is surprisingly dynamic and responsive to uncertainty about our survival:
-- In 2018 the 128GB sticks were 10x the price of 64GB
-- Since then the top end has dropped faster than the bottom:<br>
-Sustained demand drop for the highest-density options.
-- In 2020, after Covid-19 all used prices jumped, but much more in the mid-sized sticks:<br>
-Sharp demand surge for the cheapest options.
-
-2020 Single-Stick Prices: (ECC DDR3 LRDIMM)
-- 128GB: $370
-- 64GB: $110
-- 32GB: $45
-
-2020 24-Stick MaxOut Cost:
-- 3TB: $8880
-- 1.5TB: $2640
-- .75TB: $1080
 
