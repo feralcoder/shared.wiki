@@ -30,7 +30,7 @@ CREATE: [[(private) BL460c Gen8 Management|https://github.com/feralcoder/worksta
 
 
 ## Background
-These don't have the storage or expansion options of the [[Proliant DL380p Gen8's|Servers: HP Proliant DL380p Gen8]], but they are just as powerful (as controller nodes) in a much more compact way with a lot less management headache.  I'll run less core-dens but faster CPU's than the DL380p's.
+These don't have the storage or expansion options of the [[Proliant DL380p Gen8's|Servers: HP Proliant DL380p Gen8]], but they are just as powerful (as controller nodes) in a much more compact way with a lot less management headache.  I'll run faster but less core-dense CPU's here than in the DL380p's.
 
 
 ## Where Used
