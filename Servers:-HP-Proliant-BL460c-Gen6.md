@@ -23,10 +23,9 @@
 [[(private) BL460c Gen6 Management|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-bl460c-Gen6-Management]]<br>
 [[Servers: HP Proliant BL460c Gen6 Firmware and Utilities]]<br>
 
+#### Server Specifics
 [[(private) Server Management: Server Details|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-Server-Details]]<br>
-
-
-
+[[(private) Server Management: DDR3 RAM Inventory|https://github.com/feralcoder/workstation/wiki/Server-Management:-DDR3-RAM-Inventory]]<br>
 
 
 
