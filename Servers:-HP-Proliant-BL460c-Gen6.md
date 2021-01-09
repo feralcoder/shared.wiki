@@ -12,6 +12,7 @@
 
 #### Related
 [[Servers: HP BLC7000 Blade Enclosure]]<br>
+[[Servers: HP Proliant BL460c Gen8]]<br>
 [[Servers: HP Proliant DL380p Gen8]]<br>
 
 #### Enclosure Management
