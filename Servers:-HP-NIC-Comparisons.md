@@ -29,6 +29,16 @@
 
 
 
-### 534FLB vs 554FLB (BOTH: 10Gb 2P FF)
-Only on 534: nvGRE, vxlan, tunnel offload, npar, sea-of-sensors<br>
-BOTH: SR-IOV, RSS, teaming,<br>
+### 534FLB vs 554FLB vs 530FLB vs 530M (First 2: 10Gb 2P FF; Next 2: 10Gb 2P Flex-10)
+Only on 530, 534: nvGRE, vxlan, tunnel offload, npar, sea-of-sensors<br>
+ALL: SR-IOV, RSS, teaming,<br>
+530: doesn't explicitly list 571956-B21 compatibility, may be limited to 1Gbit
+
+### 552M vs NC552M (BOTH 10Gb 2P Flex-10)
+552M: not listed in 571956-B21 compatibility
+NC552M: Listed as 571956-B21 compatible, but caveat: limited to 1Gb connectivity
+
+### 522M vs NC522M
+522M not listed on HP site<br>
+NC522M doesn't list compatibility
+
