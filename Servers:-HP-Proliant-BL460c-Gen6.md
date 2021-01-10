@@ -67,7 +67,7 @@ These mezzanine card options are VC-enabled:
 - NC542m Dual Port 10Gb Flex-10 MF: $8
 - NC550m 10GbE 2-port PCIEx8 Flex-10: $9
 - NC551m 2-Port 10Gb FlexFabric: $14
-- NC553m 10Gb 2-port FlexFabric: $$10
+- NC553m 10Gb 2-port FlexFabric: $10
 
 A VC-enabled network module is required on each VC NIC to use this feature.<br>
 
