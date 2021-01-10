@@ -72,12 +72,6 @@ These mezzanine card options are VC-enabled:
 - 647590-B21 554M 10Gb 2P FF
 - 615729-B21 366M 1Gb 4P Ethernet
 
-- NC532m Dual Port 10 GbE Adapter
-- NC542m Dual Port Flex-10 10GbE Multifunction Adapter
-- NC550m 10GbE 2-port PCIe x8 Flex-10
-- NC551m Dual Port FlexFabric 10Gb Converged Network Adapter (1/4 of VC NICs may be storage adapters (FCoE or iSCSI))
-- NC553m 10Gb 2-port FlexFabric Adapter (1/4 of VC NICs may be storage adapters (FCoE or iSCSI))
-
 A VC-enabled network module is required on each VC NIC to use this feature.<br>
 
 ## The Bads
