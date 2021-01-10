@@ -46,9 +46,9 @@ This server has:
 - 16 DDR3 slots supporting up to 512GB LRDIMM / 256GB RDIMM
 - 2 PCIEx16 Mezzanine expansions (1x type A, 1x type A/B)
 - ONE OF:
-    - HPE FlexFabric 10Gb 2-port 534FLB, HPE FlexFabric 10Gb 2-port 554FLB, HPEFlexFabric 20Gb 2-port 650FLB, or HPE FlexFabric 20Gb 2-port 630FLB
-    - HPE Flex-10 10Gb 2-port 530FLB
-    - HPE Ethernet 10Gb 2-port 560FLB
+    - HPE FlexFabric: 10Gb 2-port 534FLB, 10Gb 2-port 554FLB, 20Gb 2-port 650FLB, or 20Gb 2-port 630FLB
+    - HPE Flex-10: 10Gb 2-port 530FLB
+    - HPE Ethernet: 10Gb 2-port 560FLB
 - Smart Array P220i Controller w/ 512MB FBWC
 - Internal SDHC + USB 2.0
 - Intel C600 Chipset
