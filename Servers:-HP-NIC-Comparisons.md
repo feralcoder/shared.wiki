@@ -43,9 +43,9 @@ NC552M: Listed as 571956-B21 compatible, but caveat: limited to 1Gb connectivity
 NC522M doesn't list compatibility
 
 
-### NC554M vs NC553M
-554: no firmware found!<br>
-Both: Explicitly lists 571956-B21 compatibility<br>
+### NC554M vs NC553M vs 554FLB
+NC554M: no firmware found! (554FLB has current firmware)<br>
+All: Explicitly lists 571956-B21 compatibility<br>
 
 ### NC532M vs NC542M
 532 last firmware older than 542 (dxxx vs 2.9.1530-Flex-3.3.500)<br>
