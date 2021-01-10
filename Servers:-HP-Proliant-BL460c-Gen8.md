@@ -45,10 +45,10 @@ This server has:
 - 2 LGA-2011 sockets supporting any E5-26XXv2 CPU
 - 16 DDR3 slots supporting up to 512GB LRDIMM / 256GB RDIMM
 - 2 PCIEx16 Mezzanine expansions (1x type A, 1x type A/B)
-- CONFUSED, from Overview doc:
-    - One (1) HPE FlexFabric 10Gb 2-port 534FLB FlexibleLOM, HPE FlexFabric 10Gb 2-port 554FLB FlexibleLOM, HPEFlexFabric 20Gb 2-port 650FLB DlexibleLOM, or HPE FlexFabric 20Gb 2-port 630FLB FlexibleLOM
-    - One (1) HPE Flex-10 10Gb 2-port 530FLB FlexibleLOM
-    - One (1) HPE Ethernet 10Gb 2-port 560FLB FlexibleLOM
+- ONE OF:
+    - HPE FlexFabric 10Gb 2-port 534FLB, HPE FlexFabric 10Gb 2-port 554FLB, HPEFlexFabric 20Gb 2-port 650FLB, or HPE FlexFabric 20Gb 2-port 630FLB
+    - HPE Flex-10 10Gb 2-port 530FLB
+    - HPE Ethernet 10Gb 2-port 560FLB
 - Smart Array P220i Controller w/ 512MB FBWC
 - Internal SDHC + USB 2.0
 - Intel C600 Chipset
