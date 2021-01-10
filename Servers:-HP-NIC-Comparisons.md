@@ -46,3 +46,7 @@ NC522M doesn't list compatibility
 ### NC554M
 Explicitly lists 571956-B21 compatibility<br>
 But NOT listed in 571956-B21 compatibility list 
+
+### NC532M vs NC542M
+532 last firmware older than 542 (dxxx vs 2.9.1530-Flex-3.3.500)<br>
+532 has more advisories, can't find firmware...
