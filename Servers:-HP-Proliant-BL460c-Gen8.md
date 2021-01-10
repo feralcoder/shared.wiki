@@ -83,5 +83,14 @@ A VC-enabled network module is required on each VC NIC to use this feature.<br>
 ## Resources (MOVE TO MANAGEMENT PAGE)
 Specs: https://support.hpe.com/hpesc/public/docDisplay?docLocale=en_US&docId=c03241054<br>
 Quick Specs: https://h20195.www2.hpe.com/v2/GetDocument.aspx?docname=c04123239<br>
+Option Parts: https://support.hpe.com/hpesc/public/docDisplay?docLocale=en_US&docId=c03241031<br>
+User Guide: https://support.hpe.com/hpesc/public/docDisplay?docLocale=en_US&docId=c03231200<br>
+Maintenance and Service Guide: https://support.hpe.com/hpesc/public/docDisplay?docLocale=en_US&docId=c03231397<br>
+
+Cabling: https://support.hpe.com/hpesc/public/docDisplay?docLocale=en_US&docId=c03242568<br>
+POST Codes: https://support.hpe.com/hpesc/public/docDisplay?docLocale=en_US&docId=c01702138<br>
+
 Installation Instructions: https://support.hpe.com/hpesc/public/docDisplay?docLocale=en_US&docId=c03231192<br>
 Document List: https://support.hpe.com/hpesc/public/docDisplay?docLocale=en_US&docId=c05040174<br>
+Software and Drivers: https://support.hpe.com/hpesc/public/docDisplay?docLocale=en_US&docId=c05029574<br>
+BL460c Gen8 Downloads: https://support.hpe.com/hpesc/public/km/product/5177951/Product?cc=us&lang=en#t=DriversandSoftware&sort=relevancy&layout=table&numberOfResults=25<br>
