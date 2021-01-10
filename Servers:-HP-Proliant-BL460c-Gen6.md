@@ -63,11 +63,11 @@ This server (the BL460c g6) has:
 Virtual Connect enables a VC port connected to a VC module to virtualize 4 NICs from the 1.<br>
 In addition to the 2 onboard VC ports, up to 4 more VC ports may be added, giving each blade up to 24 (24!) ports.<br>
 These mezzanine card options are VC-enabled:
-- NC532m Dual Port 10 GbE Adapter
-- NC542m Dual Port Flex-10 10GbE Multifunction Adapter
-- NC550m 10GbE 2-port PCIe x8 Flex-10
-- NC551m Dual Port FlexFabric 10Gb Converged Network Adapter (1/4 of VC NICs may be storage adapters (FCoE or iSCSI))
-- NC553m 10Gb 2-port FlexFabric Adapter (1/4 of VC NICs may be storage adapters (FCoE or iSCSI))
+- NC532m Dual Port 10Gb Flex-10 MF: $10
+- NC542m Dual Port 10Gb Flex-10 MF: $8
+- NC550m 10GbE 2-port PCIEx8 Flex-10: $9
+- NC551m 2-Port 10Gb FlexFabric: $14
+- NC553m 10Gb 2-port FlexFabric: $$10
 
 A VC-enabled network module is required on each VC NIC to use this feature.<br>
 
