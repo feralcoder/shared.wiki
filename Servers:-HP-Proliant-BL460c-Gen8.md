@@ -58,6 +58,8 @@ This server has:
 - Intel C600 Chipset
 - ILO 4 management
 
+NOTE: See [[Servers: HP NIC Comparisons]]
+
 #### Virtual Connect
 Virtual Connect enables a VC port connected to a VC module to virtualize 4 NICs from the 1.<br>
 In addition to the 2 onboard VC ports, up to 4 more VC ports may be added, giving each blade up to 24 (24!) ports.<br>
