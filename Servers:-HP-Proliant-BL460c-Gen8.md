@@ -47,11 +47,11 @@ This server has:
 - 2 PCIEx16 Mezzanine expansions (1x type A, 1x type A/B)
 - ONE OF:
     - HPE FlexFabric:
-        - 10Gb 2-port 534FLB
-        - 10Gb 2-port 554FLB
+        - 10Gb 2-port 534FLB: $10
+        - 10Gb 2-port 554FLB: $4
         - 20Gb 2-port 650FLB (Not Compatible with VCFF Module 571956-B21)
         - 20Gb 2-port 630FLB (Not Compatible with VCFF Module 571956-B21)
-    - HPE Flex-10: 10Gb 2-port 530FLB
+    - HPE Flex-10: 10Gb 2-port 530FLB: $10
     - HPE Ethernet: 10Gb 2-port 560FLB (Not Compatible with VCFF Module 571956-B21)
 - Smart Array P220i Controller w/ 512MB FBWC
 - Internal SDHC + USB 2.0
@@ -66,11 +66,11 @@ These mezzanine card options are VC-enabled:
 - 700076-B21 630M 20Gb 2P FF (Not Compatible with VCFF Module 571956-B21)
 - 718935-B21 570M 10Gb 2P Ethernet (Not Compatible with VCFF Module 571956-B21)
 - 665246-B21 560M 10Gb 2P Ethernet (Not Compatible with VCFF Module 571956-B21)
-- 631884-B21 530M 10Gb 2P Flex-10
-- 700748-B21 534M 10Gb 2P Flex-10
-- 674764-B21 522M 10Gb 2P Flex-10
-- 647590-B21 554M 10Gb 2P FF
-- 615729-B21 366M 1Gb 4P Ethernet
+- 631884-B21 530M 10Gb 2P Flex-10: $15
+- 700748-B21 534M 10Gb 2P Flex-10: $45
+- 674764-B21 522M 10Gb 2P Flex-10: $20
+- 647590-B21 554M 10Gb 2P FF: $10
+- 615729-B21 366M 1Gb 4P Ethernet: $40
 
 A VC-enabled network module is required on each VC NIC to use this feature.<br>
 
