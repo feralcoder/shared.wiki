@@ -62,6 +62,16 @@ This server has:
 Virtual Connect enables a VC port connected to a VC module to virtualize 4 NICs from the 1.<br>
 In addition to the 2 onboard VC ports, up to 4 more VC ports may be added, giving each blade up to 24 (24!) ports.<br>
 These mezzanine card options are VC-enabled:
+- 700767-B21 650M 20Gb 2P FF
+- 700076-B21 630M 20Gb 2P FF
+- 718935-B21 570M 10Gb 2P Ethernet
+- 665246-B21 560M 10Gb 2P Ethernet
+- 631884-B21 530M 10Gb 2P Flex-10
+- 700748-B21 534M 10Gb 2P Flex-10
+- 674764-B21 522M 10Gb 2P Flex-10
+- 647590-B21 554M 10Gb 2P FF
+- 615729-B21 366M 1Gb 4P Ethernet
+
 - NC532m Dual Port 10 GbE Adapter
 - NC542m Dual Port Flex-10 10GbE Multifunction Adapter
 - NC550m 10GbE 2-port PCIe x8 Flex-10
@@ -79,3 +89,5 @@ A VC-enabled network module is required on each VC NIC to use this feature.<br>
 ## Resources (MOVE TO MANAGEMENT PAGE)
 Specs: https://support.hpe.com/hpesc/public/docDisplay?docLocale=en_US&docId=c03241054<br>
 Quick Specs: https://h20195.www2.hpe.com/v2/GetDocument.aspx?docname=c04123239<br>
+Installation Instructions: https://support.hpe.com/hpesc/public/docDisplay?docLocale=en_US&docId=c03231192<br>
+Document List: https://support.hpe.com/hpesc/public/docDisplay?docLocale=en_US&docId=c05040174<br>
