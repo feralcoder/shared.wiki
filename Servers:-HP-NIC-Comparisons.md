@@ -44,4 +44,5 @@ NC522M doesn't list compatibility
 
 
 ### NC554M
-Explicitly lists 571956-B21 compatibility
+Explicitly lists 571956-B21 compatibility<br>
+But NOT listed in 571956-B21 compatibility list 
