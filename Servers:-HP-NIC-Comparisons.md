@@ -42,3 +42,6 @@ NC552M: Listed as 571956-B21 compatible, but caveat: limited to 1Gb connectivity
 522M not listed on HP site<br>
 NC522M doesn't list compatibility
 
+
+### NC554M
+Explicitly lists 571956-B21 compatibility
