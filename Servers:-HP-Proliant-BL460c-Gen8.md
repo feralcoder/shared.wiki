@@ -49,8 +49,8 @@ This server has:
     - HPE FlexFabric:
         - 10Gb 2-port 534FLB
         - 10Gb 2-port 554FLB
-        - 20Gb 2-port 650FLB
-        - 20Gb 2-port 630FLB
+        - 20Gb 2-port 650FLB (Not Compatible with VCFF Module 571956-B21)
+        - 20Gb 2-port 630FLB (Not Compatible with VCFF Module 571956-B21)
     - HPE Flex-10: 10Gb 2-port 530FLB
     - HPE Ethernet: 10Gb 2-port 560FLB
 - Smart Array P220i Controller w/ 512MB FBWC
