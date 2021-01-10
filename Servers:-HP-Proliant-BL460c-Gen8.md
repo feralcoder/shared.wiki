@@ -62,10 +62,10 @@ This server has:
 Virtual Connect enables a VC port connected to a VC module to virtualize 4 NICs from the 1.<br>
 In addition to the 2 onboard VC ports, up to 4 more VC ports may be added, giving each blade up to 24 (24!) ports.<br>
 These mezzanine card options are VC-enabled:
-- 700767-B21 650M 20Gb 2P FF
-- 700076-B21 630M 20Gb 2P FF
-- 718935-B21 570M 10Gb 2P Ethernet
-- 665246-B21 560M 10Gb 2P Ethernet
+- 700767-B21 650M 20Gb 2P FF (Not Compatible with VCFF Module 571956-B21)
+- 700076-B21 630M 20Gb 2P FF (Not Compatible with VCFF Module 571956-B21)
+- 718935-B21 570M 10Gb 2P Ethernet (Not Compatible with VCFF Module 571956-B21)
+- 665246-B21 560M 10Gb 2P Ethernet (Not Compatible with VCFF Module 571956-B21)
 - 631884-B21 530M 10Gb 2P Flex-10
 - 700748-B21 534M 10Gb 2P Flex-10
 - 674764-B21 522M 10Gb 2P Flex-10
