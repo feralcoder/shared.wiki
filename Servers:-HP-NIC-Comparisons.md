@@ -17,7 +17,7 @@
 [[Servers: HP Proliant DL380p Gen8]]<br>
 
 
-## Networking
+## Networking (private)
 [[feralcoder Network]]<br>
 [[OOO Networks]]<br>
 [[Network: HP Procurve 2910al]]<br>
