@@ -52,7 +52,7 @@ This server has:
         - 20Gb 2-port 650FLB (Not Compatible with VCFF Module 571956-B21)
         - 20Gb 2-port 630FLB (Not Compatible with VCFF Module 571956-B21)
     - HPE Flex-10: 10Gb 2-port 530FLB
-    - HPE Ethernet: 10Gb 2-port 560FLB
+    - HPE Ethernet: 10Gb 2-port 560FLB (Not Compatible with VCFF Module 571956-B21)
 - Smart Array P220i Controller w/ 512MB FBWC
 - Internal SDHC + USB 2.0
 - Intel C600 Chipset
