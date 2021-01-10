@@ -70,3 +70,8 @@ A VC-enabled network module is required on each VC NIC to use this feature.<br>
 - The enclosure might be louder than the DL380p's.<br>
 - The CPUs available to bl460c Gen8 have a higher TDP floor than Gen6 (though idle power usage is lower...)
 - Limited to 2 SAS drives without expansion blade.<br>
+
+
+## Resources (MOVE TO MANAGEMENT PAGE)
+Specs: https://support.hpe.com/hpesc/public/docDisplay?docLocale=en_US&docId=c03241054<br>
+Quick Specs: https://h20195.www2.hpe.com/v2/GetDocument.aspx?docname=c04123239<br>
