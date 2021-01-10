@@ -41,6 +41,9 @@ These are far less powerful per-watt than the [[Proliant DL380p Gen8's|Servers: 
 
 ## The Goods
 Product Overview: https://support.hpe.com/hpesc/public/docDisplay?docId=emr_na-c03235277<br>
+Quick Specs: https://h20195.www2.hpe.com/V2/GetPDF.aspx/c04282677.pdf<br>
+Option Parts: https://support.hpe.com/hpesc/public/docDisplay?docLocale=en_US&docId=c01725614<br>
+
 
 Based on Intel [[Nehalem Westmere-EP|Servers: Nehalem Westmere-EP]] architecture.
 
@@ -55,9 +58,6 @@ This server (the BL460c g6) has:
 - Smart Array P410i
 - Internal USB + SD Card slot
 - Intel 5500 Chipset
-
-Quick Specs: https://h20195.www2.hpe.com/V2/GetPDF.aspx/c04282677.pdf<br>
-Option Parts: https://support.hpe.com/hpesc/public/docDisplay?docLocale=en_US&docId=c01725614
 
 #### Virtual Connect
 Virtual Connect enables a VC port connected to a VC module to virtualize 4 NICs from the 1.<br>
