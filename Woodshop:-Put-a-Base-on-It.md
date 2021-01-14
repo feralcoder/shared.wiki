@@ -33,8 +33,8 @@ Both get a cart, eventually.
 ### [[INDUSTRIAL SEWING MACHINE (under construction)|Sewing: Industrial Sewing Machine]]
 On a shitty harbor freight cart raft.  Needs an upgrade, lower-sitting would be nice.
 
-<A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/sewing/sewingMachine/sewing_tape_2020-04-15_003.JPG">
-<IMG WIDTH='100%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/sewing/sewingMachine/sewing_tape_2020-04-15_003.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/sewing/sewingMachine/sewing_tape_2020-04-15_003.JPG">
+<IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/sewing/sewingMachine/sewing_tape_2020-04-15_003.JPG"></A>
 
 ### [[INDUSTRIAL SERGER (under construction)|Sewing: Brother Industrial Serger]]
 On no cart, but on a sled at least.  Sits lower than my sewer, is more stable.  Wondering how to approach this - the wobble in swivels may be muy no bueno con el rytmo del machino maximo.  I might prefer 2 non-swivels, or flip-down casters...
@@ -45,21 +45,21 @@ Table dollies or kick-down wheels would be nice...
 ### [[DUST COLLECTOR (under construction)|Woodshop: Dust Collector]]
 The dust collector with vortex collection stage is moved around as a unit, like a train.  The wheels on the dust collector wound up in the middle of the train, making the whole thing very tricky to move.  You'd think you could just lift the handle and scoot it sideways, but the handle's cheap and most of the dust collector's weight is right over those wheels and handle.  I only did it a couple times, carefully, and it was noticibly degrading the handle stability.
 
-<A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/dustCollector/dustMask_dustCollector_010.JPG">
-<IMG WIDTH='100%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/dustCollector/dustMask_dustCollector_010.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/wood_shop/dustCollector/dustMask_dustCollector_010.JPG">
+<IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/wood_shop/dustCollector/dustMask_dustCollector_010.JPG"></A>
 
 By just adding a bar and swivel casters in place of wheels the whole assembly can now be scooted sideways together.
 
-<A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/dustCollector/dustCollector_023.JPG">
-<IMG WIDTH='49%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/dustCollector/dustCollector_023.JPG"></A>
-<A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/dustCollector/dustCollector_027.JPG">
-<IMG WIDTH='49%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/dustCollector/dustCollector_027.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/wood_shop/dustCollector/dustCollector_023.JPG">
+<IMG WIDTH='49%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/wood_shop/dustCollector/dustCollector_023.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/wood_shop/dustCollector/dustCollector_027.JPG">
+<IMG WIDTH='49%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/wood_shop/dustCollector/dustCollector_027.JPG"></A>
 
 The casters also lock, allowing me to stretch out the hose without the machine following.
 
-<A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/dustCollector/dustCollector_020.JPG">
-<IMG WIDTH='100%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/dustCollector/dustCollector_020.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/wood_shop/dustCollector/dustCollector_020.JPG">
+<IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/wood_shop/dustCollector/dustCollector_020.JPG"></A>
 
 The vortex stage is on its own custom casters, too:
-<A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/dustCollector/IMG_7646.JPG">
-<IMG WIDTH='100%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/dustCollector/IMG_7646.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/wood_shop/dustCollector/IMG_7646.JPG">
+<IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/wood_shop/dustCollector/IMG_7646.JPG"></A>
