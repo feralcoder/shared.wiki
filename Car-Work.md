@@ -37,8 +37,8 @@ I work in infrastructure.
 I do have a favorite car.  They're the same model, color, engine, and tranny, but different years:
 2005 vs 2007 LLBean 3.0L H6 Outback, Champagne Gold Opal.  When my older one needs cosmetic parts, I put the new parts on the newer car, and trade down - the old car is my off-road toy.  If I crack a trim piece on my new car, I can just swap it with the beater and do an ugly epoxy fix on the broken piece.  All good, thank you boss can I have another!
 
-<A HREF="https://feralcoder.imfast.io/wiki_files/shop/car/tools_car_015.JPG">
-<IMG WIDTH='100%' SRC="https://feralcoder.imfast.io/wiki_files/shop/car/tools_car_015.JPG"></A><br>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/tools_car_015.JPG">
+<IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/tools_car_015.JPG"></A><br>
 The aged headlights above got handed down to my old car, whose assemblies melted and burned thanks to [[AutoZone|AutoZone Considered Harmful]].
 
 
