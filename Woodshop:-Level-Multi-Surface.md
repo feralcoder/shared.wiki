@@ -23,13 +23,13 @@ My design improves on theirs:
 
 By putting ideal surfaces on my boards I get a much stronger and slightly lighter table.  The joint strength of surfaced wood vs 'raw' framing lumber is categorically different.  The glue strength between well-mated surfaces is much better at immobilizing a joint, improving fastener strength and durability also.
 
-<A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/tables_books_finger_002.JPG">
-<IMG WIDTH='49%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/tables_books_finger_002.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/wood_shop/tables/tables_books_finger_002.JPG">
+<IMG WIDTH='49%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/wood_shop/tables/tables_books_finger_002.JPG"></A>
 
-<A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/shopTables_2020-05-08_021.JPG">
-<IMG WIDTH='49%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/shopTables_2020-05-08_021.JPG"></A><br>
-<A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/shopTables_2020-05-08_011.JPG">
-<IMG WIDTH='100%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/shopTables_2020-05-08_011.JPG"></A><br>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/wood_shop/tables/shopTables_2020-05-08_021.JPG">
+<IMG WIDTH='49%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/wood_shop/tables/shopTables_2020-05-08_021.JPG"></A><br>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/wood_shop/tables/shopTables_2020-05-08_011.JPG">
+<IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/wood_shop/tables/shopTables_2020-05-08_011.JPG"></A><br>
 
 
 
@@ -40,29 +40,29 @@ For some time I used this project partially completed - the square and flat tabl
 
 
 
-<A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/ventBox_tableTops_chileVerde_2020-04-13_003.JPG">
-<IMG WIDTH='50%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/ventBox_tableTops_chileVerde_2020-04-13_003.JPG"></A>
-<A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/tables_2020-05-06_014.JPG">
-<IMG WIDTH='40%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/tables_2020-05-06_014.JPG"></A><br>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/wood_shop/tables/ventBox_tableTops_chileVerde_2020-04-13_003.JPG">
+<IMG WIDTH='50%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/wood_shop/tables/ventBox_tableTops_chileVerde_2020-04-13_003.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/wood_shop/tables/tables_2020-05-06_014.JPG">
+<IMG WIDTH='40%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/wood_shop/tables/tables_2020-05-06_014.JPG"></A><br>
 
 Building the first table on the ground was OK, but building the 2nd one on a table was much better.
 
-<A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/shopTables_2020-05-08_004.JPG">
-<IMG WIDTH='100%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/shopTables_2020-05-08_004.JPG"></A><br>
-<A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/shopTables_2020-05-08_015.JPG">
-<IMG WIDTH='45%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/shopTables_2020-05-08_015.JPG"></A>
-<A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/shopTables_2020-05-08_020.JPG">
-<IMG WIDTH='45%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/shopTables_2020-05-08_020.JPG"></A><br>
-<A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/shopTables_2020-05-08_019.JPG">
-<IMG WIDTH='110%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/shopTables_2020-05-08_019.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/wood_shop/tables/shopTables_2020-05-08_004.JPG">
+<IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/wood_shop/tables/shopTables_2020-05-08_004.JPG"></A><br>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/wood_shop/tables/shopTables_2020-05-08_015.JPG">
+<IMG WIDTH='45%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/wood_shop/tables/shopTables_2020-05-08_015.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/wood_shop/tables/shopTables_2020-05-08_020.JPG">
+<IMG WIDTH='45%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/wood_shop/tables/shopTables_2020-05-08_020.JPG"></A><br>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/wood_shop/tables/shopTables_2020-05-08_019.JPG">
+<IMG WIDTH='110%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/wood_shop/tables/shopTables_2020-05-08_019.JPG"></A>
 
 
 ### IN USE
 I'm not quite done with the tables here, but that hasn't stopped me from putting them to use.
-<A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/shopTables_2020-05-09_015.JPG">
-<IMG WIDTH='100%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/shopTables_2020-05-09_015.JPG"></A><br>
-<A HREF="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/shopTables_2020-05-09_022.JPG">
-<IMG WIDTH='100%' SRC="https://raw.githubusercontent.com/feralcoder/shared/master/wiki_files/shop/wood_shop/tables/shopTables_2020-05-09_022.JPG"></A><br>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/wood_shop/tables/shopTables_2020-05-09_015.JPG">
+<IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/wood_shop/tables/shopTables_2020-05-09_015.JPG"></A><br>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/wood_shop/tables/shopTables_2020-05-09_022.JPG">
+<IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/wood_shop/tables/shopTables_2020-05-09_022.JPG"></A><br>
 
 ### TO DO
 They're not yet done - I still need to add the leveling feet.  In fact, it's not a level multi-surface until then - they're just tables.
