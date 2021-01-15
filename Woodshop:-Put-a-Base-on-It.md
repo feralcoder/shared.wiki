@@ -24,7 +24,7 @@ This will get an upgrade, not ready yet.
 ### STORAGE CARTS
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/carts/cart_014.JPG">
 <IMG WIDTH='40%' ALIGN=RIGHT SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/carts/cart_014.JPG"></A>
-Huge upgrade on Harbor Freight castors, good way to store a lot of heavy stuff.
+McMaster casters are a huge upgrade on Harbor Freight carts, a good way to store a lot of heavy stuff.
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/carts/cart_012.JPG">
 <IMG WIDTH='55%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/carts/cart_012.JPG"></A>
 <br CLEAR=RIGHT>
