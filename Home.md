@@ -2,7 +2,7 @@ Oh, wow.  A wiki.
 
 ## [[The Shop|Shop]]
 [[Car Work]]<br>
-[[Wood Shop]] (under construction)<br>
+[[Wood Shop]]<br>
 [[Sewing]]<br>
 
 ## [[feralcoder IT|IT]]
