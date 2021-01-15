@@ -2,10 +2,12 @@ Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 I do car, sewing, wood, and other work in my [[SHOP]]<br>
 One level up: [[Car Work]]<br>
 
-### [[SUSPENSION WORK|Subarus: Suspension Overhaul]]
+### Related
+[[SUSPENSION WORK|Subarus: Suspension Overhaul]]:<br>
 Both Subarus get struts, coils, anti-sway bars, and performance bushings.
 
-### SWAP AND GO
+## Control Arms
+### Swap and Go
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-15_004.JPG">
 <IMG WIDTH='60%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-15_004.JPG"></A>
 I have an extra set of front control arms.  So I can do the bushings and restoration, then swap on one car.  Then do it again, swap the other car.
@@ -14,8 +16,26 @@ I'll need to restore the rear control arms while a car is in the shop, but at le
 <BR CLEAR='RIGHT'>
 
 
-### BURNING OUT THE BUSHINGS
+### Burning Out the Bushings
 I've given up on press-out / press-in bushing work.  Bring the fire!!!
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-15_004.JPG">
 <IMG WIDTH='60%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-15_004.JPG"></A>
 <BR CLEAR='RIGHT'>
+
+### The Road to Chassis Black
+<A https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-23_002.JPG">
+<IMG WIDTH='60%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-23_002.JPG"></A>
+It wasn't enough to sand and treat for rust.  The more I prepped the surface, the more rust I discovered it needed it. 
+<BR CLEAR='RIGHT'>
+
+Eventually I did what I should have done first: I pulled out my cheap Harbor Freight needle scaler and tore it up.
+
+<A https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-24_010.JPG.JPG">
+<IMG WIDTH='45%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-24_010.JPG"></A>
+<A https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-24_011.JPG.JPG">
+<IMG WIDTH='45%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-24_011.JPG"></A>
+<br>
+<A https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-24_010.JPG.JPG">
+<IMG WIDTH='45%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-24_010.JPG"></A>
+<A https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-24_011.JPG.JPG">
+<IMG WIDTH='45%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-24_011.JPG"></A>
