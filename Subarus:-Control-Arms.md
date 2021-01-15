@@ -95,7 +95,7 @@ I left the old bushing sleeves in during blacking to keep the inner surfaces cle
 <br><br>
 In with the new!
 <br>
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/controlArms_2020-03-07_028.JPG">
-<IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/controlArms_2020-03-07_028.JPG"></A>
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/controlArms_2020-03-07_029.JPG">
-<IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/controlArms_2020-03-07_029.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/bushings/controlArms_2020-03-29_005.JPG">
+<IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/bushings/controlArms_2020-03-29_005.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/bushings/controlArms_2020-03-29_005.JPG">
+<IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/bushings/controlArms_2020-03-29_005.JPG"></A>
