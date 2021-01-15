@@ -80,3 +80,22 @@ Blackened.
 
 <BR CLEAR='ALL'>
 
+### Old Sleeves, New Poly
+I left the old bushing sleeves in during blacking to keep the inner surfaces clean.  Jigsaw and screwdriver made quick work of removal...
+<br>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/controlArms_2020-03-07_011.JPG">
+<IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/controlArms_2020-03-07_011.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/controlArms_2020-03-07_016.JPG">
+<IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/controlArms_2020-03-07_016.JPG"></A>
+<br>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/controlArms_2020-03-07_028.JPG">
+<IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/controlArms_2020-03-07_028.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/controlArms_2020-03-07_029.JPG">
+<IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/controlArms_2020-03-07_029.JPG"></A>
+<br><br>
+In with the new!
+<br>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/controlArms_2020-03-07_028.JPG">
+<IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/controlArms_2020-03-07_028.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/controlArms_2020-03-07_029.JPG">
+<IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/controlArms_2020-03-07_029.JPG"></A>
