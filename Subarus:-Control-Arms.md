@@ -23,19 +23,19 @@ I've given up on press-out / press-in bushing work.  Bring the fire!!!
 <BR CLEAR='RIGHT'>
 
 ### The Road to Chassis Black
-<A "https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-23_002.JPG">
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-23_002.JPG">
 <IMG WIDTH='60%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-23_002.JPG"></A>
 It wasn't enough to sand and treat for rust.  The more I prepped the surface, the more rust I discovered it needed it. 
 <BR CLEAR='RIGHT'>
 
 Eventually I did what I should have done first: I pulled out my cheap Harbor Freight needle scaler and tore it up.
 
-<A "https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-24_010.JPG.JPG">
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-24_010.JPG.JPG">
 <IMG WIDTH='45%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-24_010.JPG"></A>
-<A "https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-24_011.JPG.JPG">
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-24_011.JPG.JPG">
 <IMG WIDTH='45%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-24_011.JPG"></A>
 <br>
-<A "https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-24_010.JPG.JPG">
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-24_010.JPG.JPG">
 <IMG WIDTH='45%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-24_010.JPG"></A>
-<A "https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-24_011.JPG.JPG">
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-24_011.JPG.JPG">
 <IMG WIDTH='45%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-24_011.JPG"></A>
