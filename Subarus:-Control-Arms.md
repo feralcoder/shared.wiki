@@ -18,6 +18,7 @@ I'll need to restore the rear control arms while a car is in the shop, but at le
 
 ### Burning Out the Bushings
 I've given up on press-out / press-in bushing work.  Bring the fire!!!
+<br>
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/controlArms_2020-02-16_006.JPG">
 <IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/controlArms_2020-02-16_006.JPG"></A>
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/struts_009.JPG">
