@@ -29,8 +29,6 @@ I've given up on press-out / press-in bushing work.  Bring the fire!!!
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/struts_018.JPG">
 <IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/struts_018.JPG"></A>
 <br>
-https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/struts_022.JPG
-
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/struts_022.JPG">
 <IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/struts_022.JPG"></A>
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/struts_020.JPG">
