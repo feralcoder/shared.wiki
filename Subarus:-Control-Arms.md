@@ -44,7 +44,7 @@ Eventually I did what I should have done first: I pulled out my cheap Harbor Fre
 <IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-24_018.JPG"></A>
 
 <br><br>
-Throw on some surface prep chemical, and ready to paint.
+NOW it's time for Fast Etch, and ready to paint.
 <br>
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-24_023.JPG">
 <IMG WIDTH='40%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-24_023.JPG"></A>
