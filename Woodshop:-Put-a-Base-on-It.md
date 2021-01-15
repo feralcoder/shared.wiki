@@ -26,7 +26,7 @@ This will get an upgrade, not ready yet.
 <IMG WIDTH='47%' ALIGN=RIGHT SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/carts/cart_014.JPG"></A>
 Huge upgrade on Harbor Freight castors, good way to store a lot of heavy stuff.
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/carts/cart_012.JPG">
-<IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/carts/cart_012.JPG"></A>
+<IMG WIDTH='60%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/carts/cart_012.JPG"></A>
 <br CLEAR=RIGHT>
 
 ### DRILL PRESS
