@@ -30,7 +30,7 @@ Huge upgrade on Harbor Freight castors, good way to store a lot of heavy stuff.
 <br CLEAR=RIGHT>
 
 ### DRILL PRESS
-Hard to get good stability in a small base, put 4 locking feet on this one.  Still could use some improvement...
+Hard to get good stability in a small base, still could use some improvement...
 
 ### PLANERS
 Both get a cart, eventually.
