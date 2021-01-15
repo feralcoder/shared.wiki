@@ -25,7 +25,7 @@ I've given up on press-out / press-in bushing work.  Bring the fire!!!
 ### The Road to Chassis Black
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-23_002.JPG">
 <IMG WIDTH='60%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-23_002.JPG"></A>
-It wasn't enough to sand and treat for rust.  The more I prepped the surface, the more rust I discovered it needed it. 
+It wasn't enough to sand and treat for rust.  The more I prepped the surface, the more rust I discovered. 
 <BR CLEAR='RIGHT'>
 
 <br><br>
