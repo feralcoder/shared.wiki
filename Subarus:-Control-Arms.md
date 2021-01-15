@@ -31,9 +31,9 @@ It wasn't enough to sand and treat for rust.  The more I prepped the surface, th
 Eventually I did what I should have done first: I pulled out my cheap Harbor Freight needle scaler and tore it up.
 
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-24_010.JPG">
-<IMG WIDTH='48%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-24_010.JPG"></A>
+<IMG WIDTH='47%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-24_010.JPG"></A>
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-24_011.JPG">
-<IMG WIDTH='48%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-24_011.JPG"></A>
+<IMG WIDTH='47%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-24_011.JPG"></A>
 <br>
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-24_016.JPG">
 <IMG WIDTH='49%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-24_016.JPG"></A>
