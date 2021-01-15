@@ -20,5 +20,8 @@ Oh, wow.  A wiki.
 ## Code & Electronics
 [[Automation Everywhere]] (placeholder)<br>
 
+## Wiki Management
+[[Wiki Management]]<br>
+
 ## Somebody Else's Stuff
 [[Mail Theft is Shitty]]
