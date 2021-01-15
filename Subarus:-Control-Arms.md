@@ -17,10 +17,17 @@ I'll need to restore the rear control arms while a car is in the shop, but at le
 
 
 ### Burning Out the Bushings
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-15_004.JPG">
-<IMG WIDTH='60%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-15_004.JPG"></A>
 I've given up on press-out / press-in bushing work.  Bring the fire!!!
-<BR CLEAR='RIGHT'>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/controlArms_2020-02-16_006.JPG">
+<IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/controlArms_2020-02-16_006.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/struts_009.JPG">
+<IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/struts_009.JPG"></A>
+<br>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/struts_018.JPG">
+<IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/struts_018.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/struts_020.JPG">
+<IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/struts_020.JPG"></A>
+<br><br>
 
 ### The Road to Chassis Black
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-23_002.JPG">
