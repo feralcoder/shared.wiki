@@ -28,6 +28,7 @@ I've given up on press-out / press-in bushing work.  Bring the fire!!!
 It wasn't enough to sand and treat for rust.  The more I prepped the surface, the more rust I discovered it needed it. 
 <BR CLEAR='RIGHT'>
 
+<br><br>
 Eventually I did what I should have done first: I pulled out my cheap Harbor Freight needle scaler and tore it up.
 
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-24_010.JPG">
@@ -40,6 +41,7 @@ Eventually I did what I should have done first: I pulled out my cheap Harbor Fre
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-24_018.JPG">
 <IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-24_018.JPG"></A>
 
+<br><br>
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-24_023.JPG">
 <IMG WIDTH='60%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-24_023.JPG"></A>
 Throw on some surface prep chemical...
@@ -50,6 +52,7 @@ Throw on some surface prep chemical...
 Ready to paint.
 <BR CLEAR='RIGHT'>
 
+<br><br>
 Blackened.
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-03-07_002.JPG">
 <IMG WIDTH='47%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-03-07_002.JPG"></A>
