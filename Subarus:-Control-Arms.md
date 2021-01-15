@@ -11,7 +11,7 @@ Both Subarus get struts, coils, anti-sway bars, and performance bushings.
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-15_004.JPG">
 <IMG WIDTH='60%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-15_004.JPG"></A>
 I have an extra set of front control arms.  So I can do the bushings and restoration, then swap on one car.  Then do it again, swap the other car.
-
+<br><br>
 I'll need to restore the rear control arms while a car is in the shop, but at least those bushings will be easier work to press out.  I believe.  Or at least I'll have more experience...
 <BR CLEAR='RIGHT'>
 
