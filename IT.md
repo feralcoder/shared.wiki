@@ -7,24 +7,25 @@
 [[(private) Feralcoder IT|https://github.com/feralcoder/workstation/wiki/feralcoder-IT]]<br>
 
 
-
-## [[Infrastructure as a Service]]
-
-Spoiler alert: I went with Openstack-On-Openstack, Stein release.  Resource pools on HP ProLiant.  Undercloud was on HP EliteDesk, but also went to Proliant, for memory / storage integrity requirements.  Yeah, went there, hardcore.<br>
+## [[My Private Cloud]]
+Rebuild from: [[Infrastructure as a Service]]<br>
 [[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
+
+I'm building Openstack via OOO (Openstack-On-Openstack).  I started with Stein release, now on Ussuri.
+
+After many false starts with hardware, I've landed on HP Proliant servers, to satisfy high reliability requirements on storage and memory.
 
 
 ## [[Server Cabinets|Servers: Mini Cabinets]]
-For the above.  But, maybe, also, for the below.
+Built around HP Proliant dl380p Gen8 servers.  Perfect for OpenStack compute and storage nodes.
+
+## [[Blade Enclosure|Servers: Blade Enclosure]]
+This thing is amazing for reducing cable madness and unifying management.  At the cost of noise and some hardware optionality.  Perfect for running OpenStack network and controller nodes.
 
 ## [[Storage Servers|Servers: Storage]]<br>
-It has taken a long time to arrive at a build that's reliable and high quality.  My performance requirements are lax enough that I can use old workstation-grade servers.  HP Z600 towers provide just enough ECC RAM to run ZFS, and just enough core count.  The rest is about reliability - case quality, power supply, fans, etc, which HP delivers.   HP.
+It has taken some iterations to arrive at a build that's reliable and high quality.  My performance requirements are lax enough that I can use old workstation-grade servers.  HP Z600 towers provide just enough ECC RAM to run ZFS, and just enough core count.
 
-I'm also working on standardizing a silent storage server build for the cabinets.  This would be a hardware spec, to hopefully do both:
-* Run FreeNAS ZFS to replace / support current Z600's
-* Run as storage servers in OpenStack deployment
-
-I believe this can be done with my current hardware, once the OS cluster is operating.
+The rest is about reliability - case quality, power supply, fans, etc, which HP delivers.   HP FTW, again.
 
 ## [[Servers: Cooling]]
 I've been forced to use enterprise servers ([[Servers: HP Proliant DL380p Gen8]]).<br>
