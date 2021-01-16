@@ -21,11 +21,11 @@ I'm using Stein and Ussuri releases of OOO.  I've already specifically tried and
 [[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
 
 #### Microarchitecture
-I chose Ivy Bridge for compute nodes because that was one of the last chip lines from Intel which offered very core-dense configurations in "lower-end" server CPUS - dual socket configurations.<br>
 [[Ivy Bridge|Servers: Ivy Bridge]] - So much cores!<br>
+I chose Ivy Bridge for compute nodes because that was one of the last chip lines from Intel which offered very core-dense configurations in "lower-end" server CPUS - dual socket configurations.<br>
 
-I'm using Westmere for control nodes because they have lower power options than Ivy Bridge, and can populate my [[HP blade enclosure|Servers: HP BLC7000 Blade Enclosure]] very cheaply.<br>
 [[Westmere|Servers: Nehalem Westmere EP]] - Low power hyperthreading.<br>
+I'm using Westmere for control nodes because they have lower power options than Ivy Bridge, and can populate my [[HP blade enclosure|Servers: HP BLC7000 Blade Enclosure]] very cheaply.<br>
 
 
 #### Server Platform
