@@ -17,19 +17,31 @@ Also to be "generally useful" the server units must be ready to be reliable stan
 
 ## Design Decisions
 #### Openstack On Openstack
-I'm using Stein which seems to have most mature OOO offering.  I've already specifically tried and given up on MAAS and especially Ubuntu.<br>
+I'm using Stein and Ussuri releases of OOO.  I've already specifically tried and given up on MAAS and especially Ubuntu.<br>
 [[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
 
 #### Microarchitecture
-I chose Ivy Bridge because that was one of the last chip lines from Intel which offered very core-dense configurations in "lower-end" server CPUS - dual socket configurations.<br>
+I chose Ivy Bridge for compute nodes because that was one of the last chip lines from Intel which offered very core-dense configurations in "lower-end" server CPUS - dual socket configurations.<br>
 [[Ivy Bridge|Servers: Ivy Bridge]] - So much cores!<br>
 
+I'm using Westmere for control nodes because they have lower power options than Ivy Bridge, and can populate my [[HP blade enclosure|Servers: HP BLC7000 Blade Enclosure]] very cheaply.<br>
+[[Westmere|Servers: Nehalem Westmere EP]] - Low power hyperthreading.<br>
+
+
 #### Server Platform
-[[Overcloud Servers|IAAS: Openstack Servers]] - The Full Monty.<br>
-[[Undercloud Servers|IAAS: Openstack Servers]] - Lower reliability and management requirements?  Haha, no, Monty this, too.<br>
+[[Openstack Servers|IAAS: Openstack Servers]]<br>
+Initially I had planned to use lower-criticality systems for my undercloud, but even there encountered disk and RAM reliability liabilities.  Now, every OpenStack component lives on some form of HPE Proliant server.
+
+[[bl460c Gen6 Blade|Servers: HP Proliant BL460c Gen6]]: Westmere-based, control nodes.<br>
+[[bl460c Gen8 Blade|Servers: HP Proliant BL460c Gen8]]: Ivy-Bridge-based, primary control nodes.<br>
+[[dl380p Gen8|Servers: HP Proliant DL380p Gen8]]: Ivy-Bridge-based, compute and storage nodes.<br>
+
+Undercloud currently resides on a dl380p G8, but would be more suited to live on a bl460c G6 with a storage blade.
 
 
 ## Physical
-[[Cooling|Servers: Cooling]]<br>
 [[Mini Cabinets|Servers: Mini Cabinets]]<br>
+[[c7000 Blade Enclosure|Servers: HP BLC7000 Blade Enclosure]]<br>
 [[Storage Chassis|Servers: External Storage Chassis]]<br>
+[[Cooling|Servers: Cooling]]<br>
+
