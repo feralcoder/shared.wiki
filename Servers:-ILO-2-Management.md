@@ -8,6 +8,10 @@
 # ILO 2
 Ouch.  
 
+## ILO Advanced License
+60-day key: 34T6L-4C9PX-X8D9C-GYD26-8SQWM
+
+
 ## Setup
 Initial setup can be done in 3 ways:
 - Via ILO IP override from Onboard Administrator GUI, _maybe_
@@ -40,10 +44,6 @@ Use IE (v1909 works)
 - Click Settings icon
     - Enter Compatibility View Settings
     - Add local ILO address to compatibility list
-
-## ILO
-### ILO Advanced License
-60-day key: 34T6L-4C9PX-X8D9C-GYD26-8SQWM
 
 ### Upgrade ILO Firmware
 Latest Version: 2.33<br>
