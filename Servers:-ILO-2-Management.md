@@ -38,7 +38,7 @@ As seen here... https://www.reddit.com/r/homelab/comments/ew75tn/i_dont_know_if_
 
 #### Testing on IE on XP on Hyper-V
 IE doesn't work.  Can't download Firefox...<br>
-[[Server Management: Windows XP VM]]<br>
+[[(private) Windows XP VM|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-Windows-XP-VM]]<br>
 
 #### Standalone Remote Console
 This isn't supposed to work for ILO 2, but worth a try...<br>
