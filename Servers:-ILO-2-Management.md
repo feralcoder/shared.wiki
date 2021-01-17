@@ -45,7 +45,7 @@ Use IE (v1909 works)
     - Enter Compatibility View Settings
     - Add local ILO address to compatibility list
 
-#### Upgrade ILO Firmware
+## Upgrade ILO Firmware
 Latest Version: 2.33<br>
 Filename: hp-firmware-ilo2-2.33-1.1.i386.rpm or CP035238.scexe<br>
 Download: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_01a3e5da76764ad896b364b31c<br>
