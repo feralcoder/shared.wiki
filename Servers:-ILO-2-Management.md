@@ -8,6 +8,15 @@
 # ILO 2
 Ouch.  
 
+### Setup
+Initial setup can be done in 3 ways:
+- Via ILO IP override from Onboard Administrator GUI, _maybe_
+    - This will work if ILO is set to DHCP
+    - This won't work if ILO is set to static IP
+    - Does not allow for Login / Password change (DBL CHECK THIS)
+- Via "connect server X" command in OA CLI
+- Via KVM connection
+
 
 ### Running IRC Console
 
