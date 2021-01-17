@@ -21,7 +21,7 @@ Initial setup can be done in 3 ways:
 - Via "connect server X" command in OA CLI
 - Via KVM connection
 
-### Setup Via Local CLI
+#### Setup Via Local CLI
 SSH into ILO 2, or connect via Onboard Administrator CLI with "connect server X"
 - Change password: "set /map1/accounts1/admin password=hpinvent"
 - Add user: "create /map1/accounts1 username=xxx password=yyyyyyyy group=admin,config,oemhp_vm,oemhp_rc,oemhp_power"
@@ -45,7 +45,7 @@ Use IE (v1909 works)
     - Enter Compatibility View Settings
     - Add local ILO address to compatibility list
 
-### Upgrade ILO Firmware
+#### Upgrade ILO Firmware
 Latest Version: 2.33<br>
 Filename: hp-firmware-ilo2-2.33-1.1.i386.rpm or CP035238.scexe<br>
 Download: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_01a3e5da76764ad896b364b31c<br>
@@ -60,7 +60,7 @@ This can be done a few ways:
     - In the ILO WebUI go to Administration tab
     - Browse to the firmware binary, send to ILO, wait.
 
-### ILO Console
+## ILO Console
 
 #### Integrated Remote Console
 Use IE (v1909 works)
