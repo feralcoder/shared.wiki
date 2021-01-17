@@ -36,6 +36,9 @@ Use Firefox < v80
 - set security.tls.version.fallback-limit=1
 - add ILO IP to insecure hosts: security.tls.insecure_fallback_hosts=192.168.1.213
 
+### ILO Advanced License
+60-day key: 34T6L-4C9PX-X8D9C-GYD26-8SQWM
+
 ### Upgrade Firmware
 Latest Version: 2.33<br>
 Filename: hp-firmware-ilo2-2.33-1.1.i386.rpm or CP035238.scexe<br>
