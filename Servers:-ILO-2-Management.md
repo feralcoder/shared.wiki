@@ -17,21 +17,24 @@ Initial setup can be done in 3 ways:
 - Via "connect server X" command in OA CLI
 - Via KVM connection
 
-### Web UI
-ILO 2 doesn't support TLS > 1.0.  Chrome disables TLS=1.0, and other browsers need massageing.
-
-Use Firefox.
-- open about:config
-- set security.tls.version.min=1
-- set security.tls.version.fallback-limit=1
-
 ### Setup Via Local CLI
 SSH into ILO 2, or connect via Onboard Administrator CLI with "connect server X"
 - Change password: "set /map1/accounts1/admin password=hpinvent"
 - Add user: "create /map1/accounts1 username=xxx password=yyyyyyyy group=admin,config,oemhp_vm,oemhp_rc,oemhp_power"
 - Disable DHCP (ILO will reset): "set map1/dhcpendpt1 EnabledState=no"
 - Set IP (ILO will reset): "set map1/enetport1/lanendpt1/ipendpt1 IPv4Address=192.168.1.213 SubnetMask=255.255.255.0"
-- Set System Name: "                           
+- Set System Name (ILO will reset): "set map1/enetport1 SystemName=merlin"
+
+
+
+### Web UI
+ILO 2 doesn't support TLS > 1.0.  Chrome disables TLS=1.0, and other browsers need massageing.
+
+Use Firefox. (still not good enough, left with "SSL_ERROR_BAD_MAC_ALERT")
+- open about:config
+- set security.tls.version.min=1
+- set security.tls.version.fallback-limit=1
+
 ### Running IRC Console
 
 
