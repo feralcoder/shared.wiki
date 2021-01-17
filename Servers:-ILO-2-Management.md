@@ -17,6 +17,14 @@ Initial setup can be done in 3 ways:
 - Via "connect server X" command in OA CLI
 - Via KVM connection
 
+### Web UI
+ILO 2 doesn't support TLS > 1.0.  Chrome disables TLS=1.0, and other browsers need massageing.
+
+Use Firefox.
+- open about:config
+- set security.tls.version.min=1
+- set security.tls.version.fallback-limit=1
+
 ### Setup Via Local CLI
 SSH into ILO 2, or connect via Onboard Administrator CLI with "connect server X"
 - Change password: "set /map1/accounts1/admin password=hpinvent"
