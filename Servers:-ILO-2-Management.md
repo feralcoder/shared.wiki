@@ -36,6 +36,25 @@ Use Firefox < v80
 - set security.tls.version.fallback-limit=1
 - add ILO IP to insecure hosts: security.tls.insecure_fallback_hosts=192.168.1.213
 
+Use IE (v1909 works)
+- Click Settings icon
+    - Enter Compatibility View Settings
+    - Add local ILO address to compatibility list
+- Log in to ILO
+- Start Integrated Remote Console
+    - Accept extension installations
+- To enable function keys disable protected mode:
+    - From control panel search for "group policy", open
+    - Click through to Protected Mode configuration
+        - COMPUTER CONFIGURATION > POLICIES > ADMNISTRATIVE TEMPLATES > WINDOWS COMPONENTS > INTERNET EXPLORER > INTERNET CONTROL PANEL > SECURITY PAGE > INTERNET ZONE
+        - Enable "TURN ON PROTECTED MODE" (yes, do this to disable...)
+        - Disable "PROTECTED MODE"
+    - Repeat for INTRANET ZONE
+    - Click Settings icon, select Internet Options
+        - Open Security tab
+        - Uncheck "Enable protected mode"
+    - Restart IE
+
 ### ILO Advanced License
 60-day key: 34T6L-4C9PX-X8D9C-GYD26-8SQWM
 
