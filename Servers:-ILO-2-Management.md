@@ -36,6 +36,23 @@ Use Firefox < v80
 - set security.tls.version.fallback-limit=1
 - add ILO IP to insecure hosts: security.tls.insecure_fallback_hosts=192.168.1.213
 
+### Upgrade Firmware
+Latest Version: 2.33<br>
+Filename: hp-firmware-ilo2-2.33-1.1.i386.rpm or CP035238.scexe<br>
+Download: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_01a3e5da76764ad896b364b31c<br>
+
+This can be done a few ways:
+- via CLI on linux server
+- via Web UI
+    - Download CP035238.scexe on Windows
+    - Extract scexe using 7-zip
+    - Extract the scexe_tmp file again
+    - Find ilo2_233.bin file within
+    - In the ILO WebUI go to Administration tab
+    - Browse to the firmware binary, send to ILO, wait.
+
+
+
 ### Running IRC Console
 
 
