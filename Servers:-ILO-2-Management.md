@@ -1,0 +1,36 @@
+
+
+
+
+
+
+
+# ILO 2
+Ouch.  
+
+
+### Running IRC Console
+
+
+#### Integrated Remote Console
+UNTESTED ON ILO 2.<br>
+This requires IE / Edge.<br>
+In security settings for each ILO IP, unblock popups and insecure content.<br>
+When opening IRC, the app file will prompt for an app to run it.  Select IE / Edge again.<br>
+It works!  For ILO 4.<br>
+
+#### IRC in Chrome:<br>
+Install IETab and ClickOnce<br>
+ClickOnce requires .NET 3.5<br>
+(and still no luck)<br>
+
+#### Try Sea Monkey, Pale Moon...<br>
+As seen here... https://www.reddit.com/r/homelab/comments/ew75tn/i_dont_know_if_anyone_is_interested_but_i_got_a/<br>
+
+#### Testing on IE on XP on Hyper-V
+IE doesn't work.  Can't download Firefox...<br>
+[[Server Management: Windows XP VM]]<br>
+
+#### Standalone Remote Console
+This isn't supposed to work for ILO 2, but worth a try...<br>
+This works for ILO 3, 4, and 5: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_bc8e3ffa59904ec3b505d9964d<br>
