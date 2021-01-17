@@ -22,6 +22,7 @@
 [[(private) Server Management|https://github.com/feralcoder/workstation/wiki/Server-Management]]<br>
 [[(private) BL460c Gen6 Management|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-bl460c-Gen6-Management]]<br>
 [[Servers: HP Proliant BL460c Gen6 Firmware and Utilities]]<br>
+[[Servers: ILO 2 Management]]<br>
 
 #### Server Specifics
 [[(private) Server Management: Server Details|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-Server-Details]]<br>
@@ -54,7 +55,7 @@ This server (the BL460c g6) has:
     - Virtual Connect: 2 physical NICs may become 8 virtual NICs
     - 2 of the VC NICs may be FCoE or iSCSI
 - 2 Mezzanine Slots
-- ILO 2 management
+- [[ILO 2|Servers: ILO 2 Management]]
 - Smart Array P410i
 - Internal USB + SD Card slot
 - Intel 5500 Chipset
@@ -72,8 +73,9 @@ These mezzanine card options are VC-enabled:
 A VC-enabled network module is required on each VC NIC to use this feature.<br>
 
 ## The Bads
-- The enclosure might be louder than the DL380p's.<br>
-- Limited to 2 SAS drives without expansion blade.<br>
-- Lower performance per-watt than G8 servers.<br>
-- Ilo 2<br>
+- The enclosure might be louder than the DL380p's.
+- Limited to 2 SAS drives without expansion blade.
+- Lower performance per-watt than G8 servers.
+- [[ILO 2|Servers: ILO 2 Management]]
+
 
