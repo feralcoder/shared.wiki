@@ -30,10 +30,11 @@ SSH into ILO 2, or connect via Onboard Administrator CLI with "connect server X"
 ### Web UI
 ILO 2 doesn't support TLS > 1.0.  Chrome disables TLS=1.0, and other browsers need massageing.
 
-Use Firefox. (still not good enough, left with "SSL_ERROR_BAD_MAC_ALERT")
+Use Firefox < v80
 - open about:config
 - set security.tls.version.min=1
 - set security.tls.version.fallback-limit=1
+- add ILO IP to insecure hosts: security.tls.insecure_fallback_hosts=192.168.1.213
 
 ### Running IRC Console
 
