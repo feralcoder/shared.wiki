@@ -36,7 +36,7 @@ Support Utility User Guide v1.15.0: https://support.hpe.com/hpesc/public/docDisp
 
 # Firmware
 ## Onboard Administrator
-Current Version: 4.96 (2020-10-05)<br>
+Current Version: 4.96 (2020-10-05):
 https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_361e4960991440bf9477444e42<br>
 Filename: firmware-oa-4.96-1.1.x86_64.rpm<br>
 SHA-256: 962545f29b31431670f2053f2f9ca00ccacf3f483e41401bc00d18b372867aa4<br>
