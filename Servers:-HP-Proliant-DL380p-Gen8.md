@@ -19,7 +19,7 @@
 [[(private) Server Management|https://github.com/feralcoder/workstation/wiki/Server-Management]]<br>
 [[(private) Server Management: dl380p Gen8 Management|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-dl380p-Gen8-Management]]<br>
 [[Servers: HP Proliant DL380p Gen8 Firmware and Utilities]]<br>
-
+[[Servers: ILO 4 Management]]<br>
 
 #### Server Specifics
 [[(private) Server Management: Server Details|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-Server-Details]]<br>
@@ -51,7 +51,8 @@ This server (the DL380p g8) has:
 - 2 PCI risers each supporting (2x8 + 1x16) PCI-E
 - 4x GB Ethernet OR 2x 10GB Ethernet
 - Intel C600 Chipset
-- ILO 4 management
+-[[ILO 4|Servers: ILO 4 Management]]<br>
+
 
 
 
