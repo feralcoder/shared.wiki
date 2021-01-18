@@ -80,6 +80,10 @@ Use IE (v1909 works)
         - Uncheck "Enable protected mode"
     - Restart IE
 
+#### Known Issues
+KB Sticky Funkyness: KB press-release codes don't always register.  So you may find your alt key is stuck pressed when you go to another window.  Hitting Alt doesn't release it, you need to find the offending window, click in it, bang your head on KB, and spill your coffee to fix.
+
+Limited GUI Bandwidth: I don't know the internals, but it seems EI has a bottlenecking critical path for all UI bandwidth.  The more ILO 2 consoles you have open, the more the video and input choke, making it more likely you'll miss key press windows on boot, for example.
 
 #### Also Try Sea Monkey, Pale Moon...<br>
 As seen here... https://www.reddit.com/r/homelab/comments/ew75tn/i_dont_know_if_anyone_is_interested_but_i_got_a/<br>
