@@ -51,7 +51,7 @@ This server (the DL380p g8) has:
 - 2 PCI risers each supporting (2x8 + 1x16) PCI-E
 - 4x GB Ethernet OR 2x 10GB Ethernet
 - Intel C600 Chipset
--[[ILO 4|Servers: ILO 4 Management]]<br>
+- [[ILO 4|Servers: ILO 4 Management]]
 
 
 
