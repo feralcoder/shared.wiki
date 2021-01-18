@@ -59,6 +59,7 @@ This can be done a few ways:
     - Find ilo2_233.bin file within
     - In the ILO WebUI go to Administration tab
     - Browse to the firmware binary, send to ILO, wait.
+    - If update hangs at 99% and then fails, try Firefox
 
 ## ILO Console
 
