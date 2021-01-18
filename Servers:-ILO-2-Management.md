@@ -1,5 +1,19 @@
+## Up-Links
+#### Public
+[[feralcoder Shared Top Level|Home]]<br>
+[[feralcoder IT|IT]]<br>
+[[Infrastructure as a Service]]<br>
+[[IAAS: Openstack Servers]]<br>
 
+#### Private
+[[(private) Top Level Wiki|https://github.com/feralcoder/workstation/wiki]]<br>
+[[(private) Feralcoder IT|https://github.com/feralcoder/workstation/wiki/feralcoder-IT]]<br>
 
+#### Related
+[[Servers: ILO 4 Management]]<br>
+[[Servers: HP Proliant BL460c Gen6]]<br>
+[[(private) BL460c Gen6 Management|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-bl460c-Gen6-Management]]<br>
+[[(private) BLC7000 Management|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-BLC7000-Management]]<br>
 
 
 
