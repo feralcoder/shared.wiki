@@ -18,9 +18,6 @@
 # Server Update Status
 [[(private) Server Management: bl460c Gen6 System Update Status|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-bl460c-Gen6-System-Update-Status]]
 
-# FROM dl380p page
-
-
 # Upstream Resources
 
 ## Firmware Downloads For RHEL7
@@ -29,6 +26,10 @@ https://support.hpe.com/hpesc/public/km/product/5194969/HPE-ProLiant-DL380p-Gen8
 
 ## Software Downloads For RHEL7
 https://support.hpe.com/hpesc/public/km/product/5194969/HPE-ProLiant-DL380p-Gen8-Server?ismnp=0&l5oid=5177957#t=DriversandSoftware&sort=relevancy&numberOfResults=25&f:@kmswsoftwaretypekey=[swt8000078]&f:@kmswtargetproductenvironmentlatest=[5194969_Red%20Hat%20Enterprise%20Linux%207%20Server]
+
+
+
+# FROM dl380p page
 
 
 # Do It To It
