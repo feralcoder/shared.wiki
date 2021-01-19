@@ -29,8 +29,6 @@ https://support.hpe.com/hpesc/public/km/product/5194969/HPE-ProLiant-DL380p-Gen8
 
 
 
-# FROM dl380p page
-
 
 # Do It To It
 
@@ -39,16 +37,26 @@ https://support.hpe.com/hpesc/public/km/product/5194969/HPE-ProLiant-DL380p-Gen8
 
 Use Service Pack for ProLiant (SPP) Version 2017.04.0 to update all firmware at once.<br>
 This software requires an active license...  Somebody somewhere has an active license right now...<br>
-https://www.brainattic.org/download/hpe-spp/Gen8.1/<br>
-Docs: https://www.brainattic.org/download/hpe-spp/Gen8.1/docs/<br>
+https://www.brainattic.org/download/hpe-spp/2017.04.0/<br>
 
 Host the iso somewhere for mounting via ILO.  Here, done:<br>
-http://192.168.1.82:8080/share/proliant_dl380p/P03093_001_spp-Gen8.1-SPPGen81.4.iso
+http://192.168.1.82:8080/share/proliant_bl460c_Gen6/871795_001_spp-2017.04.0-SPP2017040.2017_0420.14.iso<br>
 
 Firmware can be updated interactively or automatically:
 - mount the CD-ROM iso image from ILO virtual media (or burn to disk or USB and boot that way...)
 - catch the boot prompt (30s timeout) and select Interactive Firmware Update
     - or let it go to "Automatic" automatically
+
+
+
+
+## Network
+#### NC553M
+
+
+# FROM dl380p page
+
+
 
 ## Piecemeal Updates
 
