@@ -52,6 +52,14 @@ Firmware can be updated interactively or automatically:
 
 ## Network
 #### NC553M
+2014.04.01(29 Apr 2014)<br>
+Download: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_1d2356de48e44dbe96b053061a#tab-history<br>
+Filename: CP022701.scexe
+
+On target server execute:
+<pre>
+./firmware-nic-NC553M-CP022701.scexe
+</pre>
 
 
 # FROM dl380p page
