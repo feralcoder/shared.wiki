@@ -74,6 +74,8 @@ Filename: hp-firmware-smartarray-14ef73e580-6.64-2.i386.rpm (6.4 MB)<br>
   Boot into RH6, install 32-bit glibc: "yum install -y glibc.i686"<br>
   Mount USB with hp-firmware-smartarray-14ef73e580-6.64-2.i386.rpm file.<br>
   CD to directory with RPM.<br>
+
+Reference: https://serverfault.com/questions/912858/how-can-i-update-the-smartarray-p410i-firmware-on-a-dl360g6-the-usual-method-vi<br>
   <pre>
     mkdir smartarray-upgrade
     cp hp-firmware-smartarray-14ef73e580-6.64-2.i386.rpm smartarray-upgrade
