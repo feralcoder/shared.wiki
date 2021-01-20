@@ -62,6 +62,31 @@ On target server execute:
 </pre>
 
 
+## Storage
+
+#### Storage Controllers p410i
+Does not reliably upgrade from SPP...<br>
+6.64(B) (2015-10-01)<br>
+Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_5e52f965d84f41c2bb65d33b58<br>
+Filename: hp-firmware-smartarray-14ef73e580-6.64-2.i386.rpm (6.4 MB)<br>
+
+<pre>
+  Install RH6 onto host (maybe on key?).<br>
+  Boot into RH6, install 32-bit glibc: "yum install -y glibc.i686"<br>
+  Mount USB with hp-firmware-smartarray-14ef73e580-6.64-2.i386.rpm file.<br>
+  CD to directory with RPM.<br>
+  <pre>
+    mkdir smartarray-upgrade
+    cp hp-firmware-smartarray-14ef73e580-6.64-2.i386.rpm smartarray-upgrade
+    cd smartarray-upgrade
+    rpm2cpio hp-firmware-smartarray-14ef73e580-6.64-2.x86_64.rpm | cpio -id
+    cd usr/lib
+    ./hpsetup
+  </pre>
+  
+
+
+
 # FROM dl380p page
 
 
@@ -182,18 +207,6 @@ Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_cf50ab7b3c
   /usr/lib/x86_64-linux-gnu/hp-scexe-compat/CP025507.scexe
   [root@manhattan sdb]# /usr/lib/x86_64-linux-gnu/hp-scexe-compat/CP025507.scexe
 </pre>
-
-#### Storage Controllers p220i, p222, p420i, p420, p421, p721m, p822
-8.32(2 Nov 2017)<br>
-Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_42b6aa58956a438aa85bd73d0f&swEnvOid=4176
-<pre>
-  [root@manhattan sdb]# rpm -ql hp-firmware-smartarray-46a4d957a7-8.32-1.1.x86_64|grep setup
-  /usr/lib/x86_64-linux-gnu/hp-firmware-smartarray-46a4d957a7-8.32-1.1/.hpsetup
-  /usr/lib/x86_64-linux-gnu/hp-firmware-smartarray-46a4d957a7-8.32-1.1/hpsetup
-  /usr/lib/x86_64-linux-gnu/hp-firmware-smartarray-46a4d957a7-8.32-1.1/libhpsetup.so
-  [root@manhattan sdb]# /usr/lib/x86_64-linux-gnu/hp-firmware-smartarray-46a4d957a7-8.32-1.1/hpsetup
-</pre>
-
 
 ### Power Management
 3.3(D) (8 Oct 2015)<br>
