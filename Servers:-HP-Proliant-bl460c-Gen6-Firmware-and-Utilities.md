@@ -71,7 +71,7 @@ Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_5e52f965d8
 Filename: hp-firmware-smartarray-14ef73e580-6.64-2.i386.rpm (6.4 MB)<br>
 
   Install RH6 onto host (maybe on key?).<br>
-  Boot into RH6, install 32-bit glibc: "yum install -y glibc.i686"<br>
+  Boot into RH6, install 32-bit glibc: "yum install -y glibc.i686 libstdc++.i686"<br>
   Mount USB with hp-firmware-smartarray-14ef73e580-6.64-2.i386.rpm file.<br>
   CD to directory with RPM.<br>
 
