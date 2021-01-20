@@ -85,7 +85,7 @@ Reference: https://serverfault.com/questions/912858/how-can-i-update-the-smartar
     ./hpsetup
   </pre>
   
-
+YES!!!
 
 
 # FROM dl380p page
