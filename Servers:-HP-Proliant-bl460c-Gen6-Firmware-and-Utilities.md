@@ -70,7 +70,6 @@ Does not reliably upgrade from SPP...<br>
 Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_5e52f965d84f41c2bb65d33b58<br>
 Filename: hp-firmware-smartarray-14ef73e580-6.64-2.i386.rpm (6.4 MB)<br>
 
-<pre>
   Install RH6 onto host (maybe on key?).<br>
   Boot into RH6, install 32-bit glibc: "yum install -y glibc.i686"<br>
   Mount USB with hp-firmware-smartarray-14ef73e580-6.64-2.i386.rpm file.<br>
