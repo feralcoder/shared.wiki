@@ -19,7 +19,7 @@ While this storage might be exposed to my IAAS services, there should be no depe
 #### FreeNAS ZFS
 Based on Free BSD this is the real ZFS.  Not that wannabe Linux-flavored ZFS.
 
-I might also build ZFS on CentOS down the road.  While those would be spun from IAAS, they would then need to stand alone.
+I might also build ZFS on CentOS down the road.  While those would be spun from Openstack, they would then need to stand alone.
 
 #### Truly Bulletproof
 I only build on ECC-RAM-based systems.
