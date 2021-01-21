@@ -8,7 +8,7 @@ Oh, wow.  A wiki.
 ## [[feralcoder IT|IT]]
 [[My Private Cloud|IT: My Private Cloud]]<br>
 [[Server Cabinets|Servers: Mini Cabinets]]<br>
-[[Fileservers|Servers: Storage]]<br>
+[[Fileservers|Servers: Fileservers]]<br>
 [[Cooling|Servers: Cooling]]<br>
 
 ## [[Miscellaneous Projects]]
