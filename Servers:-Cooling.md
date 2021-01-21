@@ -9,9 +9,10 @@
 [[(private) Feralcoder IAAS|https://github.com/feralcoder/workstation/wiki/feralcoder-IAAS]]<br>
 
 ## Related
-[[IAAS: Openstack Undercloud Servers]]<br>
-[[IAAS: Openstack Overcloud Servers]]<br>
+[[IAAS: Openstack Servers]]<br>
 [[Servers: Mini Cabinets]]<br>
+[[Servers: HP BLC7000 Blade Enclosure]]<br>
+[[Servers: Fileservers]]<br>
 
 
 ### IMPORTANCE 
