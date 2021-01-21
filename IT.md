@@ -1,13 +1,13 @@
 ## Up Links
 #### Public
-[[feralcoder Shared Top Level|Home]]<br>
+[[feralcoder public Home|Home]]<br>
 
 #### Private
 [[(private) Top Level Wiki|https://github.com/feralcoder/workstation/wiki]]<br>
 [[(private) Feralcoder IT|https://github.com/feralcoder/workstation/wiki/feralcoder-IT]]<br>
 
 
-## [[My Private Cloud]]
+# [[My Private Cloud]]
 Rebuild from: [[Infrastructure as a Service]]<br>
 [[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
 
@@ -22,13 +22,18 @@ Built around HP Proliant dl380p Gen8 servers and ProCurve networking.  Perfect f
 ## [[Blade Enclosure|Servers: Blade Enclosure]]
 This thing is amazing for reducing cable madness and unifying management.  At the cost of noise and some hardware optionality.  Perfect for running OpenStack network and controller nodes.
 
-## [[Storage Servers|Servers: Storage]]<br>
+
+
+# [[Storage Servers|Servers: Storage]]<br>
+Not OpenStack storage, but standalone fileservers.  ZFS (FreeNAS (FreeBSD)).
+
 It has taken some iterations to arrive at a build that's reliable and high quality.  My performance requirements are lax enough that I can use old workstation-grade servers.  HP Z600 towers provide just enough ECC RAM to run ZFS, and just enough core count.
 
 The rest is about reliability - case quality, power supply, fans, etc, which HP delivers.   HP FTW, again.
 
-## [[Servers: Cooling]]
+# [[Servers: Cooling]]
 I've been forced to use enterprise servers ([[Servers: HP Proliant DL380p Gen8]]).<br>
 I need to really work to move heat out of that system, because those 2u fans are screamers.
 
-## [[Sabertooth X79 BIOS Update]]
+# [[Sabertooth X79 BIOS Update]]
+A monster enthusiast-class consumer motherboard.
