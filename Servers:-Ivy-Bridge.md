@@ -9,7 +9,7 @@ Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 [[Servers: Nehalem Westmere EP]]
 
 # Where Used
-[[IAAS: Openstack Servers]] (compute, ceph nodes)<br>
+[[IT: Openstack Servers]] (compute, ceph nodes)<br>
 [[Servers: HP Proliant DL380p Gen8]]<br>
 ~~[[Servers: Supermicro X9DRx-xx]]~~ (hack boxes, not approved for infrastructure)<br>
 
