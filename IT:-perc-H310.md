@@ -3,13 +3,30 @@
 
 
 
-
-
 ## Links
+#### Public
+[[feralcoder Shared Top Level|Home]]<br>
+[[feralcoder IT|IT]]<br>
+[[Servers: Openstack Servers]]<br>
+[[Servers: Fileserver]]<br>
+
+## KILL THESE
 [[feralcoder FreeNAS]]<br>
 [[LSI SAS Controller Specs]]<br>
 
-## How
+## LSI SAS Controller Specs
+
+LSI 9211:
+PCIe 2.0 (5Gbps) x8
+SAS (6Gbps) x8
+
+LSI 9361:
+PCIe 3.0 (10Gbps) x8
+SAS (6Gbps) x8
+1GB DDR3 Cache
+
+
+## Perc Crossflash to LSI HBA Mode
 
 #### UEFI
 https://ciamician.wordpress.com/2015/03/06/flashing-your-dell-perc-h310-to-it-firmware-uefi/<br/>
