@@ -25,7 +25,9 @@ Here we are.
 [[Fileservers|Servers: Fileservers]] - Hand-built utility boxes.<br>
 
 ## SuperMicro: Big Mistake
-I chose poorly to start, with the SuperMicro X9DRx-xx line of boards.  The specs are great, when they work they're great, but here is why I will never use SuperMicro again:<br>
+2 Years ago I had 15 reasons to think these boards were going to give me superpowers.  Now I have 45 reasons to never ever consider SuperMicro again, for anything.  
+
+The specs are great, when they work they're great, but here is why I will never use SuperMicro again:<br>
 - Fragile hardware.  More fragile than any home PC board. Believe.<br>
 - Memory compatibility stupidity.  Every board is super specific about its compatible memory list, and 'nearly identical' is sure to not work.
 - More memory insanity - to fill all slots you need LRDIMMs, but only a couple are listed for each MoBo...
@@ -51,3 +53,9 @@ The Intel Chipset C602 is more than enough for any home / small business / DIY n
   Active Management Technology 7.0 and Anti-Theft Technology
   HD Audio controller
 </pre>
+
+
+
+### IPMI
+https://www.supermicro.com/manuals/other/Embedded_BMC_IPMI.pdf<br>
+
