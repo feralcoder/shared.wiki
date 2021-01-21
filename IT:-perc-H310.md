@@ -7,7 +7,7 @@
 #### Public
 [[feralcoder Shared Top Level|Home]]<br>
 [[feralcoder IT|IT]]<br>
-[[Servers: Openstack Servers]]<br>
+[[IT: Openstack Servers]]<br>
 [[Servers: Fileservers]]<br>
 
 ## KILL THESE
