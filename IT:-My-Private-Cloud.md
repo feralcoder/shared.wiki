@@ -42,6 +42,5 @@ Undercloud currently resides on a dl380p G8, but would be more suited to live on
 ## Physical
 [[Mini Cabinets|Servers: Mini Cabinets]]<br>
 [[c7000 Blade Enclosure|Servers: HP BLC7000 Blade Enclosure]]<br>
-[[Storage Chassis|Servers: External Storage Chassis]]<br>
 [[Cooling|Servers: Cooling]]<br>
 
