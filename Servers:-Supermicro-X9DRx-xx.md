@@ -9,6 +9,8 @@
 [[(private) Feralcoder IAAS|https://github.com/feralcoder/workstation/wiki/feralcoder-IAAS]]<br>
 [[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
 
+### Supermicro X9DRx
+[[Servers: Supermicro X9DRx Memory Shopping]]<br>
 
 
 ## Background
