@@ -9,7 +9,6 @@ Oh, wow.  A wiki.
 [[My Private Cloud|IT: My Private Cloud]]<br>
 [[Server Cabinets|Servers: Mini Cabinets]]<br>
 [[Storage Servers|Servers: Storage]]<br>
-[[External Storage|Servers: External Storage Chassis]]<br>
 [[Cooling|Servers: Cooling]]<br>
 
 ## [[Miscellaneous Projects]]
