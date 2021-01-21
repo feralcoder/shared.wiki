@@ -1,7 +1,7 @@
 #### Up-Links
 Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 [[IT: My Private Cloud]]<br>
-[[feralcoder IT]]<br>
+[[feralcoder IT|IT]]<br>
 [[IT: Openstack Servers]]<br>
 
 
