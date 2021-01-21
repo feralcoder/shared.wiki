@@ -11,8 +11,7 @@
 ## Tasking
 #### Openstack
 [[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
-[[IAAS: Openstack Undercloud Servers]]<br>
-[[IAAS: Openstack Overcloud Servers]]
+[[IT: Openstack Servers]]<br>
 
 #### ZFS Storage
 [[Servers: Storage]]<br>
