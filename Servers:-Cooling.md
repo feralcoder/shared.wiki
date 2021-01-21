@@ -9,7 +9,7 @@
 [[(private) Feralcoder IAAS|https://github.com/feralcoder/workstation/wiki/feralcoder-IAAS]]<br>
 
 ## Related
-[[IAAS: Openstack Servers]]<br>
+[[IT: Openstack Servers]]<br>
 [[Servers: Mini Cabinets]]<br>
 [[Servers: HP BLC7000 Blade Enclosure]]<br>
 [[Servers: Fileservers]]<br>
