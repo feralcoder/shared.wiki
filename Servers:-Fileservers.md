@@ -17,7 +17,7 @@ That is, irreplaceable, not disposable.  I can afford to lose all of my other "i
 While this storage might be exposed to my IAAS services, there should be no dependency in either direction.
 
 #### FreeNAS ZFS
-Based on Free BSD this is the real ZFS.
+Based on Free BSD this is the real ZFS.  Not that wannabe Linux-flavored ZFS.
 
 I might also build ZFS on CentOS down the road.  While those would be spun from IAAS, they would then need to stand alone.
 
