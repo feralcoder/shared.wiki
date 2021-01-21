@@ -22,7 +22,7 @@ I'm using Stein and Ussuri releases of OOO on CentOS 8.  I've already specifical
 
 #### Microarchitecture
 [[Ivy Bridge|Servers: Ivy Bridge]] - So much cores!<br>
-I chose Ivy Bridge for compute nodes because that was one of the last chip lines from Intel which offered very core-dense configurations in "lower-end" server CPUS - dual socket configurations.<br>
+I chose Ivy Bridge for compute and storage nodes because that was one of the last chip lines from Intel which offered very core-dense configurations in "lower-end" server CPUS - dual socket configurations.<br>
 
 [[Westmere|Servers: Nehalem Westmere EP]] - Low power hyperthreading.<br>
 I'm using Westmere for control nodes because they have lower power options than Ivy Bridge, and can populate my [[HP blade enclosure|Servers: HP BLC7000 Blade Enclosure]] very cheaply.<br>
