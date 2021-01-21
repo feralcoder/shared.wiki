@@ -34,7 +34,7 @@ These don't have the storage or expansion options of the [[Proliant DL380p Gen8'
 
 
 ## Where Used
-[[IAAS: Openstack Servers]] (controller nodes)<br>
+[[IT: Openstack Servers]] (controller nodes)<br>
 
 ## The Goods
 Product Overview: https://support.hpe.com/hpesc/public/docDisplay?docLocale=en_US&docId=c03241047<br>
