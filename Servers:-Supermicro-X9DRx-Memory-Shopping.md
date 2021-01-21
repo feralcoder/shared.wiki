@@ -12,9 +12,6 @@
 
 
 
-Moved From: https://github.com/feralcoder/workstation/wiki/Supermicro-X9DRH-Memory-Shopping)
-
-
 # RAM
 https://www.supermicro.com/support/resources/mem.cfm<br>
 TLDR: LRDIMM's REQUIRED to fully populate these boards.  Diff't matches for each board!!!
