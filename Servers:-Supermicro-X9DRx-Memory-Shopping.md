@@ -1,6 +1,18 @@
+## Links
+#### Public
+[[feralcoder Shared Top Level|Home]]<br>
+[[feralcoder IT|IT]]<br>
+[[Servers: Supermicro X9DRx xx]]<br>
 
 
-(Moved From: https://github.com/feralcoder/workstation/wiki/Supermicro-X9DRH-Memory-Shopping)
+#### Private
+[[(private) Top Level Wiki|https://github.com/feralcoder/workstation/wiki]]<br>
+[[(private) Feralcoder IT|https://github.com/feralcoder/workstation/wiki/feralcoder-IT]]<br>
+[[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
+
+
+
+Moved From: https://github.com/feralcoder/workstation/wiki/Supermicro-X9DRH-Memory-Shopping)
 
 
 # RAM
