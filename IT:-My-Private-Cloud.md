@@ -29,7 +29,7 @@ I'm using Westmere for control nodes because they have lower power options than 
 
 
 #### Server Platform
-[[Openstack Servers|IAAS: Openstack Servers]]<br>
+[[IT: Openstack Servers]]<br>
 Initially I had planned to use lower-criticality systems for my undercloud, but even there encountered disk and RAM reliability liabilities.  Now, every OpenStack component lives on some form of HPE Proliant server.
 
 [[bl460c Gen6 Blade|Servers: HP Proliant BL460c Gen6]]: Westmere-based, control nodes.<br>
