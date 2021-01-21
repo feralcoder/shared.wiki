@@ -19,8 +19,7 @@ Because they're loud AF.
 Here we are.
 
 ## Where Used
-~~[[IAAS: Openstack Undercloud Servers]]~~<br>
-~~[[IAAS: Openstack Overcloud Servers]]~~<br>
+~~[[IT: Openstack Servers]]~~<br>
 [[ZFS Servers|Servers: Storage]] - Hand-built utility boxes.<br>
 
 ## SuperMicro: Big Mistake
