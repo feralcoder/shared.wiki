@@ -24,7 +24,7 @@ This thing is amazing for reducing cable madness and unifying management.  At th
 
 
 
-# [[Storage Servers|Servers: Storage]]<br>
+# [[Storage Servers|Servers: Fileservers]]<br>
 Not OpenStack storage, but standalone fileservers.  ZFS (FreeNAS (FreeBSD)).
 
 It has taken some iterations to arrive at a build that's reliable and high quality.  My performance requirements are lax enough that I can use old workstation-grade servers.  HP Z600 towers provide just enough ECC RAM to run ZFS, and just enough core count.
