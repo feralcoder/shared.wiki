@@ -1,8 +1,8 @@
 #### Up-Links
 Top Level Public Wiki: [[feralcoder shared|Home]]<br>
-One level up: [[Infrastructure as a Service]]
-[[feralcoder IT|IT]]<br>
-[[IAAS: Openstack Servers]]<br>
+[[IT: My Private Cloud]]<br>
+[[feralcoder IT]]<br>
+[[IT: Openstack Servers]]<br>
 
 
 #### Related
