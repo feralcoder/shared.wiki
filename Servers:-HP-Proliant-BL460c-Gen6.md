@@ -38,7 +38,7 @@ These are far less powerful per-watt than the [[Proliant DL380p Gen8's|Servers: 
 
 
 ## Where Used
-[[IAAS: Openstack Servers]] (controller nodes)<br>
+[[IT: Openstack Servers]] (controller nodes)<br>
 
 ## The Goods
 Product Overview: https://support.hpe.com/hpesc/public/docDisplay?docId=emr_na-c03235277<br>
