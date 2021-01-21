@@ -3,7 +3,7 @@
 [[feralcoder Shared Top Level|Home]]<br>
 [[feralcoder IT|IT]]<br>
 [[IT: My Private Cloud]]<br>
-[[IAAS: Openstack Servers]]<br>
+[[IT: Openstack Servers]]<br>
 
 #### Private
 [[(private) Top Level Wiki|https://github.com/feralcoder/workstation/wiki]]<br>
