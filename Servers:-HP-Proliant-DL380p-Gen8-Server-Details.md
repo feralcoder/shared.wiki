@@ -16,7 +16,7 @@
 [[(private) Feralcoder IAAS|https://github.com/feralcoder/workstation/wiki/feralcoder-IAAS]]<br>
 
 ## Server Details
-[[(private) OOO Server Details|https://github.com/feralcoder/workstation/wiki/OOO-Server-Details]]<br>
+[[(private) Server Details|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-Server-Details]]<br>
 [[(private) Proliant dl380p G8 System Update Status|https://github.com/feralcoder/workstation/wiki/OOO-dl380p-G8-System-Update-Status]]<br>
 [[(private) dl380p G8 RAM Inventory|https://github.com/feralcoder/workstation/wiki/OOO-dl380p-G8-RAM-Inventory]]<br>
 
