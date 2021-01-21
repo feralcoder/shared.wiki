@@ -7,7 +7,7 @@
 [[(private) Feralcoder IT|https://github.com/feralcoder/workstation/wiki/feralcoder-IT]]<br>
 
 
-# [[My Private Cloud]]
+# [[My Private Cloud|IT: My Private Cloud]]
 Rebuild from: [[Infrastructure as a Service]]<br>
 [[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
 
