@@ -1,8 +1,8 @@
 ## Links
 #### Public
 [[feralcoder Shared Top Level|Home]]<br>
-[[feralcoder IT|IT]]<br>
-[[Infrastructure as a Service]]<br>
+[[feralcoder IT]]<br>
+[[IT: My Private Cloud]]<br>
 
 #### Private
 [[(private) Top Level Wiki|https://github.com/feralcoder/workstation/wiki]]<br>
@@ -12,4 +12,3 @@
 
 ## Where Used
 [[Servers: Storage]] - Empty except for a perc controller.<br>
-Attach a [[Storage Chassis|Servers: External Storage Chassis]].<br>
