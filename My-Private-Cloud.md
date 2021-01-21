@@ -17,7 +17,7 @@ Also to be "generally useful" the server units must be ready to be reliable stan
 
 ## Design Decisions
 #### Openstack On Openstack
-I'm using Stein and Ussuri releases of OOO.  I've already specifically tried and given up on MAAS and especially Ubuntu.<br>
+I'm using Stein and Ussuri releases of OOO on CentOS 8.  I've already specifically tried and given up on MAAS and especially Ubuntu.<br>
 [[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
 
 #### Microarchitecture
