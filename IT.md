@@ -17,7 +17,7 @@ After many false starts with hardware, I've landed on HP Proliant servers, to sa
 
 
 ## [[Server Cabinets|Servers: Mini Cabinets]]
-Built around HP Proliant dl380p Gen8 servers.  Perfect for OpenStack compute and storage nodes.
+Built around HP Proliant dl380p Gen8 servers and ProCurve networking.  Perfect for OpenStack compute and storage nodes.
 
 ## [[Blade Enclosure|Servers: Blade Enclosure]]
 This thing is amazing for reducing cable madness and unifying management.  At the cost of noise and some hardware optionality.  Perfect for running OpenStack network and controller nodes.
