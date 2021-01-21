@@ -38,7 +38,6 @@ Here we are.
 
 ## Where Used
 [[IT: Openstack Servers]]<br>
-[[Servers: External Storage Chassis]] - Gutted and hacked, use for drive cages and backplanes?<br>
 
 ## The Goods
 Product Overview: https://support.hpe.com/hpesc/public/docDisplay?docId=emr_na-c03235277<br>
