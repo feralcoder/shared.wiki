@@ -48,7 +48,9 @@ This is where the Blades live.<br>
 ## Standardized Design
 #### Compute Nodes
 All compute servers use the same Flex-LOM module and NIC expansions, with identical cabinet cabling.<br>
-All have same SAS controller in same slot on same riser: a [[(private) perc H310|https://github.com/feralcoder/workstation/wiki/LSI-SAS-Controller-Specs]] [[(private) crossflashed|https://github.com/feralcoder/workstation/wiki/Perc-Crossflash]] into HBA mode.<br>
+All have same SAS controller in same slot on same riser: a [[IT: perc H310]] crossflashed into HBA mode.<br>
+
+ [[(private) perc H310|https://github.com/feralcoder/workstation/wiki/LSI-SAS-Controller-Specs]] [[(private) crossflashed|https://github.com/feralcoder/workstation/wiki/Perc-Crossflash]] into HBA mode.<br>
 
 #### Controller Nodes
 Currently the same as compute nodes, but will be moving to [[Proliant BL460c Gen6|Servers: HP Proliant BL460c Gen6]] blades.
