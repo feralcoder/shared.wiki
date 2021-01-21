@@ -7,7 +7,6 @@ Oh, wow.  A wiki.
 
 ## [[feralcoder IT|IT]]
 [[My Private Cloud|IT: My Private Cloud]]<br>
-[[Openstack on Openstack|Infrastructure as a Service]]<br>
 [[Server Cabinets|Servers: Mini Cabinets]]<br>
 [[Storage Servers|Servers: Storage]]<br>
 [[External Storage|Servers: External Storage Chassis]]<br>
