@@ -14,9 +14,8 @@
 [[IT: Openstack Servers]]<br>
 
 #### ZFS Storage
-[[Servers: Storage]]<br>
+[[Servers: Fileservers]]<br>
 I may eventually house ZFS storage servers and their external enclosures within.<br>
-[[External Storage Chassis (under construction)|Servers: External Storage Chassis]]<br>
 
 ## Cabinets Required
 Now that we're committed to datacenter servers, the only way to do this is with mini cabinets.  It brings many advantages, but has a setup hump...<br>
