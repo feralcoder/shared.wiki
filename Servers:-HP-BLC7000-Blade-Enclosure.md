@@ -34,5 +34,5 @@ This enclosure can house a combination of old and new blades: older, same, and n
 
 
 ## Where Used
-[[IAAS: Openstack Servers]]<br>
+[[IT: Openstack Servers]]<br>
 I'm planning to move the controller nodes onto [[BL460c Gen6 Blades|Servers: HP Proliant BL460c Gen6]]
