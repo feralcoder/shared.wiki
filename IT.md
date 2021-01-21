@@ -19,7 +19,7 @@ After many false starts with hardware, I've landed on HP Proliant servers, to sa
 ## [[Server Cabinets|Servers: Mini Cabinets]]
 Built around HP Proliant dl380p Gen8 servers and ProCurve networking.  Perfect for OpenStack compute and storage nodes.
 
-## [[Blade Enclosure|Servers: Blade Enclosure]]
+## [[Blade Enclosure|Servers: HP BLC7000 Blade Enclosure]]
 This thing is amazing for reducing cable madness and unifying management.  At the cost of noise and some hardware optionality.  Perfect for running OpenStack network and controller nodes.
 
 
@@ -35,5 +35,5 @@ The rest is about reliability - case quality, power supply, fans, etc, which HP 
 I've been forced to use enterprise servers ([[Servers: HP Proliant DL380p Gen8]]).<br>
 I need to really work to move heat out of that system, because those 2u fans are screamers.
 
-# [[Sabertooth X79 BIOS Update]]
+# [[Sabertooth X79|Servers: Sabertooth X79 BIOS Update]]
 A monster enthusiast-class consumer-grade motherboard, using the same CPU architecture as my OpenStack compute nodes.
