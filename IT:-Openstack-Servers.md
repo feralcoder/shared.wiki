@@ -73,4 +73,4 @@ Only HP drives will be attached to the Proliants' i410/i420 controllers, in the 
 
 EDIT - The Seagate 3TB ST3000NM0023 and 6TB STXXXXXXXX seems to be noise-neutral in the Proliants, WRT fans.
 
-Each dl380p server has a SAS controller on the PCI-E riser, a [[(private) perc H310|https://github.com/feralcoder/workstation/wiki/LSI-SAS-Controller-Specs]] [[(private) crossflashed|https://github.com/feralcoder/workstation/wiki/Perc-Crossflash]] into HBA mode.<br>
+Each dl380p server has a SAS controller on the PCI-E riser, a [[perc h310|IT: perc H310]] crossflashed into HBA mode.<br>
