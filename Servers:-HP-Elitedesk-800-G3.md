@@ -11,7 +11,7 @@
 
 
 ## Where Used
-~~[[IAAS: Openstack Undercloud Servers|IAAS: Openstack Servers]]~~ - Nope.  ECC and hardware RAID required.<br>
+~~[[IT: Openstack Undercloud Servers|IT: Openstack Servers]]~~ - Nope.  ECC and hardware RAID required.<br>
 
 ## The Goods
 I originally spec'd the Elitedesk 800 G3 for the Undercloud for these reasons:
