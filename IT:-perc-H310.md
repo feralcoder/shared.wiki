@@ -8,7 +8,7 @@
 [[feralcoder Shared Top Level|Home]]<br>
 [[feralcoder IT|IT]]<br>
 [[Servers: Openstack Servers]]<br>
-[[Servers: Fileserver]]<br>
+[[Servers: Fileservers]]<br>
 
 ## KILL THESE
 [[feralcoder FreeNAS]]<br>
