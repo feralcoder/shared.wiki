@@ -9,7 +9,7 @@ Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 [[Servers: Ivy Bridge]]
 
 # Where Used
-[[IAAS: Openstack Servers]] (controller nodes)<br>
+[[IT: Openstack Servers]] (controller nodes)<br>
 [[Servers: HP Proliant BL460c Gen6]]<br>
 
 # WHY Westmere
