@@ -2,7 +2,7 @@
 #### Public
 [[feralcoder Shared Top Level|Home]]<br>
 [[feralcoder IT|IT]]<br>
-[[Infrastructure as a Service]]<br>
+[[IT: My Private Cloud]]<br>
 [[Servers: HP Proliant BL460c Gen6]]<br>
 
 #### Private
