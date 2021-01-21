@@ -27,10 +27,16 @@ For now, the controllers live here, also.<br>
 [[HP Proliant DL380p Gen8 Firmware and Utilities|Servers: HP Proliant DL380p Gen8 Firmware and Utilities]]<br>
 
 #### Proliant BL460c G6 Blades
-For the controller nodes (future).<br>
+For the secondary controller nodes.<br>
 [[HP Proliant BL460c Gen6|Servers: HP Proliant BL460c Gen6]]<br>
 [[(private) HP Proliant BL460c G6 Management|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-bl460c-Gen6-Management]]<br>
 [[HP Proliant BL460c Gen6 Firmware and Utilities|Servers: HP Proliant bl460c Gen6 Firmware and Utilities]]<br>
+
+#### Proliant BL460c G8 Blades
+For the primary controller nodes.<br>
+[[HP Proliant BL460c Gen8|Servers: HP Proliant BL460c Gen8]]<br>
+[[(private) HP Proliant BL460c G8 Management|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-bl460c-Gen8-Management]]<br>
+[[HP Proliant BL460c Gen8 Firmware and Utilities|Servers: HP Proliant bl460c Gen8 Firmware and Utilities]]<br>
 
 #### BLC7000 Blade Enclosure
 This is where the Blades live.<br>
