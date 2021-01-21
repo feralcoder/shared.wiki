@@ -6,6 +6,7 @@ Oh, wow.  A wiki.
 [[Sewing]]<br>
 
 ## [[feralcoder IT|IT]]
+[[My Private Cloud|IT: My Private Cloud]]<br>
 [[Openstack on Openstack|Infrastructure as a Service]]<br>
 [[Server Cabinets|Servers: Mini Cabinets]]<br>
 [[Storage Servers|Servers: Storage]]<br>
