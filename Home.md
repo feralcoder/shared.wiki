@@ -8,6 +8,7 @@ Oh, wow.  A wiki.
 ## [[feralcoder IT|IT]]
 [[My Private Cloud|IT: My Private Cloud]]<br>
 [[Server Cabinets|Servers: Mini Cabinets]]<br>
+[[Blade Enclosure|Servers: HP BLC7000 Blade Enclosure]]<br>
 [[Fileservers|Servers: Fileservers]]<br>
 [[Cooling|Servers: Cooling]]<br>
 
