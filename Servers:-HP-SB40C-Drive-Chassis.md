@@ -13,8 +13,8 @@
 #### Related
 [[Servers: HP Proliant BL460c Gen6]]<br>
 [[Servers: HP Proliant BL460c Gen8]]<br>
-[[Servers: HP BL40C Drive Chassis]]<br>
 [[Servers: HP Proliant DL380p Gen8]]<br>
+[[Servers: HP BLC7000 Blade Enclosure]]<br>
 
 #### Enclosure Management
 [[(private) BLC7000 Management|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-BLC7000-Management]]<br>
