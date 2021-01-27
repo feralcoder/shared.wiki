@@ -80,5 +80,6 @@ The P410 family IS supported in hpsa.  So there are 2 options:
 - Replace p400 card with p410
     - Well-tested on internet
     - 1GB cache available (vs 256MB on p400)
+    - Configured arrays should migrate from old to new (Smart Array Drive Roaming)
 
 Info and source for cciss are here: http://cciss.sourceforge.net/<br>
