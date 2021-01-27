@@ -12,6 +12,7 @@
 
 #### Related
 [[Servers: HP BLC7000 Blade Enclosure]]<br>
+[[Servers: HP BL40C Drive Chassis]]<br>
 [[Servers: HP Proliant BL460c Gen6]]<br>
 [[Servers: HP Proliant DL380p Gen8]]<br>
 
