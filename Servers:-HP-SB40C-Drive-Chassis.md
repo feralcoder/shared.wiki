@@ -37,3 +37,12 @@ Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_7e4ae58f0d
 Version: 7.24 (2012-09-04)<br>
 
 Includes SmartArray P400 controller with 256 MB battery-backed write cache.<br>
+
+## Firmware Update
+
+#### On target system, in Linux:
+- Login as root.
+- Place the Smart Component in a temporary directory.
+- Execute the Smart Component: ./CP017698.scexe
+- Follow the directions.
+- Reboot.
