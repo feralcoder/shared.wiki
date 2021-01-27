@@ -67,3 +67,18 @@ Filename:  CP017698.scexe<br>
   </pre>
   
 YES!!!
+
+## P400 Not Supported in RHEL / CentOS 8!!!
+The cciss driver was removed in RHEL7.  The hpsa driver replaces it, but does not support any Smart Array P400 variants.
+
+The P410 family IS supported in hpsa.  So there are 2 options:
+- Add cciss driver to CentOS installs
+    - Found in elrepo
+    - Initrd / kernel updates required.
+        - Should be easy for undercloud
+        - Overcloud baremetals less certain
+- Replace p400 card with p410
+    - Well-tested on internet
+    - 1GB cache available (vs 256MB on p400)
+
+Info and source for cciss are here: http://cciss.sourceforge.net/<br>
