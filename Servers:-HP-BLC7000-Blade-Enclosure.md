@@ -13,6 +13,7 @@
 #### Related
 [[Servers: HP Proliant BL460c Gen6]]<br>
 [[Servers: HP Proliant BL460c Gen8]]<br>
+[[Servers: HP BL40C Drive Chassis]]<br>
 [[Servers: HP Proliant DL380p Gen8]]<br>
 
 #### Enclosure Management
