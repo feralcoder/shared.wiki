@@ -93,3 +93,14 @@ dnf install cciss -y
 </pre>
 
 #### Build CCISS Driver From Source
+SRPMs here: https://sourceforge.net/projects/cciss/files/cciss-4.6-source-rpms/<br>
+<pre>
+rpm -ihv cpq_cciss-4.6.20-22.src.rpm
+yum install -y rpm-build make kernel-devel kernel-headers wget
+cd /root/rpmbuild/SPECS
+# INSTALL BUNCHES OF OTHER STUFF, DOESN'T MATTER, THIS SRC RPM DOESN'T WORK WITH CentOS 8
+rpmbuild -bb cciss.spec
+</pre>
+
+#### Swap IT-Mode Perc H310 For P400
+No RAID1, will have to use software RAID.  Fine.
