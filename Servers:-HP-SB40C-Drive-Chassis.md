@@ -83,3 +83,13 @@ The P410 family IS supported in hpsa.  So there are 2 options:
     - Configured arrays should migrate from old to new (Smart Array Drive Roaming)
 
 Info and source for cciss are here: http://cciss.sourceforge.net/<br>
+
+#### Add CCISS Driver Via Elrepo
+NOTE: No cciss in CentOS8 elrepo!  This may change...
+<pre>
+rpm --import https://www.elrepo.org/RPM-GPG-KEY-elrepo.org
+dnf install https://www.elrepo.org/elrepo-release-8.el8.elrepo.noarch.rpm -y
+dnf install cciss -y
+</pre>
+
+#### Build CCISS Driver From Source
