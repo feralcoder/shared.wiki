@@ -33,16 +33,38 @@
 Product Overview: https://support.hpe.com/hpesc/public/docDisplay?docLocale=en_US&docId=c00910769<br>
 Quick Specs: https://support.hpe.com/hpesc/public/docDisplay?docLocale=en_US&docId=c04140242<br>
 Configuration and Utilities: https://support.hpe.com/hpesc/public/docDisplay?docLocale=en_US&docId=c00948884<br>
-Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_7e4ae58f0d9c42f6a3d47b587c<br>
-Version: 7.24 (2012-09-04)<br>
 
 Includes SmartArray P400 controller with 256 MB battery-backed write cache.<br>
 
 ## Firmware Update
+### Storage Controllers p410i
 
-#### On target system, in Linux:
+#### This procedure doesn't work in CentOS 8
 - Login as root.
 - Place the Smart Component in a temporary directory.
 - Execute the Smart Component: ./CP017698.scexe
 - Follow the directions.
 - Reboot.
+
+#### Do the upgrade in RHEL6 instead...
+Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_7e4ae58f0d9c42f6a3d47b587c<br>
+Version: 7.24 (2012-09-04)<br>
+Filename:  CP017698.scexe<br>
+
+  Extract CP017698.scexe, then extract inner file (using 7-Zip works).<br>
+  Copy this directory tree to a USB key.<br>
+
+  Install RH6 onto host (maybe on key?).<br>
+  Boot into RH6, install 32-bit glibc: "yum install -y glibc.i686 libstdc++.i686"<br>
+  Mount USB with hp-firmware-smartarray-14ef73e580-6.64-2.i386.rpm file.<br>
+  CD to directory with RPM.<br>
+
+Reference: https://serverfault.com/questions/912858/how-can-i-update-the-smartarray-p410i-firmware-on-a-dl360g6-the-usual-method-vi<br>
+  <pre>
+    mkdir smartarray-upgrade
+    cp CP017698 smartarray-upgrade
+    cd smartarray-upgrade/CP017698/
+    ./hpsetup
+  </pre>
+  
+YES!!!
