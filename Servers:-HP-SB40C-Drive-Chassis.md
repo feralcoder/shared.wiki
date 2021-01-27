@@ -37,7 +37,7 @@ Configuration and Utilities: https://support.hpe.com/hpesc/public/docDisplay?doc
 Includes SmartArray P400 controller with 256 MB battery-backed write cache.<br>
 
 ## Firmware Update
-### Storage Controllers p410i
+### Smart Array p400
 
 #### This procedure doesn't work in CentOS 8
 - Login as root.
