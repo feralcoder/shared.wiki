@@ -93,6 +93,7 @@ dnf install cciss -y
 </pre>
 
 #### Build CCISS Driver From Source
+NOPE: available SRPM doesn't build in CentOS 8<br>
 SRPMs here: https://sourceforge.net/projects/cciss/files/cciss-4.6-source-rpms/<br>
 <pre>
 rpm -ihv cpq_cciss-4.6.20-22.src.rpm
@@ -104,3 +105,6 @@ rpmbuild -bb cciss.spec
 
 #### Swap IT-Mode Perc H310 For P400
 This does not work, card not seen by server.
+
+#### Swap P410 For P400
+This looks like our only option.
