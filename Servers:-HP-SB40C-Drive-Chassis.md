@@ -103,4 +103,4 @@ rpmbuild -bb cciss.spec
 </pre>
 
 #### Swap IT-Mode Perc H310 For P400
-No RAID1, will have to use software RAID.  Fine.
+This does not work, card not seen by server.
