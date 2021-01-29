@@ -41,6 +41,7 @@ Here we are.
 
 ## The Goods
 Product Overview: https://support.hpe.com/hpesc/public/docDisplay?docId=emr_na-c03235277<br>
+Option Parts: https://support.hpe.com/hpesc/public/docDisplay?docLocale=en_US&docId=c03235291<br>
 
 Based on Intel [[Ivy Bridge|Servers: Ivy Bridge]] architecture.
 
