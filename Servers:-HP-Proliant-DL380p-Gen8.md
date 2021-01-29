@@ -94,15 +94,15 @@ If I have to quiet these servers more, I can run them open-case with my modified
 
 
 #### 10 Gbit PCIe Cards:
-593717-B21: HP NC523SFP 10Gb 2-port Server Adapter
-652503-B21: HP Ethernet 10Gb 2-port 530SFP Adapter
-656596-B21: HP Ethernet 10Gb 2-port 530T Adapter
-665249-B21: HP Ethernet 10Gb 2-port 560SFP+ Adapter
-614203-B21: HP NC552SFP 10Gb 2-port Ethernet Server Adapter
-516937-B21: HP 10 GbE PCI-e G2 Dual Port Network Interface Card
-716591-B21: HP Ethernet 10Gb 2-port 561T Adapter
-718904-B21: HP Ethernet 10Gb 2-port 570SFP+ Adapter
-728987-B21: HP Ethernet 10Gb 2-port 571SFP+ Adapter
+- 593717-B21: HP NC523SFP 10Gb 2-port Server Adapter
+- 652503-B21: HP Ethernet 10Gb 2-port 530SFP Adapter
+- 656596-B21: HP Ethernet 10Gb 2-port 530T Adapter
+- 665249-B21: HP Ethernet 10Gb 2-port 560SFP+ Adapter
+- 614203-B21: HP NC552SFP 10Gb 2-port Ethernet Server Adapter
+- 516937-B21: HP 10 GbE PCI-e G2 Dual Port Network Interface Card
+- 716591-B21: HP Ethernet 10Gb 2-port 561T Adapter
+- 718904-B21: HP Ethernet 10Gb 2-port 570SFP+ Adapter
+- 728987-B21: HP Ethernet 10Gb 2-port 571SFP+ Adapter
 
 #### 1 Gbit PCIe Cards:
 - 503746-B21: HP NC112T PCI Express Gigabit Server Adapter
