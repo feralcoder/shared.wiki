@@ -77,11 +77,36 @@ If I have to quiet these servers more, I can run them open-case with my modified
 
 
 ## Network
-FlexLOM options:<br>
-- 366FLR: 1 Gbit x4<br>Intel i350-T4v2<br>
-- 331FLR: 1 Gbit x4<br>Broadcom BCM5719<br>
-- 533FLR-T: 10 Gbit x2<br>FlexFabric, QLogic 57810S<br>
-   Broadcom Limited NetXtreme II BCM57810
-- 561FLR-T: 10 Gbit x2<br>HP Ethernet, Intel X540<br>
+#### 1 Gbit FlexLOM options:
+- 629135-B21: HP Ethernet 1Gb 4-port 331FLR Adapter (Broadcom BCM5719)
+- 665240-B21: HP Ethernet 1Gb 4-port 366FLR Adapter (Intel i350-T4v2)
+
+#### 10 Gbit FlexLOM options:
+- 647581-B21: HP Ethernet 10Gb 2-port 530FLR-SFP+ Adapter
+- 629142-B21: HP FlexFabric 10Gb 2-port 554FLR-SFP+ Adapter
+- 665243-B21: HP Ethernet 10Gb 2-port 560FLR-SFP+ Adapter
+- 629138-B21: HP FlexFabric 10Gb 2-port 526FLR-SFP+ Adapter
+- 700759-B21: HP FlexFabric 10Gb 2-port 533FLR-T Adapter (QLogic 57810S)
+- 700751-B21: HP FlexFabric 10Gb 2-port 534FLR-SFP+ Adapter
+- 700699-B21: HP Ethernet 10Gb 2-port 561FLR-T Adapter (Intel X540)
+- 717491-B21: HP Ethernet 10Gb 2-port 570FLR-SFP+ Adapter
+- 728992-B21: HP Ethernet 10Gb 2-port 571FLR-SFP+ Adapter
 
 
+#### 10 Gbit PCIe Cards:
+593717-B21: HP NC523SFP 10Gb 2-port Server Adapter
+652503-B21: HP Ethernet 10Gb 2-port 530SFP Adapter
+656596-B21: HP Ethernet 10Gb 2-port 530T Adapter
+665249-B21: HP Ethernet 10Gb 2-port 560SFP+ Adapter
+614203-B21: HP NC552SFP 10Gb 2-port Ethernet Server Adapter
+516937-B21: HP 10 GbE PCI-e G2 Dual Port Network Interface Card
+716591-B21: HP Ethernet 10Gb 2-port 561T Adapter
+718904-B21: HP Ethernet 10Gb 2-port 570SFP+ Adapter
+728987-B21: HP Ethernet 10Gb 2-port 571SFP+ Adapter
+
+#### 1 Gbit PCIe Cards:
+- 503746-B21: HP NC112T PCI Express Gigabit Server Adapter
+- 593722-B21: HP NC365T 4-port Ethernet Server Adapter
+- 647594-B21: HP Ethernet 1Gb 4-port 331T Adapter
+- 652497-B21: HP Ethernet 1Gb 2-port 361T Adapter
+- 615732-B21: HP Ethernet 1Gb 2-port 332T Adapter
