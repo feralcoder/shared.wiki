@@ -2,7 +2,7 @@
 #### Public
 [[feralcoder Shared Top Level|Home]]<br>
 [[feralcoder IT|IT]]<br>
-[[Infrastructure as a Service]]<br>
+[[IT: My Private Cloud]]<br>
 
 #### Private
 [[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>

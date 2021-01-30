@@ -8,7 +8,6 @@
 
 
 # [[My Private Cloud|IT: My Private Cloud]]
-Rebuild from: [[Infrastructure as a Service]]<br>
 [[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
 
 I'm building Openstack via OOO (Openstack-On-Openstack).  I started with Stein release, now on Ussuri.
