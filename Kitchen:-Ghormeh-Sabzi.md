@@ -48,3 +48,15 @@ This page: https://www.thedeliciouscrescent.com/persian-fresh-herb-stew-with-mea
 - Frozen or dried fenugreek leaves can be found in Indian and Middle Eastern stores. Dried fenugreek leaves are available online also.
 - It is best to use fresh herbs but may substitute with dried herbs. Ready made "Ghormeh Sabzi" dried herbs are available online.
 - Ghormeh sabzi tastes even better the next day.
+
+
+
+# Let's Do This!
+
+I don't get to use my food processor much - my kitchen space is way too small, and recipes calling for a processor tend to be more complicated than my kitchen can support.  I love it when I get a chance to break this little thing out.
+(Images: Herbs; Herbs in FP)
+This smells amazing!
+
+I didn't have a large onion, only a rather small one, so I added a large shallot.<br>
+(Images: Shallots and onions in ghee)
+
