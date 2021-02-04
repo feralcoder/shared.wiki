@@ -8,7 +8,7 @@
 [[Kitchen: Ghormeh Sabzi]]<br>
 
 ### Working From...
-This page:
+This page: https://www.thedeliciouscrescent.com/kofta-kebab-masala/
 
 ### Ingredients
 Koftas (Meatballs)
@@ -68,3 +68,12 @@ Finish
 - Scatter chopped cilantro leaves on the top. You may drizzle cream or whipped yogurt on top.
 - Serve this beef meatball curry with rice or flat bread. Enjoy!
 
+Notes
+- If you prefer to use fresh tomatoes for the gravy, chop and puree 1 pound of fresh tomatoes with the skin and seeds, along with 1 tablespoon tomato paste.
+- If using fresh tomatoes, you may skip addition of water in the recipe, and add the yogurt only after the tomatoes are very well cooked. Otherwise the yogurt will curdle and the gravy will not be smooth. I prefer to use grass fed whole milk yogurt.
+- You could also try using tomato paste (½ cup double concentrated good quality tomato paste + 2 cups water).
+- Use grated onion or grated zucchini for soft, juicy and moist meatballs.
+- Meatballs should be broiled or grilled quickly at high temperature to only brown the meat well on the exterior. If it takes too long, then the meatballs can become dry.
+- For a richer flavor or special occasions, drizzle some ghee or cream on the top, at the end of the cooking process.
+- Replace the breadcrumbs with chickpea flour to make gluten free kofta curry.
+- If you wanted to make these koftas on stove top, then try using a cast iron skillet and drain the fat.
