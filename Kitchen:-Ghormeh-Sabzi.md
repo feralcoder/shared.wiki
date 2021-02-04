@@ -7,6 +7,10 @@
 [[Kitchen: Maamoul Cookies]]<br>
 [[Kitchen: Kofta Curry]]<br>
 
+
+### Working From...
+This page: https://www.thedeliciouscrescent.com/persian-fresh-herb-stew-with-meat-and-kidney-beans/
+
 ### Ingredients
 - 4 cups parsley fresh
 - 3 cups cilantro fresh
