@@ -6,6 +6,8 @@
 ### Iranian / Indian / Middle-Eastern Dishes
 [[Kitchen: Ghormeh Sabzi]]<br>
 [[Kitchen: Kofta Curry]]<br>
+[[Kitchen: Sabzi Khordan]] (fresh herb platter)<br>
+
 
 ### Working From...
 This page: https://www.thedeliciouscrescent.com/maamoul-cookies/
