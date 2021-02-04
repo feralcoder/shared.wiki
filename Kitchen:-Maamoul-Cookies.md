@@ -59,3 +59,20 @@ Divide the date mass into 32 portions and roll them into smooth balls. Use oil o
 - Make sure to space them one to two inches apart. Bake for 15 to 20 minutes. Do not let the cookies over bake or turn too brown.
 - Well baked cookies will appear dry on the surface unlike the moist look of raw dough. Also, they will have a light tan.
 - Cool the well-baked Maamoul completely on a wire rack. Using a sieve dust some confectioner's sugar or a combination of the sugar with some almond meal. Store the Maamoul cookies in an airtight container.
+
+
+### Notes
+Fresh Dates:
+- If using dates that are not very soft, then place the chopped dates and add some water in a saucepan (start with 2 tablespoons water and add as needed). Dry dates may require more water.
+- Heat it at medium high and when the water bubbles, lower the heat and simmer. The dates should cooked down to a smooth and solid mass. Turn off the heat and allow to cool.
+
+Ready Made Date Paste:
+- You can use one packet of pressed dates (no more than 13 oz) available online or middle-eastern stores. Do make sure to look for any pits. I have always found a small fragment of a pit in the ready made date paste. And it can be dangerous if left in the filling.
+- The date paste can be a bit sticky to work with. Application of some oil to the palms or using safe food prep gloves may help while shaping the date paste.
+
+Ghee or Butter:
+- Traditionally butter or ghee is used for these cookies. 
+- I prefer using ghee for making these mamoul as it imparts a nice nutty flavor. Ghee is quite easy to make from butter - check it out in the recipe notes for these Nan-e Nokhodchi cookies.
+
+Healthier Substitution:
+- You can substitute half the flour with whole wheat pasty flour with absolutely no difference in taste.
