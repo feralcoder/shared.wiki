@@ -4,9 +4,9 @@
 [[Kitchen and Bar]]<br>
 
 ### Iranian / Indian / Middle-Eastern Dishes
-[[Kitchen: Maamoul Cookies]]<br>
 [[Kitchen: Kofta Curry]]<br>
 [[Kitchen: Sabzi Khordan]] (fresh herb platter)<br>
+[[Kitchen: Maamoul Cookies]]<br>
 
 
 ### Working From...
