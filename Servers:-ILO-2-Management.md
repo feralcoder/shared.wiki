@@ -44,6 +44,13 @@ SSH into ILO 2, or connect via Onboard Administrator CLI with "connect server X"
 - Set IP (ILO will reset): "set map1/enetport1/lanendpt1/ipendpt1 IPv4Address=192.168.1.213 SubnetMask=255.255.255.0"
 - Set System Name (ILO will reset): "set map1/enetport1 SystemName=merlin"
 
+#### Access Problems
+Sometimes CLI connections via OA don't work, giving an "CLI Connection Limit" error, even after the blade's been unpowered for a long period.  I don't know what causes this, but it may be buggy firmware combined with odd user settings.  Here is a fix which has worked for me:
+- Set the Security Override switch (Maintenance Switch #1) to on.
+- Connect to the ILO IP address via WebUI.
+    - Upgrade firmware
+    - Delete extra users
+- Test now.
 
 
 ## Web UI
