@@ -47,7 +47,7 @@ SSH into ILO 2, or connect via Onboard Administrator CLI with "connect server X"
 
 
 ## Web UI
-ILO 2 doesn't support TLS > 1.0.  Chrome disables TLS=1.0, and other browsers need massageing.
+ILO 2 doesn't support TLS > 1.0.  Chrome disables TLS=1.0, and other browsers need massaging.
 
 Use Firefox < v80
 - open about:config
