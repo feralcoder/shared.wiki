@@ -76,6 +76,8 @@ This can be done a few ways:
     - Browse to the firmware binary, send to ILO, wait.
     - If update hangs at 99% and then fails, try Firefox
 
+ISSUES: Some versions of firmware fail to finish flashing in IE.  The fix is to flash via firefox.
+
 ## ILO Console
 
 #### Integrated Remote Console
