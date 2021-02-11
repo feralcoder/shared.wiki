@@ -54,7 +54,7 @@ Firmware can be updated interactively or automatically:
 #### NC553M
 NOTE: Must be run from RHEL 6!<br>
 
-2014.04.01(29 Apr 2014)<br>
+4.2.401.20 - 2014.04.01(29 Apr 2014)<br>
 Download: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_1d2356de48e44dbe96b053061a#tab-history<br>
 Filename: CP022701.scexe
 
@@ -63,6 +63,7 @@ On target server execute:
 ./firmware-nic-NC553M-CP022701.scexe
 </pre>
 
+The update script doesn't output anything if the card is already up to date.  Watch during boot for Emulex version.
 
 ## Storage
 
