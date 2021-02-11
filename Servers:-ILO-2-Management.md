@@ -37,6 +37,7 @@ Initial setup can be done in 3 ways:
 
 #### Setup Via Local CLI
 SSH into ILO 2, or connect via Onboard Administrator CLI with "connect server X"
+- If connecting via Onboard Administrator, don't forget the "-oHostKeyAlgorithms=+ssh-dss"!
 - Add user: "create /map1/accounts1 username=admin password=hpinvent group=admin,config,oemhp_vm,oemhp_rc,oemhp_power"
 - Change password: "set /map1/accounts1/admin password=hpinvent"
 - Disable DHCP (ILO will reset): "set map1/dhcpendpt1 EnabledState=no"
