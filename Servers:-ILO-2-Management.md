@@ -51,6 +51,7 @@ Sometimes CLI connections via OA don't work, giving an "CLI Connection Limit" er
     - Upgrade firmware
     - Delete extra users
 - Test now.
+- Reset Security Override switch to off.
 
 
 ## Web UI
