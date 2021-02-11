@@ -52,6 +52,7 @@ Firmware can be updated interactively or automatically:
 
 ## Network
 #### NC553M
+NOTE: Must be run from RHEL 6!
 2014.04.01(29 Apr 2014)<br>
 Download: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_1d2356de48e44dbe96b053061a#tab-history<br>
 Filename: CP022701.scexe
@@ -81,7 +82,7 @@ Reference: https://serverfault.com/questions/912858/how-can-i-update-the-smartar
     cp hp-firmware-smartarray-14ef73e580-6.64-2.i386.rpm smartarray-upgrade
     cd smartarray-upgrade
     rpm2cpio hp-firmware-smartarray-14ef73e580-6.64-2.x86_64.rpm | cpio -id
-    cd usr/lib
+    cd usr/lib/i386-linux-gnu/hp-firmware-smartarray-*/
     ./hpsetup
   </pre>
   
