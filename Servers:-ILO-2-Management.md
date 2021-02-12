@@ -42,8 +42,8 @@ SSH into ILO 2, or connect via Onboard Administrator CLI with "connect server X"
 - Change password: "set /map1/accounts1/admin password=hpinvent"
 - Disable DHCP (ILO will reset): "set map1/dhcpendpt1 EnabledState=no"
 - Set System Name (ILO will reset): "set map1/enetport1 SystemName=merlin"
-- # THE FOLLOWING IS BEST DONE VIA GUI OR DIRECT SSH - Onboard Administrator hangs a long time before freeing session after IP change...
-- Set IP (ILO will reset): "set map1/enetport1/lanendpt1/ipendpt1 IPv4Address=192.168.1.213 SubnetMask=255.255.255.0"
+- THE FOLLOWING IS BEST DONE VIA GUI OR DIRECT SSH - Onboard Administrator hangs a long time before freeing session after IP change...<br>
+  Set IP (ILO will reset): "set map1/enetport1/lanendpt1/ipendpt1 IPv4Address=192.168.1.213 SubnetMask=255.255.255.0"
 
 
 #### Access Problems
