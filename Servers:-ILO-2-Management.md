@@ -42,9 +42,9 @@ SSH into ILO 2, or connect via Onboard Administrator CLI with "connect server X"
 - Change password: "set /map1/accounts1/admin password=hpinvent"
 - Disable DHCP (ILO will reset): "set map1/dhcpendpt1 EnabledState=no"
 - Set System Name (ILO will reset): "set map1/enetport1 SystemName=merlin"
-- THE FOLLOWING IS BEST DONE VIA GUI OR DIRECT SSH - Onboard Administrator hangs a long time before freeing session after IP change...<br>
-  Set IP (ILO will reset): "set map1/enetport1/lanendpt1/ipendpt1 IPv4Address=192.168.1.213 SubnetMask=255.255.255.0"
+- Set IP (ILO will reset): "set map1/enetport1/lanendpt1/ipendpt1 IPv4Address=192.168.1.213 SubnetMask=255.255.255.0"
 
+The IP change is best done from direct SSH or GUI - Onboard Administrator hangs a long time before freeing session after IP change...<br>
 
 #### Access Problems
 Sometimes CLI connections via OA don't work, giving an "CLI Connection Limit" error, even after the blade's been unpowered for a long period.  I don't know what causes this, but it may be buggy firmware combined with odd user settings.  Here is a fix which has worked for me:
