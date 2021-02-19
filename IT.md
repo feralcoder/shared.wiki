@@ -8,7 +8,9 @@
 
 
 # [[My Private Cloud|IT: My Private Cloud]]
-[[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
+My cloud will be OpenStack.  The installation is a system of its own...<br>
+[[(private) Kolla-Ansible|https://github.com/feralcoder/workstation/wiki/Kolla-Ansible]] is the way going forward.<br>
+[[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]] is abandoned.<br>
 
 I'm building Openstack via OOO (Openstack-On-Openstack).  I started with Stein release, now on Ussuri.
 
