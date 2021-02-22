@@ -19,6 +19,7 @@ Oh, wow.  A wiki.
 
 ## Code & Electronics
 [[Automation Everywhere]] (placeholder)<br>
+[[Getting Started With Linux]]<br>
 
 ## Wiki Management
 [[Wiki Management]]<br>
