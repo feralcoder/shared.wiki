@@ -52,3 +52,13 @@ There is also value in diversifying.  Ubuntu's great for a laptop that you'll ca
 CentOS can be confining and slow with updates, but Fedora is expansive and responsive to users' needs.  Using these together can be a good way to go.
 
 If you really must use Ubuntu in places for the user experience, then maybe your more serious work should be on Debian.
+
+### Usage Notes
+Unfortunately, there are a few gotchas and caveats needing documentation...
+
+#### CentOS 8.3
+The most notable issue with CentOS 8.3 is that since release, the download mirrors for updates has shut down, and this breaks the installation.  Go [[here|https://www.networkshinobi.com/centos-8-error-setting-up-base-repository/]] for a fix when you can't install from the USB stick.  I've found the mirror "mirror.liquidtelecom.com/centos/8/BaseOS/x86_64/os/" works well.  This is the result of engineering politics, noted next:
+
+CentOS is moving upstream of RedHat for internal technical needs, and is becoming a defacto arm of RedHat engineering.  The end is nigh, and the fallout is already being felt.  Their support window for releasing updates has been moved from 2029 to 2021!  This isn't apocalypse for CentOS users, as two new projects, Alma Linux and Rocky Linux, are spinning up to become the next RedHat Enterprise Linux clones.  Stay tuned.
+
+CentOS 8.2 is not the way to go - it's so old that it does a minimal installation from USB, and then you have to install everything you need after you're up and running.  This may leave you with some lurches in configuration and I'm not confident in the outcome.
