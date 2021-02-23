@@ -49,6 +49,6 @@ There is value to keeping it all in the family.  You'll encounter the same probl
 There is also value in diversifying.  Ubuntu's great for a laptop that you'll carry around.  CentOS is great for a system that you're building to support your IT infrastructure that might be in place for many years.  If you need all those use cases in one system, you might go with Debian or Fedora.
 
 #### Recommendations
-CentOS can be confining and slow with updates, but Fedora is expansive.  Using these together can be a good way to go.
+CentOS can be confining and slow with updates, but Fedora is expansive and responsive to users' needs.  Using these together can be a good way to go.
 
 If you really must use Ubuntu in places for the user experience, then maybe your more serious work should be on Debian.
