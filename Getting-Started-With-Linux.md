@@ -46,7 +46,7 @@ Differences between upstream-downstream distributions in the same family can be 
 #### Staying In Family
 There is value to keeping it all in the family.  You'll encounter the same problems here and there.  Scripts you build to do something on one system can be repurposed onto other systems, sometimes even across release versions within a distribution, or between distributions within a family.  You might be able to find a Fedora package to install something not available in CentOS.  And you might be able to replace a buggy Ubuntu package with a more stable Debian one.
 
-There is also value in diversifying.  Ubuntu's great for a laptop that you'll carry around.  CentOS is great for a system that you're building to support your IT infrastructure that might be in place for many years.  If you need both in one, you might go with Debian or Fedora.
+There is also value in diversifying.  Ubuntu's great for a laptop that you'll carry around.  CentOS is great for a system that you're building to support your IT infrastructure that might be in place for many years.  If you need all those use cases in one system, you might go with Debian or Fedora.
 
 #### Recommendations
 CentOS can be confining, but Fedora is expansive.  Using these together can be a good way to go.
