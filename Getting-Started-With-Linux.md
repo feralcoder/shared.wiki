@@ -13,6 +13,17 @@ Linux is the union of the Linux kernel, given to us by Linus Torvalds and an exp
 
 INTEGRATE THIS:<br>
 https://opensource.google/community/affiliations/<br>
+https://opensource.com/resources/organizations<br>
+https://github.com/collections/open-source-organizations<br>
+https://en.wikipedia.org/wiki/List_of_free_and_open-source_software_organizations<br>
+https://opensource.org/membership<br>
+https://www.linuxfoundation.org/en/resources/open-source-guides/participating-in-open-source-communities/<br>
+https://livablesoftware.com/study-open-source-foundations/<br>
+https://summerofcode.withgoogle.com/archive/2020/organizations/<br>
+https://www.fastly.com/open-source<br>
+https://thenewstack.io/survey-open-source-programs-are-a-best-practice-among-large-companies/<br>
+https://www.immagic.com/eLibrary/ARCHIVES/GENERAL/OPTAR_US/O051219W.pdf<br>
+
 
 ### Blurring the Lines
 Linux was born from big the products of industy, education, and government initiatives, where "code freedom" was sometimes an accidental treasure. UNIX was developed by AT&T's Bell Labs, with initial collaboration with General Electric and MIT, and then spread like wildfire across academia and industry, due to an interesting coincidence of anti-trust legality and forced code-sharing ([[IEEE-SPECTRUM: birth-of-unix|https://spectrum.ieee.org/tech-history/cyberspace/the-strange-birth-and-long-life-of-unix]]).  Later, the University of California brought a major expansion and revitalization of the ecosystem with BSD (Berkely Software Distribution), and in the 90's also began decades of legal battles for ownership in the Unix industry.
