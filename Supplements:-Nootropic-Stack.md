@@ -131,3 +131,11 @@ Aids in synthesis of acetylcholine.<br>
 Cytidine converts to uridine, a necleotide important to neural membrane synthesis.<br>
 Boosts other nootropics, especially racetams.<br>
 Dosage: 250 - 750 mg / day.<br>
+
+#### Alpha-Glyceryl Phosphoryl (AGP-)Choline (or Alpha-GPC)
+Precursor to Acetylcholine and Phosphatadylcholine - acetylcholine is actually a byproduct of other AGPC metabolism.<br>
+Easily crosses blood-brain barrier.<br>
+AGPC itself has benefits aside from Acetylcholine synthesis, including HGH production, increasing workout energy and muscle recovery.<br>
+Serves as a reservoir for Acetylcholine in the blood, and boosts nerve growth factor receptors in the brain.<br>
+Can slow degenerative brain diseases by protecting brain cells from catabolic processes.<br>
+Dosage : 600 mg
