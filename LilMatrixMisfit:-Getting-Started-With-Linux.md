@@ -69,4 +69,4 @@ CentOS is moving from downstream to upstream of RedHat for internal technical ne
 CentOS 8.2 is not the way to go - it's so old that it does a minimal installation from USB, and then you have to install everything you need after you're up and running.  This may leave you with some lurches in configuration and I'm not confident in the outcome.
 
 #### Ubuntu 20.04
-I don't have any experience running this one.  I'll have to learn it's quirks before I can help work through them.
+I don't have any experience running this one.  I'll have to learn its quirks before I can help work through them.
