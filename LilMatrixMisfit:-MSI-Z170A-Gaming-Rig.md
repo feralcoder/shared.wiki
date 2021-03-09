@@ -22,6 +22,8 @@ KabyLake comes with HD630 graphics over SkyLake's HD530.  If you're running a ga
 
 KabyLake does squeeze out faster cycles, at a high price premium for the top chips in each line.<br>
 
+This motherboard does not run KabyLake by default, but Kaby is 100% supported afte a BIOS upgrade.
+
 ### Upgrade the BIOS
 Details here: https://forums.tomshardware.com/threads/will-my-z170a-motherboard-support-kaby-lake-processors.3107431/<br>
 Version A.B released on 2016-10-18 is required for Kaby Lake processors.<br>
