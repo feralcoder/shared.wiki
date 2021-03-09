@@ -6,7 +6,7 @@ Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 ## Notes on Buying Used
 Low power chips age better than hot chips.<br>
 Generally: People sell low power chips because they want faster.  People sell high power chips because they become buggy.<br>
-Overclockable chips are a giant liability - overclockers aren't known for being cautious.<br>
+Overclockable chips are a giant liability - overclockers aren't known for being cautious with heat.<br>
 NEVER buy used PC components from an eBay seller with < 99.5% reputation.<br>
 
 ## MSI Support
