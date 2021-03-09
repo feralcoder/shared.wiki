@@ -45,6 +45,6 @@ Add up to 20% for speeds up to 2666MHz.
 
 ## Overclocking
 To support CPU overclocking you need a processor ending in "K".<br>
-This BIOS comes with XMP, so memory overclocking is also possible.<br>
+This mobo's BIOS comes with XMP, so memory overclocking is also possible.<br>
 
 Do not attempt either without an abundance of cooling!  You should also find your temperature sensors in Windows and keep an eye on them until you have a good sense of the heat baseline under different operating conditions.<br>
