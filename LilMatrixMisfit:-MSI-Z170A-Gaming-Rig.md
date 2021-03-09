@@ -3,7 +3,33 @@ Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 [[feralcoder IT|IT]]<br>
 [[LilMatrixMisfit]]<br>
 
+## MSI Support
+Download firmware, check RAM compatibility...<br>
+https://www.msi.com/Motherboard/support/Z170A-KRAIT-GAMING.html#support-cpu<br>
+Manual: https://download.msi.com/archive/mnu_exe/E7984v2.0.zip<br>
+Utilities: https://www.msi.com/Motherboard/support/Z170A-KRAIT-GAMING.html#down-driver&Win10%2064<br>
 
-#### Related
-[[Servers: SkyLake KabyLake]]
+## SkyLake or KabyLake?
+[[Servers: SkyLake KabyLake]]<br>
+<br>
+KabyLake comes with HD630 graphics over SkyLake's HD530.  If you're running a gaming rig, you'll bring your own graphics, so...<br>
+KabyLake does squeeze out faster cycles, at a high premium for the top chips in each line.<br>
 
+### Upgrade the BIOS
+Details here: https://forums.tomshardware.com/threads/will-my-z170a-motherboard-support-kaby-lake-processors.3107431/<br>
+Version A.B released on 2016-10-18 is required for Kaby Lake processors.<br>
+Version A.F comes with numerous compatibility improvements:<br>
+https://download.msi.com/bos_exe/mb/7984vAF.zip
+
+## Memory
+While the SkyLake / KabyLake family support both DDR3 / DDR4 DIMMs, this motherboard only supports DDR4.  The fastest RAM these CPU's support, by default, are:<br>
+SkyLake: DDR4-2133 1.2 V<br>
+KabyLake: DDR4-2400 1.2 V<br>
+
+This MSI board does support faster RAM, I don't know if XMP is required to enable this.  In any case, it sounds trivial, by forum posts.
+
+## Overclocking
+To support CPU overclocking you need a processor ending in "K".<br>
+This BIOS comes with XMP, so memory overclocking is possible.<br>
+
+Do not attempt either without an abundance of cooling!  You should also find your temperature sensors in Windows and keep an eye on them until you have a good sense of the heat baseline under different operating conditions.<br>
