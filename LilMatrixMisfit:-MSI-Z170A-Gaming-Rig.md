@@ -33,7 +33,7 @@ While the SkyLake / KabyLake family support both DDR3 / DDR4 DIMMs, this motherb
 - SkyLake: DDR4-2133 1.2 V<br>
 - KabyLake: DDR4-2400 1.2 V<br>
 
-This MSI board does support faster RAM, and it sounds trivial, by the forum posts.<br>
+This MSI board does support faster RAM, and it sounds trivial, by the forum posts.  I'm unsure how linearly these faster speeds translate to faster operation.<br>
 
 Current used RAM prices (2021-03-09) are way up since Covid.  Average minimum eBay prices for a 2133MHz DDR4 stick are:
 - 16GB: $55 (HARD TO FIND COMPATIBLE STICKS)
