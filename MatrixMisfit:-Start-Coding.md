@@ -42,7 +42,9 @@ PHP, Go, R, Ruby, Scala, Rust...  All are well-supported in any Linux distributi
 The Python project maintains a great tutorial on its own site:<br>
 https://docs.python.org/3/tutorial/appetite.html
 
-## Source Controlling Your Code
+
+
+# Source Controlling Your Code
 As you write larger and more complex programs it becomes increasingly challenging to keep track of which changes you made for what reasons, for testing or reversion.  As you start to collaborate this problem increases expenentially.  This is what version control is all about.
 
 The basic idea is that a coder does some amount of local work, and then commits batches of related changes as a unit, with some description of the changes, to a central repository.  This repository may be shared with a team to facilitate coordinated integration of everybody's work, or it may be a tool to help a solo developer organize, test, roll back, and deploy their own work.
@@ -52,7 +54,7 @@ There are some options here, with small and big differences...  I'll vote Git ev
 ### Git
 Git is a distributed system - instead of there being a single central repository, there may be many peer repos.  An organization could, and often does, enforce some form of centralization, EG a single central repo which all developers ultimately commit to, but this is convention and definitely not required.  This distributed nature would allow team-mates to commit changes directly between their own local repos.  Some examples of where this model excels:
 - Collaboration between sub-teams, without exposing the larger team to incomplete sets of changes.
-- Maintaining parallel environments or staging pipelines, each having its own "master" version of the code.
+- Maintaining parallel environments or staging pipelines, each having its own "master" version of the code (eg DEV, STAGE, PROD).
 - Offline work against a local repo, to be reconciled periodically against a remote central repo.
 
 NOTES: While Git is perfectly suitable to run entirely locally, it's also trivial to mirror a repository to github for publication to the world, or even for a private 3rd-party-managed code base.
