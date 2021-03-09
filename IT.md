@@ -36,3 +36,10 @@ I need to really work to move heat out of that system, because those 2u fans are
 
 # [[Sabertooth X79|Servers: Sabertooth X79 BIOS Update]]
 A monster enthusiast-class consumer-grade motherboard, using the same CPU architecture as my OpenStack compute nodes.
+
+## [[LilMatrixMisfit]]<br>
+I believe the misfits are our future.  Teach them well and let them smash the oligarchy.<br>
+[[LilMatrixMisfit: Getting Started With Linux]]<br>
+[[LilMatrixMisfit: Start Coding]]<br>
+[[LilMatrixMisfit: MSI Z170A Gaming Rig]]<br>
+
