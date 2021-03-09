@@ -9,7 +9,7 @@ Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 [[Servers: Nehalem Westmere EP]]
 
 # Where Used
-[[MatrixMisfit: MSI Z170A Gaming Rig]]<br>
+[[LilMatrixMisfit: MSI Z170A Gaming Rig]]<br>
 
 # WHY SKY LAKE?
 https://en.wikipedia.org/wiki/Skylake_(microarchitecture)
