@@ -7,7 +7,7 @@ Tutorials and intros, and other data useful to a certain type...<br>
 [[MatrixMisfit: Getting Started With Linux]]<br>
 [[MatrixMisfit: Start Coding]]<br>
 
-## Coding in Linux
+# Coding in Linux
 Algorithmic work is so fundamental to the Linux experience that the bash shell has its own built-in language.  Every distro packages a multitude of languages and libraries ready to install, and most default installations will include a few of them pre-installed.
 
 ### BASH
@@ -38,7 +38,7 @@ PHP, Go, R, Ruby, Scala, Rust...  All are well-supported in any Linux distributi
 
 
 
-## Getting Started With Python
+# Getting Started With Python
 The Python project maintains a great tutorial on its own site:<br>
 https://docs.python.org/3/tutorial/appetite.html
 
