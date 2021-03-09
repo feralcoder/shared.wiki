@@ -33,14 +33,18 @@ While the SkyLake / KabyLake family support both DDR3 / DDR4 DIMMs, this motherb
 - SkyLake: DDR4-2133 1.2 V<br>
 - KabyLake: DDR4-2400 1.2 V<br>
 
-This MSI board does support faster RAM, I don't know if XMP is required to enable this.  In any case, it sounds trivial, by forum posts.<br>
+This MSI board does support faster RAM, and it sounds trivial, by the forum posts.<br>
 
-Current used RAM prices (2021-03-09) are way up since Covid.  Average eBay prices for 2133MHz DDR4:
+Current used RAM prices (2021-03-09) are way up since Covid.  Average minimum eBay prices for a 2133MHz DDR4 stick are:
+- 16GB: $55 (HARD TO FIND COMPATIBLE STICKS)
 - 8GB: $30
-- 4GB: $
+- 4GB: $20
+
+Add up to 20% for speeds up to 2666MHz.
+
 
 ## Overclocking
 To support CPU overclocking you need a processor ending in "K".<br>
-This BIOS comes with XMP, so memory overclocking is possible.<br>
+This BIOS comes with XMP, so memory overclocking is also possible.<br>
 
 Do not attempt either without an abundance of cooling!  You should also find your temperature sensors in Windows and keep an eye on them until you have a good sense of the heat baseline under different operating conditions.<br>
