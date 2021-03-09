@@ -21,9 +21,10 @@ Oh, wow.  A wiki.
 [[Automation Everywhere]] (placeholder)<br>
 
 ## Intros and Tutorials
-[[MatrixMisfit]]<br>
-[[MatrixMisfit: Getting Started With Linux]]<br>
-[[MatrixMisfit: Start Coding]]<br>
+[[LilMatrixMisfit]]<br>
+[[LilMatrixMisfit: Getting Started With Linux]]<br>
+[[LilMatrixMisfit: Start Coding]]<br>
+[[LilMatrixMisfit: MSI Z170A Gaming Rig]]<br>
 
 ## Wiki Management
 [[Wiki Management]]<br>

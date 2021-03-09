@@ -2,10 +2,11 @@
 [[Public Wiki Top Level|Home]]<br>
 [[feralcoder IT|IT]]<br>
 
-## [[MatrixMisfit]]
+## [[LilMatrixMisfit]]
 Tutorials and intros, and other data useful to a certain type...<br>
-[[MatrixMisfit: Getting Started With Linux]]<br>
-[[MatrixMisfit: Start Coding]]<br>
+[[LilMatrixMisfit: Getting Started With Linux]]<br>
+[[LilMatrixMisfit: Start Coding]]<br>
+[[LilMatrixMisfit: MSI Z170A Gaming Rig]]<br>
 [[Servers: SkyLake KabyLake]]<br>
 
 ## What is This?
