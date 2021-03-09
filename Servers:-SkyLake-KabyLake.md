@@ -46,6 +46,12 @@ Skylake i3 HD530 w hyperthreading:
 6300T 2(x2) 35w  2055,4040  $135
 6100T 2(x2) 35w  1932,3669  $60
 </pre>
+Skylake Celeron HD510:
+<pre>
+G3920  2  51w  1695,2265
+G3900  2  51w  1719,2220  $60
+G3900T 2  35w  1629,2199  $65
+</pre>
 
 
 KabyLake i7 HD630 w hyperthreading:
