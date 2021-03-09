@@ -98,19 +98,19 @@ git push -u origin main
 </pre>
 
 ### The Code Development Cycle
-git status: Show status of current repo.  This command will tell you if you have any local changes which haven't been committed.<br>
-git diff: Show difference between last commit and any changes since.<br>
-git add _fileX_ _fileY_ ...: Stage files for the next commit.  Note that once changes are staged, they're no longer shown in "git diff".<br>
-git commit [-m "Commit message."]: Finalize staged changes into a commit, with a message.<br>
-git push: Push local commits to remote repository.  Often this pushes to GitHub, configurations may vary.<br>
-git pull: Pull down changes from your upstream repository.  This will fail if you have local changes which have not been committed.<br>
-git reset HEAD: Unstage any changes since your last commit, but keep them.  This essentially undoes a "git add ..." command.  This command can be handy when you accidentally add too many files in a "git add ..." command.<br>
+- git status: Show status of current repo.  This command will tell you if you have any local changes which haven't been committed.<br>
+- git diff: Show difference between last commit and any changes since.<br>
+- git add _fileX_ _fileY_ ...: Stage files for the next commit.  Note that once changes are staged, they're no longer shown in "git diff".<br>
+- git commit [-m "Commit message."]: Finalize staged changes into a commit, with a message.<br>
+- git push: Push local commits to remote repository.  Often this pushes to GitHub, configurations may vary.<br>
+- git pull: Pull down changes from your upstream repository.  This will fail if you have local changes which have not been committed.<br>
+- git reset HEAD: Unstage any changes since your last commit, but keep them.  This essentially undoes a "git add ..." command.  This command can be handy when you accidentally add too many files in a "git add ..." command.<br>
 
 #### Some Command Options
-git log --oneline: Condense output into one line per commit<br>
-git log --follow _filename_: Only list commits which are related to _filename_<br>
-git log --oneline --follow _filename_: I have no idea what this could possibly be.<br>
-git diff --staged: Show changes which have already been staged for commit.<br>
-git reset HEAD --hard: Delete all changes since your last commit, including staged ones.  DANGER!  This delete is for real!<br>
-git diff HEAD~1 HEAD: Show changes between the last 2 commits.<br>
-git diff _commit-reference1_ _commit-reference2_: Show all changes between any 2 commits.  The reference ID's can be discovered, eg, with 'git log'.<br>
+- git log --oneline: Condense output into one line per commit<br>
+- git log --follow _filename_: Only list commits which are related to _filename_<br>
+- git log --oneline --follow _filename_: I have no idea what this could possibly be.<br>
+- git diff --staged: Show changes which have already been staged for commit.<br>
+- git reset HEAD --hard: Delete all changes since your last commit, including staged ones.  DANGER!  This delete is for real!<br>
+- git diff HEAD~1 HEAD: Show changes between the last 2 commits.<br>
+- git diff _commit-reference1_ _commit-reference2_: Show all changes between any 2 commits.  The reference ID's can be discovered, eg, with 'git log'.<br>
