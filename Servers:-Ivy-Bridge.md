@@ -6,6 +6,7 @@ Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 
 
 #### Related
+[[Servers: SkyLake KabyLake]]
 [[Servers: Nehalem Westmere EP]]
 
 # Where Used
