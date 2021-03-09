@@ -20,7 +20,7 @@ Utilities: https://www.msi.com/Motherboard/support/Z170A-KRAIT-GAMING.html#down-
 <br>
 KabyLake comes with HD630 graphics over SkyLake's HD530.  If you're running a gaming rig, you'll bring your own graphics, so that difference isn't very meaningful.<br>
 
-KabyLake does squeeze out faster cycles, at a high premium for the top chips in each line.<br>
+KabyLake does squeeze out faster cycles, at a high price premium for the top chips in each line.<br>
 
 ### Upgrade the BIOS
 Details here: https://forums.tomshardware.com/threads/will-my-z170a-motherboard-support-kaby-lake-processors.3107431/<br>
