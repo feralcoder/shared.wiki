@@ -4,7 +4,7 @@
 
 ## [[LilMatrixMisfit]]
 Tutorials and intros, and other data useful to a certain type...<br>
-[[LilMatrixMisfit: MSI X170A Gaming Rig]]<br>
+[[LilMatrixMisfit: MSI Z170A Gaming Rig]]<br>
 [[LilMatrixMisfit: Start Coding]]<br>
 
 ### What is Linux For?
