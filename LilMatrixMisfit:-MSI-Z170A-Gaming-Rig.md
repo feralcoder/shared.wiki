@@ -3,6 +3,12 @@ Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 [[feralcoder IT|IT]]<br>
 [[LilMatrixMisfit]]<br>
 
+## Notes on Buying Used
+Low power chips age better than hot chips.<br>
+Generally: People sell low power chips because they want faster.  People sell high power chips because they become buggy.<br>
+Overclockable chips are a giant liability - overclockers aren't known for being cautious.<br>
+NEVER buy used PC components from an eBay seller with < 99.5% reputation.<br>
+
 ## MSI Support
 Download firmware, check RAM compatibility...<br>
 https://www.msi.com/Motherboard/support/Z170A-KRAIT-GAMING.html#support-cpu<br>
@@ -23,10 +29,14 @@ https://download.msi.com/bos_exe/mb/7984vAF.zip
 
 ## Memory
 While the SkyLake / KabyLake family support both DDR3 / DDR4 DIMMs, this motherboard only supports DDR4.  The fastest RAM these CPU's support, by default, are:<br>
-SkyLake: DDR4-2133 1.2 V<br>
-KabyLake: DDR4-2400 1.2 V<br>
+- SkyLake: DDR4-2133 1.2 V<br>
+- KabyLake: DDR4-2400 1.2 V<br>
 
-This MSI board does support faster RAM, I don't know if XMP is required to enable this.  In any case, it sounds trivial, by forum posts.
+This MSI board does support faster RAM, I don't know if XMP is required to enable this.  In any case, it sounds trivial, by forum posts.<br>
+
+Current used RAM prices (2021-03-09) are way up since Covid.  Average eBay prices for 2133MHz DDR4:
+- 8GB: $30
+- 4GB: $
 
 ## Overclocking
 To support CPU overclocking you need a processor ending in "K".<br>
