@@ -19,7 +19,11 @@ Oh, wow.  A wiki.
 
 ## Code & Electronics
 [[Automation Everywhere]] (placeholder)<br>
-[[Getting Started With Linux]]<br>
+
+## Intros and Tutorials
+[[MatrixMisfit]]<br>
+[[MatrixMisfit: Getting Started With Linux]]<br>
+[[MatrixMisfit: Start Coding]]<br>
 
 ## Wiki Management
 [[Wiki Management]]<br>
