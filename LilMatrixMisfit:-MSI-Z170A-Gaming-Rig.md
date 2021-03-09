@@ -10,7 +10,7 @@ Overclockable chips are a giant liability - overclockers aren't known for being 
 NEVER buy used PC components from an eBay seller with < 99.5% reputation.<br>
 
 ## MSI Support
-Download firmware, check RAM compatibility...<br>
+Download firmware, check RAM compatibility, etc...<br>
 https://www.msi.com/Motherboard/support/Z170A-KRAIT-GAMING.html#support-cpu<br>
 Manual: https://download.msi.com/archive/mnu_exe/E7984v2.0.zip<br>
 Utilities: https://www.msi.com/Motherboard/support/Z170A-KRAIT-GAMING.html#down-driver&Win10%2064<br>
