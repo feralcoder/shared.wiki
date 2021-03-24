@@ -1,7 +1,13 @@
 #### Up-Links
 Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 [[feralcoder IT|IT]]<br>
-[[LilMatrixMisfit]]<br>
+
+## [[LilMatrixMisfit]]
+Tutorials and intros, and other data useful to a certain type...<br>
+[[LilMatrixMisfit: Getting Started With Linux]]<br>
+[[LilMatrixMisfit: Hardware Testing]]<br>
+[[LilMatrixMisfit: Start Coding]]<br>
+[[Servers: SkyLake KabyLake]]<br>
 
 ## Notes on Buying Used
 Low power chips age better than hot chips.<br>

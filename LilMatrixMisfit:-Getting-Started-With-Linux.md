@@ -1,11 +1,13 @@
-### Up Links
-[[Public Wiki Top Level|Home]]<br>
+#### Up-Links
+Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 [[feralcoder IT|IT]]<br>
 
 ### [[LilMatrixMisfit]]
 Tutorials and intros, and other data useful to a certain type...<br>
-[[LilMatrixMisfit: MSI Z170A Gaming Rig]]<br>
 [[LilMatrixMisfit: Start Coding]]<br>
+[[LilMatrixMisfit: Hardware Testing]]<br>
+[[LilMatrixMisfit: MSI Z170A Gaming Rig]]<br>
+[[Servers: SkyLake KabyLake]]<br>
 
 ## What is Linux For?
 Linux is a hacker's OS through and through.  Built by geeks for themselves, who grew up steeped in UNIX.  Unencumbered by corporate ownership, to allow expanding collaboration, by design.  Initially built for the first x86 processor, the 386, to serve DIY-types, it's found its way onto all significant compute architectures. 

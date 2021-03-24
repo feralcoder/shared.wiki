@@ -1,11 +1,14 @@
-### Up Links
-[[Public Wiki Top Level|Home]]<br>
+#### Up-Links
+Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 [[feralcoder IT|IT]]<br>
 
-## [[MatrixMisfit]]
+## [[LilMatrixMisfit]]
 Tutorials and intros, and other data useful to a certain type...<br>
-[[MatrixMisfit: Getting Started With Linux]]<br>
-[[MatrixMisfit: Start Coding]]<br>
+[[LilMatrixMisfit: Getting Started With Linux]]<br>
+[[LilMatrixMisfit: Hardware Testing]]<br>
+[[LilMatrixMisfit: MSI Z170A Gaming Rig]]<br>
+[[Servers: SkyLake KabyLake]]<br>
+
 
 # Coding in Linux
 Algorithmic work is so fundamental to the Linux experience that the bash shell has its own built-in language.  Every distro packages a multitude of languages and libraries ready to install, and most default installations will include a few of them pre-installed.
