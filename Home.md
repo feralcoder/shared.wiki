@@ -23,6 +23,7 @@ Oh, wow.  A wiki.
 ## Intros and Tutorials
 [[LilMatrixMisfit]]<br>
 [[LilMatrixMisfit: Getting Started With Linux]]<br>
+[[LilMatrixMisfit: Hardware Testing]]<br>
 [[LilMatrixMisfit: Start Coding]]<br>
 [[LilMatrixMisfit: MSI Z170A Gaming Rig]]<br>
 
