@@ -30,6 +30,16 @@ https://support.hpe.com/hpesc/public/km/product/5194969/HPE-ProLiant-DL380p-Gen8
 
 
 # Do It To It
+## Custom Drivers For CentOS Install
+The drivers for the NC553M mezzanine card have been removed from Linux.  I have built a driver disk script:<br>
+https://github.com/feralcoder/kolla-ansible/blob/main/admin-scripts/utility/build-emulex-driver-disk.sh<br>
+
+Once you have the disk created, boot an install and then (following these instructions...):<br>
+https://docs.centos.org/en-US/centos/install-guide/DU-Updating_drivers_during_installation_x86/#sect-driver-updates-limitations-x86
+- At kernel boot screen, hit tab to modify boot line
+- Add "inst.dd" to initiate interractive find/use process
+- Hit enter, follow instructions, find driver, use it
+
 
 ## All-In-One: Service Pack for Proliant (SPP)
 [[(private) SPP Versions|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-SPP-Versions]]<br>
@@ -92,97 +102,4 @@ Firmware - USB Key, broken?: https://support.hpe.com/hpsc/swd/public/detail?swIt
   [root@manhattan sdb]# rpm -ql firmware-system-p70-2019.05.24-1.1.i386 | grep hpset
   /usr/lib/i386-linux-gnu/firmware-system-p70-2019.05.24-1.1/hpsetup
   [root@manhattan sdb]# /usr/lib/i386-linux-gnu/firmware-system-p70-2019.05.24-1.1/hpsetup
-</pre>
-
-# FROM dl380p PAGE
-
-### Network
-Too many network drivers to list here...<br>
-[[Servers: HP Proliant DL380p Gen8 Network Drivers]]
-
-#### 366FLR: 4x 1GB, Intel i350-T4v2
-1.11.13 (10 Jan 2017)<br>
-Firmware?: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_c4fd6fcbe4fd4390a0f2c915eb&swEnvOid=4176<br>
-<pre>
-  [root@manhattan sdb]# rpm -ql firmware-nic-intel-1.15.56-1.1.x86_64|grep hps
-  /usr/lib/x86_64-linux-gnu/firmware-nic-intel-1.15.56-1.1/hpsetup
-  [root@manhattan sdb]# /usr/lib/x86_64-linux-gnu/firmware-nic-intel-1.15.56-1.1/hpsetup
-</pre>
-
-#### 331FLR: 4x 1GB, Broadcom BCM5719
-2.17.6 (26 Sep 2016)<br>
-Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_5f1856d6d88b42af909bab391e&swEnvOid=4176<br>
-<pre>
-  [root@manhattan sdb]# rpm -ql hp-firmware-nic-broadcom-2.17.6-1.1.x86_64 | grep hpsetup
-  /usr/lib/x86_64-linux-gnu/hp-firmware-nic-broadcom-2.17.6-1.1/.hpsetup
-  /usr/lib/x86_64-linux-gnu/hp-firmware-nic-broadcom-2.17.6-1.1/hpsetup
-  [root@manhattan sdb]# /usr/lib/x86_64-linux-gnu/hp-firmware-nic-broadcom-2.17.6-1.1/hpsetup
-</pre>
-
-#### 533FLR-T: 2x 10GB, FlexFabric, QLogic 57810S (Broadcom nx2 BCM57810)
-Deets: https://h20195.www2.hpe.com/v2/gethtml.aspx?docname=c04111383<br>
-
-2.18.44 (24 Oct 2016)<br>
-Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_0de208f0a8444cc9a5ab5352cc&swEnvOid=4176<br>
-<pre>
-  [root@manhattan sdb]# rpm -ql hp-firmware-nic-qlogic-nx2-2.18.44-1.1.x86_64 | grep hpsetup
-  /usr/lib/x86_64-linux-gnu/hp-firmware-nic-qlogic-nx2-2.18.44-1.1/.hpsetup
-  /usr/lib/x86_64-linux-gnu/hp-firmware-nic-qlogic-nx2-2.18.44-1.1/hpsetup
-  [root@manhattan sdb]# /usr/lib/x86_64-linux-gnu/hp-firmware-nic-qlogic-nx2-2.18.44-1.1/hpsetup
-</pre>
-
-
-#### 561FLR-T: 2x 10GB, HP Ethernet, Intel X540
-Deets: https://support.hpe.com/hpesc/public/docDisplay?docId=c03897279&docLocale=en_US
-
-1.11.13 (10 Jan 2017)<br>
-Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_c4fd6fcbe4fd4390a0f2c915eb&swEnvOid=4176<br>
-<pre>
-  [root@manhattan sdb]# rpm -ql hp-firmware-nic-intel-1.11.13-1.1.x86_64 | grep hpset
-  /usr/lib/x86_64-linux-gnu/hp-firmware-nic-intel-1.11.13-1.1/.hpsetup
-  /usr/lib/x86_64-linux-gnu/hp-firmware-nic-intel-1.11.13-1.1/hpsetup
-  [root@manhattan sdb]# /usr/lib/x86_64-linux-gnu/hp-firmware-nic-intel-1.11.13-1.1/hpsetup
-</pre>
-
-#### 560FLR-SFP: 2x 10GB SFP+
-Deets: https://support.hpe.com/hpesc/public/docDisplay?docId=emr_na-c03705743#N102B5<br>
-
-1.15.56(27 Sep 2018)<br>
-Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_36c369e15e5b48d1a3daed199c#tab4<br>
-
-
-
-### Storage
-
-#### Backplane Expander
-3.30(B) (30 Mar 2015)<br>
-Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_cf50ab7b3cfe47888831b05c06&swEnvOid=4176
-<pre>
-  /usr/lib/x86_64-linux-gnu/hp-scexe-compat/CP025507.scexe
-  [root@manhattan sdb]# rpm -ql hp-firmware-smartarray-6bb114f7f5-3.30-2.x86_64 | grep scexe
-  /usr/lib/x86_64-linux-gnu/hp-scexe-compat
-  /usr/lib/x86_64-linux-gnu/hp-scexe-compat/CP025507.scexe
-  [root@manhattan sdb]# /usr/lib/x86_64-linux-gnu/hp-scexe-compat/CP025507.scexe
-</pre>
-
-#### Storage Controllers p220i, p222, p420i, p420, p421, p721m, p822
-8.32(2 Nov 2017)<br>
-Firmware: https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_42b6aa58956a438aa85bd73d0f&swEnvOid=4176
-<pre>
-  [root@manhattan sdb]# rpm -ql hp-firmware-smartarray-46a4d957a7-8.32-1.1.x86_64|grep setup
-  /usr/lib/x86_64-linux-gnu/hp-firmware-smartarray-46a4d957a7-8.32-1.1/.hpsetup
-  /usr/lib/x86_64-linux-gnu/hp-firmware-smartarray-46a4d957a7-8.32-1.1/hpsetup
-  /usr/lib/x86_64-linux-gnu/hp-firmware-smartarray-46a4d957a7-8.32-1.1/libhpsetup.so
-  [root@manhattan sdb]# /usr/lib/x86_64-linux-gnu/hp-firmware-smartarray-46a4d957a7-8.32-1.1/hpsetup
-</pre>
-
-
-### Power Management
-3.3(D) (8 Oct 2015)<br>
-Firmware https://support.hpe.com/hpsc/swd/public/detail?swItemId=MTX_541c76b765e34f25951855293e&swEnvOid=4176
-<pre>
-  [root@manhattan sdb]# rpm -ql hp-firmware-powerpic-gen8-3.3-4.i386 | grep hpsetup
-  /usr/lib/i386-linux-gnu/hp-firmware-powerpic-gen8-3.3-4/.hpsetup
-  /usr/lib/i386-linux-gnu/hp-firmware-powerpic-gen8-3.3-4/hpsetup
-  [root@manhattan sdb]# /usr/lib/i386-linux-gnu/hp-firmware-powerpic-gen8-3.3-4/hpsetup
 </pre>
