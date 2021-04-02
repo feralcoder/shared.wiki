@@ -31,6 +31,15 @@ https://support.hpe.com/hpesc/public/km/product/5194969/HPE-ProLiant-DL380p-Gen8
 
 
 # Do It To It
+## Custom Drivers For CentOS Install
+The drivers for the NC553M mezzanine card have been removed from Linux.  I have built a driver disk script:<br>
+https://github.com/feralcoder/kolla-ansible/blob/main/admin-scripts/utility/build-emulex-driver-disk.sh<br>
+
+Once you have the disk created, boot an install and then (following these instructions...):<br>
+https://docs.centos.org/en-US/centos/install-guide/DU-Updating_drivers_during_installation_x86/#sect-driver-updates-limitations-x86
+- At kernel boot screen, hit tab to modify boot line
+- Add "inst.dd" to initiate interractive find/use process
+- Hit enter, follow instructions, find driver, use it
 
 ## All-In-One: Service Pack for Proliant (SPP)
 [[(private) SPP Versions|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-SPP-Versions]]<br>
