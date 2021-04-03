@@ -9,10 +9,8 @@
 
 # [[My Private Cloud|IT: My Private Cloud]]
 My cloud will be OpenStack.  The installation is a system of its own...<br>
-[[(private) Kolla-Ansible|https://github.com/feralcoder/workstation/wiki/Kolla-Ansible]] is the way going forward.<br>
-[[(private) OpenStack on OpenStack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]] is abandoned.<br>
+[[IT: Kolla-Ansible Openstack Deployment]] - How to do it yourself.<br>
 
-After many false starts with hardware, I've landed on HP Proliant servers, to satisfy high reliability requirements on storage and memory.
 
 ## Cloud Physical
 ### [[IT: OpenStack Servers]]<br>
