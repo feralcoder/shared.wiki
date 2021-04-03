@@ -1,13 +1,13 @@
-## Links
+## Up Links
 #### Public
-[[feralcoder Shared Top Level|Home]]<br>
+[[feralcoder public Home|Home]]<br>
 [[feralcoder IT|IT]]<br>
 [[IT: My Private Cloud]]<br>
 
 #### Private
 [[(private) Top Level Wiki|https://github.com/feralcoder/workstation/wiki]]<br>
 [[(private) Feralcoder IT|https://github.com/feralcoder/workstation/wiki/feralcoder-IT]]<br>
-[[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
+[[(private) OpenStack on OpenStack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
 [[(private) Server Details|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-Server-Details]]<br>
 [[(private) Server Management|https://github.com/feralcoder/workstation/wiki/Server-Management]]<br>
 
@@ -74,3 +74,9 @@ Only HP drives will be attached to the Proliants' i410/i420 controllers, in the 
 EDIT - The Seagate 3TB ST3000NM0023 and 6TB STXXXXXXXX seems to be noise-neutral in the Proliants, WRT fans.
 
 Each dl380p server has a SAS controller on the PCI-E riser, a [[perc h310|IT: perc H310]] crossflashed into HBA mode.<br>
+
+## Physical Infrastructure
+### [[Server Cabinets|Servers: Mini Cabinets]]
+Sealed with front fans for positive pressure.  Filtered air for non-degrading cooling.  Exhaust vented with barrel fan for improved cooling.
+### [[Servers: Cooling]]
+I need to really work to move heat out of that system, because those 2u fans are screamers.

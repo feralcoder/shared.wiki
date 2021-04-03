@@ -1,5 +1,7 @@
-
-
+## Up Links
+#### Public
+[[feralcoder public Home|Home]]<br>
+[[feralcoder IT|IT]]<br>
 
 
 
@@ -16,9 +18,9 @@ Also to be "generally useful" the server units must be ready to be reliable stan
 
 
 ## Design Decisions
-#### Openstack On Openstack
+#### OpenStack On OpenStack
 I'm using Stein and Ussuri releases of OOO on CentOS 8.  I've already specifically tried and given up on MAAS and especially Ubuntu.<br>
-[[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
+[[(private) OpenStack on OpenStack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
 
 #### Microarchitecture
 [[Ivy Bridge|Servers: Ivy Bridge]] - So much cores!<br>
@@ -29,7 +31,7 @@ I'm using Westmere for control nodes because they have lower power options than 
 
 
 #### Server Platform
-[[IT: Openstack Servers]]<br>
+[[IT: OpenStack Servers]]<br>
 Initially I had planned to use lower-criticality systems for my undercloud, but even there encountered disk and RAM reliability liabilities.  Now, every OpenStack component lives on some form of HPE Proliant server.
 
 [[bl460c Gen6 Blade|Servers: HP Proliant BL460c Gen6]]: Westmere-based, control nodes.<br>
