@@ -9,7 +9,7 @@
 [[(private) Feralcoder IAAS|https://github.com/feralcoder/workstation/wiki/feralcoder-IAAS]]<br>
 
 ## Related
-[[IT: Openstack Servers]]<br>
+[[IT: OpenStack Servers]]<br>
 [[Servers: Mini Cabinets]]<br>
 [[Servers: HP BLC7000 Blade Enclosure]]<br>
 [[Servers: Fileservers]]<br>
@@ -32,7 +32,7 @@ I built custom coolers for the Supermicro motherboard, which uses a DC ILM, for 
 My subsequent pivot to [[HP DL380p's|Servers: HP Proliant DL380p Gen8]] precludes use of these silent coolers, at least without modification of the HP cases.
 
 ### OPENSTACK COOLING ISSUES
-The [[Xeons|Servers: Ivy Bridge]] in the Openstack servers are all between 65W and 90W.  I currently run them in [[HP ProLiant DL380p's|Servers: HP ProLiant DL380p Gen8]], with stock cooling.  From the factory with 2x95W CPUs installed, it is very loud on boot, and then reasonably quiet once idling in the OS, but far from silent.  Of course cooling is 100% adequate.
+The [[Xeons|Servers: Ivy Bridge]] in the OpenStack servers are all between 65W and 90W.  I currently run them in [[HP ProLiant DL380p's|Servers: HP ProLiant DL380p Gen8]], with stock cooling.  From the factory with 2x95W CPUs installed, it is very loud on boot, and then reasonably quiet once idling in the OS, but far from silent.  Of course cooling is 100% adequate.
 
 
 ### CABINET AS CASE

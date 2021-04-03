@@ -3,7 +3,7 @@
 [[feralcoder Shared Top Level|Home]]<br>
 [[feralcoder IT|IT]]<br>
 [[IT: My Private Cloud]]<br>
-[[IT: Openstack Servers]]<br>
+[[IT: OpenStack Servers]]<br>
 
 
 #### Proliant DL380p G8

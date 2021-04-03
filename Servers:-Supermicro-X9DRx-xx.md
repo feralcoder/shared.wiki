@@ -7,7 +7,7 @@
 #### Private
 [[(private) Top Level Wiki|https://github.com/feralcoder/workstation/wiki]]<br>
 [[(private) Feralcoder IT|https://github.com/feralcoder/workstation/wiki/feralcoder-IT]]<br>
-[[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
+[[(private) OpenStack on OpenStack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
 
 ### Supermicro X9DRx
 [[Servers: Supermicro X9DRx Memory Shopping]]<br>
@@ -21,7 +21,7 @@ Because they're loud AF.
 Here we are.
 
 ## Where Used
-~~[[IT: Openstack Servers]]~~<br>
+~~[[IT: OpenStack Servers]]~~<br>
 [[Fileservers|Servers: Fileservers]] - Hand-built utility boxes.<br>
 
 ## SuperMicro: Big Mistake

@@ -7,11 +7,11 @@
 #### Private
 [[(private) Top Level Wiki|https://github.com/feralcoder/workstation/wiki]]<br>
 [[(private) Feralcoder IT|https://github.com/feralcoder/workstation/wiki/feralcoder-IT]]<br>
-[[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
+[[(private) OpenStack on OpenStack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
 
 
 ## Where Used
-~~[[IT: Openstack Undercloud Servers|IT: Openstack Servers]]~~ - Nope.  ECC and hardware RAID required.<br>
+~~[[IT: OpenStack Undercloud Servers|IT: OpenStack Servers]]~~ - Nope.  ECC and hardware RAID required.<br>
 
 ## The Goods
 I originally spec'd the Elitedesk 800 G3 for the Undercloud for these reasons:

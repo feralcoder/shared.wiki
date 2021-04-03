@@ -5,21 +5,21 @@
 [[IT: My Private Cloud]]<br>
 
 #### Private
-[[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
+[[(private) OpenStack on OpenStack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
 [[(private) Top Level Wiki|https://github.com/feralcoder/workstation/wiki]]<br>
 [[(private) Feralcoder IAAS|https://github.com/feralcoder/workstation/wiki/feralcoder-IAAS]]<br>
 
 ## Principles
 
 #### Personal, Not Infrastructure
-That is, irreplaceable, not disposable.  I can afford to lose all of my other "infrastructure" systems (looking at you [[IT: Openstack Servers]]), I cannot afford to lose this storage.
+That is, irreplaceable, not disposable.  I can afford to lose all of my other "infrastructure" systems (looking at you [[IT: OpenStack Servers]]), I cannot afford to lose this storage.
 
 While this storage might be exposed to my IAAS services, there should be no dependency in either direction.
 
 #### FreeNAS ZFS
 Based on Free BSD this is the real ZFS.  Not that wannabe Linux-flavored ZFS.
 
-I might also build ZFS on CentOS down the road.  While those would be spun from Openstack, they would then need to stand alone.
+I might also build ZFS on CentOS down the road.  While those would be spun from OpenStack, they would then need to stand alone.
 
 #### Truly Bulletproof
 I only build on ECC-RAM-based systems.

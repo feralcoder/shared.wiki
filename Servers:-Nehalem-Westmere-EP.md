@@ -2,7 +2,7 @@
 Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 [[IT: My Private Cloud]]<br>
 [[feralcoder IT|IT]]<br>
-[[IT: Openstack Servers]]<br>
+[[IT: OpenStack Servers]]<br>
 
 
 #### Related
@@ -10,7 +10,7 @@ Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 [[Servers: Ivy Bridge]]
 
 # Where Used
-[[IT: Openstack Servers]] (controller nodes)<br>
+[[IT: OpenStack Servers]] (controller nodes)<br>
 [[Servers: HP Proliant BL460c Gen6]]<br>
 
 # WHY Westmere

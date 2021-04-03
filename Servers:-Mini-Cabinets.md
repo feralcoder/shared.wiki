@@ -9,9 +9,9 @@
 [[(private) Feralcoder IAAS|https://github.com/feralcoder/workstation/wiki/feralcoder-IAAS]]<br>
 
 ## Tasking
-#### Openstack
-[[(private) Openstack on Openstack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
-[[IT: Openstack Servers]]<br>
+#### OpenStack
+[[(private) OpenStack on OpenStack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
+[[IT: OpenStack Servers]]<br>
 
 #### ZFS Storage
 [[Servers: Fileservers]]<br>
