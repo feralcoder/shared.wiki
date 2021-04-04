@@ -100,7 +100,7 @@ strange-api         ansible_user=stack ansible_password=s3cr3t ansible_become=tr
 ...
 
 [compute]
-kerrigan-api        ansible_user=stack ansible_password=st@ck ansible_become=true
+kerrigan-api        ansible_user=stack ansible_password=s3cr3t ansible_become=true
 ...
 
 [deployment]
