@@ -58,13 +58,29 @@ localhost           ansible_connection=local become=true
 I have 3 control nodes for HA, and 5 compute nodes.  
 
 #### Users
-Before installation I add a stack user on every host and grant passwordless sudo and keyless ssh from my ansible controller node to the stack user others.  The ansible controller uses my own user name, and it's this user's keypair I use for passwordless access to the stack user across the fleet.
+Before installation I add a 'stack' user on every host and configure this to be the ansible_user.  On the ansible controller I just use my own user.
+
+The ansible controller uses my own user name, and I grant passwordless sudo to myself.
+<pre>
+echo "$USER ALL=(root) NOPASSWD:ALL' | sudo tee /etc/sudoers.d/$USER"
+ssh root@yoda "echo 'stack ALL=(root) NOPASSWD:ALL' > /etc/sudoers.d/stack"
+</pre>
+
+For the stack user I grant passwordless sudo on the target nodes, and passwordless ssh from my ansible controller.  
 <pre>
 ADMIN_KEY=`cat ~/.ssh/id_rsa.pub`
-ssh root@yoda "echo 'stack ALL=(root) NOPASSWD:ALL' > /etc/sudoers.d/stack"
 ssh stack@yoda "ssh-keygen -P '' -t rsa -f ~/.ssh/id_rsa"
 ssh stack@yoda "echo '$ADMIN_KEY' >> ~/.ssh/authorized_keys && chmod 644 ~/.ssh/authorized_keys"
 </pre>
+After deployment, I remove passwordless ssh and sudo.
+
+If you don't want passwordless sudo or ssh, you can enter the sudo and ssh passwords via prompt by adding to the command line '--ask-become-pass' and '--ask-pass', or store them in inventory like so:
+<pre>
+strange-api        ansible_user=stack ansible_sudo_pass=s3cr3t ansible_password=s3cr3t ansible_become=true
+...
+localhost          ansible_connection=local ansible_sudo_pass=s3cr3t become=true
+</pre>
+
 
 #### Network
 ##### Asymmetric Routing
