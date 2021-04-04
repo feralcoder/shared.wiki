@@ -60,6 +60,3 @@ I build custom containers, for a few reasons:<br>
 #### Ceph
 Kolla-Ansible used to also deploy Ceph.  This is no longer the case.<br>
 I'm using ceph-ansible to deploy ceph.  There are some mismatced configurations to resolve before this layering works.
-
-
-
