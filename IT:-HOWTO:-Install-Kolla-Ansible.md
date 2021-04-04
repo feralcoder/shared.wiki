@@ -44,11 +44,11 @@ My setup has hosts configured like this in inventory:<br>
 
 <pre>
 [control]
-strange-api         ansible_user=stack ansible_password=s3cr3t ansible_become=true
+strange-api         ansible_user=stack ansible_become=true
 ...
 
 [compute]
-kerrigan-api        ansible_user=stack ansible_password=s3cr3t ansible_become=true
+kerrigan-api        ansible_user=stack ansible_become=true
 ...
 
 [deployment]
