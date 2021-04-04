@@ -36,7 +36,9 @@ I'm using OpenStack Victoria on CentOS 8.  I've already specifically tried and g
 [[IT: Kolla-Ansible OpenStack Deployment]]
 
 #### Ceph (via Ceph-Ansible)
-Ceph is my backend for all storage.  In addition to providing block-level checksumming, Ceph now provides erasure coding, so redundancy can be implemented via parity instead of whole disks.
+Ceph Nautilus is my backend for all storage, and every OpenStack compute server is also a Ceph OSD.
+
+In addition to providing block-level checksumming, Ceph now provides erasure coding, so redundancy can be implemented via parity instead of wholesale duplication.  For example, previously N+2 redundancy in storage meant +200% volume usage.  Now it can be achieved, for example, with 8+2 fragment+parity configuration, at +20% volume usage.
 
 
 ## Server Platform
