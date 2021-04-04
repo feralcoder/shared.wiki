@@ -47,7 +47,7 @@ To achieve "version-pinning", I do something like this:
     - Build
     - Build
 
-Since you can't push packages to a pull-thru registry, you'll need 2 Docker registries to do achieve version pinning.
+Since you can't push packages to a pull-thru registry, you'll need 2 Docker registries to do version pinning.<br>
 Here is my docker registry setup process: [[IT: Docker Registries]].
 
 #### Custom Containers
