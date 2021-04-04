@@ -136,18 +136,35 @@ For me, this configuration includes:
 > dummy:
 </pre>
 
-#### Disable Podman in ceph-site-docker.yml
+#### Force Docker Over Podman
 I've decided I'm using Docker, ceph-ansible team has decided they won't do docker on CentOS 8.
+
+In $CEPH_CHECKOUT_DIR/ceph-site-docker.yml:
 <pre>
 #container_binary: "{{ 'podman' if (podman_binary.stat.exists and ansible_facts['distribution'] == 'Fedora') or (ansible_facts['os_family'] == 'RedHat' and ansible_facts['distribution_major_version'] == '8') else 'docker' }}"
 container_binary: "{{ 'docker' }}"
 </pre>
 
+In $CEPH_CHECKOUT_DIR/roles/ceph-facts/tasks/container_binary.yml:
+<pre>
+#container_binary: "{{ 'podman' if (podman_binary.stat.exists and ansible_facts['distribution'] == 'Fedora') or (ansible_facts['os_family'] == 'RedHat' and ansible_facts['distribution_major_version'] == '8') else 'docker' }}"
+container_binary: 'docker'
+</pre>
 
-#### Ceph-Ansible Hacks
-  cp $CEPH_FILE_DIR/ceph-fetch_image.yml $CEPH_CHECKOUT_DIR/roles/ceph-container-common/tasks/fetch_image.yml
-  cp $CEPH_FILE_DIR/ceph-container_binary.yml $CEPH_CHECKOUT_DIR/roles/ceph-facts/tasks/container_binary.yml
-  cp $CEPH_FILE_DIR/ceph-docker-prerequisites.yml $CEPH_CHECKOUT_DIR/roles/ceph-container-engine/tasks/pre_requisites/prerequisites.yml
+In $CEPH_CHECKOUT_DIR/roles/ceph-container-engine/tasks/pre_requisites/prerequisites.yml, comment out everything _except_:
+<pre>
+- name: include specific variables
+  include_vars: "{{ item }}"
+  with_first_found:
+    - "{{ ansible_facts['distribution'] }}-{{ ansible_facts['distribution_major_version'] }}.yml"
+    - "{{ ansible_facts['os_family'] }}.yml"
+
+- name: debian based systems tasks
+  include_tasks: debian_prerequisites.yml
+  when:
+    - ansible_facts['os_family'] == 'Debian'
+  tags: with_pkg
+</pre>
 
 #### OSDs
 Right now I've got a single OSD volume in each OSD server.  Each OSD volume consists of a spinning data drive, and an SSD db drive.  It's also possible to specify a WAL drive, but it will default to the DB drive if not provided (which will be the data drive if no DB drive is provided).  Recommendations I've seen are 4% DB to DATA sizing - I'm doing 240GB vs 4TB, 6%.
@@ -205,8 +222,162 @@ done
 ansible-playbook $CEPH_CHECKOUT_DIR/site-docker.yml -i $INVENTORY -e container_package_name=docker-ce
 
 ## Ceph / OpenStack Integration
-Kolla-Ansible does not immediately install on Ceph, as I've got them configured.
+Ceph and Kolla-Ansible require substantial additional configuration to work together.<br>
+(CLIENT AUTH DETAILS HERE:  https://docs.ceph.com/en/latest/rbd/rbd-openstack/)
 
-#### Configure /etc/kolla/globals.yml
+On the ansible controller, run:
+<pre>
+# Specify ceph_mon hosts, enable cephx authentication
+MON_HOSTS="strange-api,merlin-api,gandalf-api"
+( echo "mon initial members = $MON_HOSTS" && echo "auth_cluster_required = cephx" && echo "auth_service_required = cephx" && echo "auth_client_required = cephx" ) | sudo tee -a /etc/ceph/ceph.conf
+</pre>
 
+
+From within a ceph_mon container run:
+<pre>
+# Default Pools Have Too Few Page Groups
+ceph osd pool set cephfs_data pg_num 16
+ceph osd pool set cephfs_metadata pg_num 16
+
+# CLIENT GLANCE
+ceph osd pool create images 32" $CEPH_MON
+rbd pool init images" $CEPH_MON
+ceph auth get-or-create client.glance mon 'allow r' osd 'allow class-read object_prefix rdb_children, allow rwx pool=images' -o /etc/ceph/ceph.client.glance.keyring
+ceph auth get-or-create client.glance mon 'profile rbd' osd 'profile rbd pool=images' mgr 'profile rbd pool=images'
+ceph auth get-or-create client.glance -o /etc/ceph/ceph.client.glance.keyring
+
+# CLIENT CINDER
+ceph osd pool create volumes 32
+rbd pool init volumes
+ceph auth get-or-create client.cinder mon 'allow r' osd 'allow class-read object_prefix rdb_children, allow rwx pool=volumes' -o /etc/ceph/ceph.client.cinder.keyring
+ceph auth get-or-create client.cinder mon 'profile rbd' osd 'profile rbd pool=volumes, profile rbd pool=vms, profile rbd-read-only pool=images' mgr 'profile rbd pool=volumes, profile rbd pool=vms'
+ceph auth get-or-create client.cinder -o /etc/ceph/ceph.client.cinder.keyring
+
+# CLIENT CINDER-BACKUP
+ceph osd pool create backups 32
+rbd pool init backups
+ceph auth get-or-create client.cinder-backup mon 'allow r' osd 'allow class-read object_prefix rdb_children, allow rwx pool=backups' -o /etc/ceph/ceph.client.cinder-backup.keyring
+ceph auth get-or-create client.cinder-backup mon 'profile rbd' osd 'profile rbd pool=backups' mgr 'profile rbd pool=backups'
+ceph auth get-or-create client.cinder-backup -o /etc/ceph/ceph.client.cinder-backup.keyring
+
+# CLIENT NOVA
+ceph osd pool create vms 32
+rbd pool init vms
+ceph auth get-or-create client.nova mon 'allow r' osd 'allow class-read object_prefix rdb_children, allow rwx pool=vms' -o /etc/ceph/ceph.client.nova.keyring
+ceph auth get-or-create client.nova mon 'profile rbd' osd 'profile rbd pool=volumes, profile rbd pool=vms, profile rbd-read-only pool=images' mgr 'profile rbd pool=volumes, profile rbd pool=vms'
+ceph auth get-or-create client.nova -o /etc/ceph/ceph.client.nova.keyring
+
+# CLIENT GNOCCHI
+ceph osd pool create metrics 32
+ceph auth get-or-create client.gnocchi mon 'allow r' osd 'allow class-read object_prefix rdb_children, allow rwx pool=metrics' -o /etc/ceph/ceph.client.gnocchi.keyring
+ceph auth get-or-create client.gnocchi mon 'allow r' osd 'allow class-read object_prefix rdb_children, allow rwx pool=metrics'
+ceph auth get-or-create client.gnocchi -o /etc/ceph/ceph.client.gnocchi.keyring
+</pre>
+
+On same ceph mon host, run:
+<pre>
+cd /etc/ceph
+rsync   ceph.client.glance.keyring   ceph.client.cinder.keyring   ceph.client.cinder-backup.keyring   ceph.client.nova.keyring   ceph.client.gnocchi.keyring   root@$ANSIBLE_CONTROLLER:/etc/ceph
+</pre>
+
+On the ansible controller, run:
+<pre>
+  cd /etc/kolla/config
+  sudo mkdir -p   cinder/cinder-backup/   cinder/cinder-volume/   glance/   nova/   gnocchi/
+  sudo cp /etc/ceph/ceph.client.glance.keyring /etc/kolla/config/glance/
+  sudo cp /etc/ceph/ceph.client.cinder-backup.keyring /etc/kolla/config/cinder/cinder-backup/
+  sudo cp /etc/ceph/ceph.client.cinder.keyring /etc/kolla/config/cinder/cinder-backup/
+  sudo cp /etc/ceph/ceph.client.cinder.keyring /etc/kolla/config/cinder/cinder-volume/
+  sudo cp /etc/ceph/ceph.client.cinder.keyring /etc/kolla/config/nova/
+  sudo cp /etc/ceph/ceph.client.nova.keyring /etc/kolla/config/nova/
+  sudo cp /etc/ceph/ceph.client.gnocchi.keyring /etc/kolla/config/gnocchi/
+</pre>
+
+
+On the ansible controller place /etc/kolla/config/cinder/cinder-backup.conf
+<pre>
+[DEFAULT]
+backup_ceph_conf=/etc/ceph/ceph.conf
+backup_ceph_user=cinder-backup
+backup_ceph_chunk_size = 134217728
+backup_ceph_pool=backups
+backup_driver = cinder.backup.drivers.ceph.CephBackupDriver
+backup_ceph_stripe_unit = 0
+backup_ceph_stripe_count = 0
+restore_discard_excess_bytes = true
+</pre>
+
+On the ansible controller place /etc/kolla/config/cinder/cinder-volume.conf
+<pre>
+[DEFAULT]
+enabled_backends=rbd-1
+
+[rbd-1]
+rbd_ceph_conf=/etc/ceph/ceph.conf
+rbd_user=cinder
+backend_host=rbd:volumes
+rbd_pool=volumes
+volume_backend_name=rbd-1
+volume_driver=cinder.volume.drivers.rbd.RBDDriver
+rbd_secret_uuid = {{ cinder_rbd_secret_uuid }}
+rados_connect_timeout = -1
+</pre>
+
+On the ansible controller place /etc/kolla/config/glance/glance-api.conf
+<pre>
+[glance_store]
+stores = rbd
+default_store = rbd
+rbd_store_pool = images
+rbd_store_user = glance
+rbd_store_ceph_conf = /etc/ceph/ceph.conf
+
+# Enable copy-on-write
+show_image_direct_url = True
+
+
+# Disable cache management
+[paste_deploy]
+flavor = keystone
+</pre>
+
+On the ansible controller place /etc/kolla/config/nova/nova-compute.conf
+<pre>
+[libvirt]
+images_rbd_pool=vms
+images_type=rbd
+images_rbd_ceph_conf=/etc/ceph/ceph.conf
+rbd_user=nova
+</pre>
+
+On the ansible controller place /etc/kolla/config/gnocchi/gnocchi.conf
+<pre>
+[storage]
+driver = ceph
+ceph_username = gnocchi
+ceph_keyring = /etc/ceph/ceph.client.gnocchi.keyring
+ceph_conffile = /etc/ceph/ceph.conf
+</pre>
+
+
+On the ansible controller, run:
+<pre>
+sudo cp /etc/ceph/ceph.conf /etc/kolla/config/cinder/
+sudo cp /etc/ceph/ceph.conf /etc/kolla/config/glance/
+sudo cp /etc/ceph/ceph.conf /etc/kolla/config/nova/
+sudo cp /etc/ceph/ceph.conf /etc/kolla/config/gnocchi/
+
+echo "
+[client]
+  rbd_cache = true
+  rbd_cache_writethrough_until_flush = true
+  admin_socket = /var/run/ceph/guests/$cluster-$type.$id.$pid.$cctid.asok
+  log_file = /var/log/qemu/qemu-guest-$pid.log
+  rbd_concurrent_management_ops = 20" | sudo tee -a /etc/kolla/config/nova/ceph.conf
+</pre>
+
+Finally, in your kolla-ansible's globals.yml file, fix the nova client's keyring for ceph:
+<pre>
+ceph_nova_keyring: "ceph.client.nova.keyring"
+</pre>
 
