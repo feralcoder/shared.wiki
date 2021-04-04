@@ -12,7 +12,6 @@ Hardware Requirements:
 - Enterprise-grade hardware WRT containerization, virtualization, and OOB support;
 - Silent without much extra modification;
 - Core dense primarily, memory expansive secondarily;
-- Extra-Credit: extend same priorities to include SAS expansion / chassis specs;
 
 Software Requirements:
 - Resiliant Storage: Resistant to drive failures, node failures, and bit rot (ie block-level checksums);
