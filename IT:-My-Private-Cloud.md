@@ -41,7 +41,7 @@ In addition to providing block-level checksumming, Ceph now provides erasure cod
 
 ## Server Platform
 [[IT: OpenStack Servers]]<br>
-Initially I had planned to use lower-criticality systems for for my admin hosts, but even there encountered disk and RAM reliability liabilities.  Now, every OpenStack component lives on some form of HPE Proliant server.
+Initially I had planned to use lower-criticality systems for my admin hosts, but even there encountered disk and RAM reliability liabilities.  Now, every OpenStack component lives on some form of HPE Proliant server.
 
 [[bl460c Gen6 Blade|Servers: HP Proliant BL460c Gen6]]: Westmere-based, control nodes.<br>
 [[bl460c Gen8 Blade|Servers: HP Proliant BL460c Gen8]]: Ivy-Bridge-based, primary control nodes.<br>
