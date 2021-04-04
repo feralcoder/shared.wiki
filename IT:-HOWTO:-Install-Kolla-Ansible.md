@@ -60,7 +60,7 @@ I have 3 control nodes for HA, and 5 compute nodes.
 #### Users
 Before installation I add a 'stack' user on every host and configure this to be the ansible_user.  On the ansible controller I just use my own user.
 
-The ansible controller uses my own user name, and I grant passwordless sudo to myself.
+I grant passwordless sudo to myself on the ansible controller:
 <pre>
 echo "$USER ALL=(root) NOPASSWD:ALL' | sudo tee /etc/sudoers.d/$USER"
 ssh root@yoda "echo 'stack ALL=(root) NOPASSWD:ALL' > /etc/sudoers.d/stack"
