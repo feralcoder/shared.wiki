@@ -4,6 +4,8 @@
 [[feralcoder IT|IT]]<br>
 
 
+## HOWTO Do It Yourself
+[[IT: Kolla-Ansible OpenStack Deployment]]
 
 ## IAAS Mission / Requirements
 Design a generally useful DIY reference architecture which is suitable to any environment.
