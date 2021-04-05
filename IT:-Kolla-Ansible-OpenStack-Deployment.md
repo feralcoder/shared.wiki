@@ -33,7 +33,19 @@ I'm deploying OpenStack Victoria, on top of Ceph Nautilus.<br>
 
 
 ## My Infrastructure
-#### Local Docker Registries
+
+### Ceph
+Kolla-Ansible used to also deploy Ceph.  This is no longer the case.<br>
+I'm using ceph-ansible to deploy ceph.  There are some mismatced configurations to resolve before this layering works.
+
+See the [[HOWTO: Install Ceph|IT: HOWTO: Install Ceph]]  page for details on installing Ceph.
+
+### Network
+I'm using a NIC per network to achieve isolation.  Since my servers have differently named interfaces (combination of dl380p G8's, bl460c G6's, and bl460c G8's), I've created consistently named bonds on every server.  Each bond has only one NIC in it, but it gives me a single naming scheme to deploy onto.
+
+See the [[HOWTO: Install Kolla-Ansible|IT: HOWTO: Install Kolla-Ansible]] page for details on setting up the network.
+
+### Local Docker Registries
 It's highly advisable to set up a local Docker pull-thru registry, so you're only pulling each container once, however many hosts you deploy to, and however many times you redeploy.
 
 I've got reasons to build my own Kolla containers, so I need a local Docker registry to push them to.  Even without custom containers, you'd benefit from setting up a local Docker Registry to push to:
@@ -53,7 +65,6 @@ To achieve "version-pinning", I do something like this:
     - Build
 
 Since you can't push packages to a pull-thru registry, you'll need 2 Docker registries to do version pinning.<br>
-Here is my docker registry setup process: [[IT: Docker Registries]].
 
 #### Custom Containers
 I build custom containers, for a few reasons:<br>
@@ -64,14 +75,3 @@ I build custom containers, for a few reasons:<br>
 
 #### Docker Registry Setup
 See the [[HOWTO: Setup Docker Registries|IT: HOWTO: Setup Docker Registries]] page for details on setting up local and pull-thru Docker registries.
-
-#### Ceph
-Kolla-Ansible used to also deploy Ceph.  This is no longer the case.<br>
-I'm using ceph-ansible to deploy ceph.  There are some mismatced configurations to resolve before this layering works.
-
-See the [[HOWTO: Install Ceph|IT: HOWTO: Install Ceph]]  page for details on installing Ceph.
-
-#### Network
-I'm using a NIC per network to achieve isolation.  Since my servers have differently named interfaces (combination of dl380p G8's, bl460c G6's, and bl460c G8's), I've created consistently named bonds on every server.  Each bond has only one NIC in it, but it gives me a single naming scheme to deploy onto.
-
-See the [[HOWTO: Install Kolla-Ansible|IT: HOWTO: Install Kolla-Ansible]] page for details on setting up the network.
