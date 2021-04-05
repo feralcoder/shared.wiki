@@ -15,8 +15,9 @@ My Ceph and OpenStack deployment process requires 2 different registry setups:
 
 The local registry allows me to pin container versions where upstream versioning doesn't allow.  For example, Kolla-Ansible containers are versioned only as "Victoria".  I retag these with datestamps and push them locally so that my deployments are predictable and locally sourced.
 
-See [[IT: Kolla Ansible OpenStack Deployment]] for more discussion on the need for local registries.
+See [[IT: Kolla Ansible-OpenStack Deployment]] for more discussion on the need for local registries.
 
+See [[IT: HOWTO: Kolla-Ansible Container Management]] for how to use these registries to manage the container lifecycle.
 
 ## Setup Docker
 <pre>
