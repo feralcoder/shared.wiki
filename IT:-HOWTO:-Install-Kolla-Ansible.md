@@ -247,5 +247,5 @@ ansible -i $INVENTORY all -m deploy
 
 You may iterate through deploy / destroy steps until you've got a working stack.  That's the ideal situation, at least.  I've found there are times when a full environment wipe and rebuild is required.  I hope you're building scripts for all this...
 <pre>
-ansible -i $INVENTORY all -m destroy 
+ansible -i $INVENTORY all -m destroy --yes-i-really-really-mean-it
 </pre>
