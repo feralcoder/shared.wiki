@@ -15,13 +15,15 @@
 ### The Why
 The kolla-ansible images are only tagged by OpenStack release upstream, eg "victoria".  As published, there's no way for me to guarantee version stability across rebuilds.  Even when I build a local pull-thru cache, there's no way to guarantee my next build will be using a version in that cache.
 
-To give myself version stability I have separated the image pull process from deployment, and I retag all images to a point-in-time identifier.  I then push those localized images into a local Docker registry.  I can then pull updated images and localize them outside of the deployment process, making my deployments fast and reliable, and giving me the ability to roll back to earlier versions if I don't like a change I've received.
+To give myself version stability I have separated the image pull process from deployment, and I retag all images to a point-in-time identifier.  I then push those localized images into a local Docker registry.  This allows me to deploy predictably and quickly, and update containers for future building and testing outside the deployment cycle.  And if I run into issues after an update, I have the earlier version tagged locally to roll back to.
 
-Since you can't push packages to a pull-thru registry, I need 2 Docker registries to do version pinning.
+A local registry is also required to customize and build my own container versions.
+
+Since you can't push packages to a pull-thru registry, I need 2 Docker registries to do this cacheing and versioning.
 
 ### The How
 #### High-Level View
-The fetching is still done by the kolla-ansible scripts, be it updates from upstream, or pinned localized versions.  I toggle settings in /etc/kolla/globals.yml at different stages of deployment to do the fetch-localize-push-use dance.
+My fetching (of prebuilt images) is still done by the kolla-ansible scripts, be it updates from upstream, or pinned localized versions.  I toggle settings in /etc/kolla/globals.yml at different stages of deployment to do the fetch-localize-push-use dance.
 - When I run "kolla-ansible bootstrap-servers" I need the local registry configured, so that stack hosts are configured with appropriate insecure-registries configs.
 - I use "kolla-ansible pull" to prefetch the latest packages, when I want to update. For this I reconfigure globals.yml to point at kolla/*:victoria.
 - After I fetch the latest containers, I run a loop on one of my stack hosts to pull them from my pull-through cache, tag them to my local registry with a date stamp tag, and push them to my local registry.
