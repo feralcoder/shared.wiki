@@ -13,12 +13,15 @@
 ## Applicability
 I'm building OpenStack:Victoria via Kolla-Ansible, with Ceph:Nautilus via Ceph-Ansible, on CentOS 8.  Both deployments are containerized on baremetal.  I'm using Docker instead of Podman, and am having to fight code in ceph-ansible to do it, more on that in the Ceph HOWTO linked above.
 
+#### Binary vs Source Containers
+You can use containers built from binary packages or source, configured via kolla_install_type=[binary|source] in globals.yml.  This setting does not mean "fetch built containers" vs "pull code and build".  The difference is, rather, "containers built from RPM's" vs "containers built from source".  Docker.io hosts both types, and you can build both types locally.
+
 
 ## Localizing Kolla-Ansible Images
 ### The Why
-The kolla-ansible images are only tagged by OpenStack release upstream, eg "victoria".  As published, there's no way for me to guarantee version stability across rebuilds.  Even when I build a local pull-thru cache, there's no way to guarantee my next build will be using a version in that cache.
+The kolla-ansible images are only tagged by OpenStack release upstream, eg "victoria".  As published, there's no way for me to guarantee version stability across rebuilds.  Even when I use a local pull-thru cache, there's no way to guarantee my next build will be using a version in that cache.
 
-To give myself version stability I have separated the image pull process from deployment, and I retag all images to a point-in-time identifier.  I then push those localized images into a local Docker registry.  This allows me to deploy predictably and quickly, and update containers for future building and testing outside the deployment cycle.  And if I run into issues after an update, I have the earlier version tagged locally to roll back to.
+To give myself version stability I have separated the image pull process from deployment, and I retag all images to a point-in-time identifier.  I then push those localized images into a local Docker registry.  This allows me to deploy predictably and quickly, and update containers for future building and testing outside the deployment cycle.  Also, if I run into issues after an update, I have the earlier version tagged locally to roll back to.
 
 A local registry is also required to customize and build my own container versions.
 
@@ -31,9 +34,6 @@ My fetching (of prebuilt images) is still done by the kolla-ansible scripts, be 
 - I use "kolla-ansible pull" to prefetch the latest packages, when I want to update. For this I reconfigure globals.yml to point at "kolla/*:victoria" images."
 - After I fetch the latest containers, I run a loop on one of my stack hosts to pull them from my pull-through cache, tag them to my local registry with a date stamp tag, and push them to my local registry.
 - Before I run the actual deploy I configure globals.yml to use my local registry and tags.
-
-#### Binary vs Source Containers
-You can use containers built from binary packages or source, configured via kolla_install_type=[binary|source] in globals.yml.  This setting does not mean "fetch built containers" vs "pull code and build".  The difference is, rather, "containers built from RPM's" vs "containers built from source".  Docker.io hosts both types, and you can build both types locally.
 
 #### Pseudocode
 
