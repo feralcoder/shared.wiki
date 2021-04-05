@@ -8,7 +8,7 @@
 
 
 # [[My Private Cloud|IT: My Private Cloud]]
-My cloud will be OpenStack.  The installer is a system of its own, with many competing options.<br>
+My cloud will be OpenStack.  The installer is a system of its own, with many competitors.<br>
 I'm using Kolla-Ansible to deploy my stack, after other false starts.<br>
 [[IT: Kolla-Ansible Openstack Deployment]] - Nitty gritty installation details, and how to do it yourself.<br>
 
