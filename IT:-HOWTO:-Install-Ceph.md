@@ -225,6 +225,25 @@ ansible-playbook $CEPH_CHECKOUT_DIR/site-docker.yml -i $INVENTORY -e container_p
 Ceph and Kolla-Ansible require substantial additional configuration to work together.<br>
 (CLIENT AUTH DETAILS HERE:  https://docs.ceph.com/en/latest/rbd/rbd-openstack/)
 
+My configuration enables glance, cinder, nova, and gnocchi to use ceph-backed storage.  I tried enabling manila, encountered problems, and will revisit as time allows.
+
+### Kolla-Ansible - Ceph Configuration
+Enable desired systems in kolla-ansible's globals.yml:
+<pre>
+enable_cinder: "yes"
+enable_gnocchi: "yes"
+enable_grafana: "yes"
+
+gnocchi_backend_storage: "rbd"
+glance_backend_ceph: "yes"
+cinder_backend_ceph: "yes"
+nova_backend_ceph: "yes"
+
+external_ceph_cephx_enabled: "yes"
+</pre>
+Cephx can be disabled, above, if needed to debug integration issues.
+
+### Kolla-Ansible - Ceph Authentication
 On the ansible controller, run:
 <pre>
 # Specify ceph_mon hosts, enable cephx authentication
