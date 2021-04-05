@@ -24,10 +24,15 @@ Since you can't push packages to a pull-thru registry, I need 2 Docker registrie
 ### The How
 #### High-Level View
 My fetching (of prebuilt images) is still done by the kolla-ansible scripts, be it updates from upstream, or pinned localized versions.  I toggle settings in /etc/kolla/globals.yml at different stages of deployment to do the fetch-localize-push-use dance.
-- When I run "kolla-ansible bootstrap-servers" I need the local registry configured, so that stack hosts are configured with appropriate insecure-registries configs.
-- I use "kolla-ansible pull" to prefetch the latest packages, when I want to update. For this I reconfigure globals.yml to point at kolla/*:victoria.
+- When I run "kolla-ansible bootstrap-servers" I need the local registry configured, so that stack hosts are configured with appropriate insecure-registries Docker configs.
+- I use "kolla-ansible pull" to prefetch the latest packages, when I want to update. For this I reconfigure globals.yml to point at "kolla/*:victoria" images."
 - After I fetch the latest containers, I run a loop on one of my stack hosts to pull them from my pull-through cache, tag them to my local registry with a date stamp tag, and push them to my local registry.
 - Before I run the actual deploy I configure globals.yml to use my local registry and tags.
+
+#### Binary vs Source Containers
+You can use containers built from binary packages or source, configured via kolla_install_type=[binary|source] in globals.yml.  This setting does not mean "fetch built containers" vs "pull code and build".  The difference is, rather, "containers built from RPM's" vs "containers built from source".  Docker.io hosts both types, and you can build both types locally.
+
+#### Pseudocode
 
 These are the settings of interest in /etc/kolla/globals.yml:
 <pre>
@@ -35,16 +40,20 @@ These are the settings of interest in /etc/kolla/globals.yml:
 #docker_registry: 192.168.127.220:4001
 #docker_namespace: "feralcoder"
 #openstack_release: "feralcoder-20210321"
+#kolla_install_type: "binary"
 
 # LATEST CONTAINER VERSIONS
 docker_registry:
 docker_registry_username: feralcoder
 docker_namespace: "kolla"
 openstack_release: "victoria"
+kolla_install_type: "binary"
 </pre>
 
 My pseudocode looks something like this:
 <pre>
+INSTALL_TYPE=binary
+
 use_localized_containers () {
   cp $KOLLA_SETUP_DIR/files/kolla-globals-localpull.yml /etc/kolla/globals.yml
   cat $KOLLA_SETUP_DIR/files/kolla-globals-remainder.yml >> /etc/kolla/globals.yml
@@ -58,7 +67,7 @@ use_latest_dockerhub_containers () {
 
 localize_latest_containers () {
   KOLLA_PULL_THRU_CACHE=/registry/docker/pullthru-registry/docker/registry/v2/repositories/kolla/
-  for CONTAINER in `ls $KOLLA_PULL_THRU_CACHE`; do
+  for CONTAINER in `ls -d $KOLLA_PULL_THRU_CACHE/*${INSTALL_TYPE}*`; do
     ssh root@$PULL_HOST "docker image pull kolla/$CONTAINER:victoria"
     ssh root@$PULL_HOST "docker image tag kolla/$CONTAINER:victoria $LOCAL_REGISTRY/feralcoder/$CONTAINER:$TAG"
     ssh root@$PULL_HOST "docker image push $LOCAL_REGISTRY/feralcoder/$CONTAINER:$TAG"
@@ -75,11 +84,9 @@ kolla-ansible -i $INVENTORY deploy
 </pre>
 
 ## Customizing the Kolla-Ansible Container Images
-The kolla-ansible fetch mechanics allow you to specify image type: binary or source.  This does not mean "fetch built containers" vs "pull code and build".  The difference is, rather, "containers built from RPM's" vs "containers built from source".  Iff you're using the default "kolla/$CONTAINER:victoria" container registry and tags, you'll be pulling built containers whether you specify 'binary' or 'source'.
+To build your own containers, you'll need to use Kolla, the container lifecycle system which Kolla-Ansible is built around.
 
-To pull source and build your own containers, you'll need to use Kolla, the container lifecycle system which Kolla-Ansible is built around.  And when building your own containers, you can build them from 'binary' packages or 'source'.  This process requires a local Docker registry to push your containers to.
-
-When building your own containers you'll benefit by having local RPM/APT repos so all your containers aren't refetching all the same packages over the internet.  It's essential, really.  I won't explain this process here, it's straightforward and well documented by the internet.  There are many ways to do it, and your solution will depend on your own preferences and environment, but it should be easy.  The hardest part will be waiting the day(s) for your initial sync to finish.
+When building your own containers you'll benefit by having local RPM/APT repos so all your containers aren't refetching all the same packages over the internet.  It's essential, really.  I won't explain this process here, it's straightforward and well documented by the internet.  There are many ways to do it, and your solution will depend on your own preferences and environment, but it should be easy.  The hardest part will be waiting the day(s) for your initial syncs to finish.
 
 After you've set up a local package repo, you'll need to modify the base container image to point at those repos.  Then you can build.  I will go over this part.
 
