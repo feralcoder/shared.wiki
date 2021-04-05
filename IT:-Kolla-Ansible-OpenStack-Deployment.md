@@ -11,6 +11,7 @@ I'm building on enterprise servers and network, with an entirely production mind
 [[IT: HOWTO: Install Kolla-Ansible]]<br>
 [[IT: HOWTO: Install Ceph]]<br>
 [[IT: HOWTO: Setup Docker Registries For OpenStack]]<br>
+[[IT: HOWTO: Kolla-Ansible Container Management]]<br>
 
 ## History
 #### Abandoned: OpenStack On OpenStack
