@@ -54,7 +54,7 @@ sudo systemctl enable --now docker
 ## About Registry Storage
 You'll want the registries to store onto a volume outside the containers.  This will allow you to locate container storage separate from registry storage, and also more easily manage registry persistence across rebuilds.  As the registry containers are destroyed and recreated, all registry state will persist in the cache.
 
-I mount a /registry/ volume from a raided arary which persists acrross host rebuilds.
+I mount a /registry/ volume from a raided array which persists acrross host rebuilds.
 
 This line in the registry start scripts does the mapping:
 <pre>
