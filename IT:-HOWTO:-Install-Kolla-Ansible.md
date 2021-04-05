@@ -6,7 +6,7 @@
 
 ## HOWTOS
 [[IT: HOWTO: Install Ceph]]<br>
-[[IT: HOWTO: Setup Docker Registries]]<br>
+[[IT: HOWTO: Setup Docker Registries For OpenStack]]<br>
 
 #### Ceph
 Kolla-Ansible used to also deploy Ceph.  This is no longer the case.<br>

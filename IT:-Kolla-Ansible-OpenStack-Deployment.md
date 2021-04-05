@@ -10,7 +10,7 @@ I'm building on enterprise servers and network, with an entirely production mind
 ## HOWTOS
 [[IT: HOWTO: Install Kolla-Ansible]]<br>
 [[IT: HOWTO: Install Ceph]]<br>
-[[IT: HOWTO: Setup Docker Registries]]<br>
+[[IT: HOWTO: Setup Docker Registries For OpenStack]]<br>
 
 ## History
 #### Abandoned: OpenStack On OpenStack
