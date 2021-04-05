@@ -10,6 +10,9 @@
 [[IT: HOWTO: Setup Docker Registries For OpenStack]]<br>
 
 
+## Applicability
+I'm building Kolla-Ansible:Victoria with Ceph:Nautilus on CentOS 8.  Both deployments are containerized on baremetal.
+
 
 ## Localizing Kolla-Ansible Images
 ### The Why
