@@ -13,8 +13,6 @@ I'm using Kolla-Ansible to deploy my stack, after other false starts.<br>
 
 Nitty gritty installation details, and how to do it yourself:<br>
 [[IT: Kolla-Ansible Openstack Deployment]]<br>
-[[IT: Kolla-Ansible Openstack Deployment]]<br>
-
 
 
 ## Cloud Physical
