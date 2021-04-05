@@ -56,8 +56,13 @@ You'll want the registries to store onto a volume outside the containers.  This 
 
 I mount a /registry/ volume from a raided arary which persists acrross host rebuilds.
 
+This line in the registry start scripts does the mapping:
+<pre>
+ -v /registry/docker/local-registry:/var/lib/registry
+</pre>
+
 ## Setup Local Registry
-### Place Files
+#### Place Files
 sudo vi /usr/local/bin/docker-local-registry-start.sh
 <pre>
 #!/bin/bash
@@ -98,8 +103,9 @@ ExecStop=/usr/local/bin/docker-local-registry-stop.sh
 WantedBy=multi-user.target
 </pre>
 
-### Run on Host
+#### Run on Host
 <pre>
+sudo mkdir -p /registry/docker-local-registry
 sudo chmod 755 /usr/local/bin/docker-local-registry-start.sh
 sudo chmod 755 /usr/local/bin/docker-local-registry-stop.sh
 sudo chmod 644 /etc/systemd/system/docker-local-registry.service
@@ -110,6 +116,8 @@ sudo systemctl start docker-local-registry
 
 
 ## Setup Pullthru Registry
+
+#### Place Files
 
 sudo vi usr/local/bin/docker-pullthru-registry-start.sh
 <pre>
@@ -152,8 +160,9 @@ ExecStop=/usr/local/bin/docker-pullthru-registry-stop.sh
 WantedBy=multi-user.target
 </pre>
 
-### Run on Host
+#### Run on Host
 <pre>
+sudo mkdir -p /registry/docker-pullthru-registry
 sudo chmod 755 /usr/local/bin/docker-pullthru-registry-start.sh
 sudo chmod 755 /usr/local/bin/docker-pullthru-registry-stop.sh
 sudo chmod 644 /etc/systemd/system/docker-pullthru-registry.service
@@ -177,7 +186,7 @@ sudo systemctl restart Docker
 </pre>
 
 ## Verify
-Run tcpdump on the registry server and pull a package on a client to verify Docker is behaving properly.
+Run tcpdump on the registry server and pull a container image on a client to verify Docker is behaving properly.
 
 On registry server:
 <pre>
@@ -191,7 +200,7 @@ sudo docker pull centos
 </pre>
 
 
-Client IP: 192.168.127.214
+Client IP: 192.168.127.214<br>
 Registry Server IP: 192.168.127.220<br>
 Pull-Thru Cache IP: 172.26.0.3<br>
 
