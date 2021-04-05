@@ -74,4 +74,4 @@ I build custom containers, for a few reasons:<br>
 - I still don't have Octavia running, and I believe the fix will involve some customization of the Octavia container.
 
 #### Docker Registry Setup
-See the [[HOWTO: Setup Docker Registries|IT: HOWTO: Setup Docker Registries]] page for details on setting up local and pull-thru Docker registries.
+See the [[HOWTO: Setup Docker Registries|IT: HOWTO: Setup Docker Registries For Ansible-Kolla]] page for details on setting up local and pull-thru Docker registries.

@@ -7,6 +7,7 @@
 ## HOWTOS
 [[IT: HOWTO: Install Kolla-Ansible]]<br>
 [[IT: HOWTO: Setup Docker Registries For OpenStack]]<br>
+[[IT: HOWTO: Kolla-Ansible Container Management]]<br>
 
 ## HOWTO
 ### Preface

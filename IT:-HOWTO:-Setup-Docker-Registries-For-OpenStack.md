@@ -7,6 +7,7 @@
 ## HOWTOS
 [[IT: HOWTO: Install Kolla-Ansible]]<br>
 [[IT: HOWTO: Install Ceph]]<br>
+[[IT: HOWTO: Kolla-Ansible Container Management]]<br>
 
 ## Local and Pullthru Registries
 My Ceph and OpenStack deployment process requires 2 different registry setups:
