@@ -12,7 +12,7 @@
 
 
 ## Background
-OpenStack has offered LBAAS in Neutron for several releases.  Neutron-LBAAS has been retired in favor of Octavia, which offers many improvements and is enabling of the new virtual and software network technologies in the pipeline.
+OpenStack has offered LBAAS in Neutron for several releases.  Neutron-LBAAS has been retired in favor of Octavia, which offers many improvements and enables the new virtual and software network technologies in the pipeline.  Another is that amphorae are deployed as VM's, not controller services, making the whole architecture much more scaleable.
 
 One noteable facility in Octavia is support for redundant load balancer units (amphorae) for failover and capacity.
 
@@ -20,7 +20,7 @@ One noteable facility in Octavia is support for redundant load balancer units (a
 Setting up Octavia has been an ordeal, and deserves its own page.  There are many issues with the default installation not explained in docs, not captured in Ansible, and some misdocumented things, also.
 
 #### Manual Network Configuration
-The Octavia management layer interracts with Amphora over a private management network.  This network does not provision properly. Some neutron and OVS configurations are not handled by Ansible and needed to be edited into .ini files directly.  VLAN interfaces needed to be established on all control nodes, with startup scripts, and some OVS action in network containers.
+The Octavia management layer interracts with Amphora over a private management network.  This network does not provision properly. Some neutron and OVS configurations are not handled by Ansible and need to be edited into .ini files directly.  VLAN interfaces need to be established on all control nodes, with startup scripts and some OVS action in network containers.
 
 #### Amphora Building
 The amphora is the basic load-balancer unit in Octavia.  As a VM living alongside compute resources, it allows better scaling than the Neutron-LBAAS model, where balancers lived on the network nodes, usually the controllers.
@@ -48,7 +48,7 @@ octavia_certs_organizational_unit: Octavia
 
 
 #### Network
-I'm running the Octavia management network on a VLAN on my external physical network.  To enable this interface on all nodes (the amphorae run on compute nodes), I had to enable provider networks in neutron.  The 'v-lbaas' network interface isn't defined anywhere, yet - this is one I had to set up outside of kolla-ansible.
+I'm running the Octavia management network on a VLAN on my external physical network.  To enable this interface on all nodes (since the amphorae run on compute nodes) I have to enable provider networks in neutron.  The 'v-lbaas' network interface isn't defined anywhere, yet - this is one I have to set up outside of kolla-ansible.
 
 In globals.yml:
 <pre>
@@ -72,7 +72,7 @@ octavia_amp_network:
 octavia_network_interface: v-lbaas
 </pre>
 
-This configuration wasn't sufficient to drive network setup.  I also had to map the network:VLAN directly into neutron's configs.
+This configuration isn't sufficient to drive network setup.  I also have to map the network:VLAN directly into neutron's configs.
 In $KOLLA_ANSIBLE_CODE_CHECKOUT/share/kolla-ansible/ansible/roles/neutron/templates/ml2_conf.ini.j2:
 <pre>
 [ml2_type_vlan]
@@ -83,7 +83,7 @@ network_vlan_ranges = physnet1:131:131
 {% endif %}
 </pre>
 
-More network configuration was required, which I'll detail later, in the Post-Install section.
+More network configuration is required, which I'll detail later, in the Post-Install section.
 
 #### Amphora
 Configure a flavor for your amphora instances, in globals.yml:
@@ -120,7 +120,7 @@ Run this to deploy Octavia.  Note the other services I'm updating, too: notably 
 #### Amphora
 Some code patching is required on the octavia-workers to allow the user data (certs) to be transferred to new amphorae.  
 
-This can also be done before the containers are built, see the "Custom Containers" section of the [[HOWTO: Kolla-Ansible Container Management|IT: HOWTO: Kolla-Ansible Container Management]] for that.
+This can also be done before the containers are built and stuffed into your registry, see the "Custom Containers" section of the [[Kolla-Ansible Container Management HOWTO|IT: HOWTO: Kolla-Ansible Container Management]] for that.
 
 First, the patch:
 <pre>
@@ -157,7 +157,7 @@ Get the code and apply the patch:
 CODE_DIR=you/tell/me
 mkdir -p  $CODE_DIR/openstack/ && cd  $CODE_DIR/openstack/ && git clone https://github.com/openstack/octavia
 git apply $PATH_TO_PATCH/octavia-Fix-userdata-template.patch
-<pre>
+</pre>
 
 For each controller, do this:
 <pre>
