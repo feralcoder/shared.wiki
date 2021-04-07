@@ -106,6 +106,8 @@ git checkout stable/victoria
 cd ..
 pip3 install kolla/
 pip3 install tox
+</pre>
+
 
 # Generate 
 <pre>
