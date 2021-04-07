@@ -12,17 +12,19 @@
 
 ## HOWTO
 ### Preface
-My Ceph installation is cool by itself, but it's meant to serve as the storage layer for OpenStack.  As such, this HOWTO is written to be used in conjunction with the [[Kolla-Ansible OpenStack Deployment HOWTO|IT: Kolla-Ansible OpenStack Deployment]].  Some requirements for Ceph won't be listed here because they're already outlined there.  I will try to note and refer, though.
+My Ceph installation is useful by itself, but its higher purpose is to serve as the storage layer for OpenStack.  As such, this HOWTO is written to be used in conjunction with the [[Kolla-Ansible OpenStack Deployment HOWTO|IT: Kolla-Ansible OpenStack Deployment]].  Some requirements for Ceph won't be listed here because they're already outlined there.  I will try to note and refer, though.
 
 ### Environment
 #### Docker Registry
-The OpenStack HOWTO outlines some issues which necessitate having local Docker regisries, and they apply to the Ceph install also.
+The OpenStack HOWTO outlines some issues which necessitate having local Docker regisries, and they apply to the Ceph install also.<br>
+[[HOWTO: Setup Docker Registries For OpenStack|IT: HOWTO: Setup Docker Registries For OpenStack]]<br>
 
 There is one difference with ceph-ansible, though, which alleviates some of those problems: the ceph-ansible containers are version-tagged at points in time, so it may be sufficient to use only a pull-thru container cache, if you're only deploying Ceph.
 
 #### Docker vs Podman
 CentOS 8 doesn't support Docker CE, and the ceph-ansible maintainers take this to heart.  Ansible scripts categorically assume podman on CentOS 8 systems.  Some modification of upstream scripts is required to usse Docker.  These scripts are updated frequently, so be ready to manage and merge...<br>
-[[IT: HOWTO: Ceph-Ansible Diffs For Docker]]
+
+At some point in the future I will revisit this and switch over to podman.
 
 #### OpenStack Overlap
 Requiremnts already handled in the OpenStack HOWTO include, at least: users, python, ansible, venvs, firewall, sshpass, podman/buildah removal, network bond setup...
@@ -34,13 +36,19 @@ I'm using the stack user for both kolla-ansible and ceph-ansible deployments.
 <pre>
 VERSION=4.0 # Nautilus
 
-cd $CODE_DIR
+mkdir ~/CODE/ceph && cd ~/CODE/ceph
 git clone https://github.com/ceph/ceph-ansible.git
 cd ceph-ansible
 git checkout stable-$VERSION
 pip install -U pip
 pip install -r requirements.txt
+</pre>
 
+#### Set up Virtual Environment
+I recommend doing your work in a virtual environment dedicated to ceph-ansible.
+
+First, set it up:
+<pre>
 mkdir -p ~/CODE/venvs/ceph-ansible
 python3 -m venv ~/CODE/venvs/ceph-ansible
 source ~/CODE/venvs/ceph-ansible/bin/activate
@@ -103,35 +111,41 @@ Edit and place $CEPH_CODE_DIR/group_vars/all.yml.
 
 For me, this configuration includes:
 - Ceph is pinned to a point-in-time version tag, so I can decide when I'm ready to deal with pulling and testing updates.
-- I've created named bonds for reliable interface identification across servers (see OpenStack HOWTO)
+- I've created named bonds for reliable interface identification across servers (see the [[Kolla-Ansible OpenStack HOWTO|IT: HOWTO: Install Kolla-Ansible]])
 - public_network matches the radosgw/monitor interface
 - cluster_network matches the cluster_interface
-- cephx requires considerable additional configuration in OpenStack, and some corrections too
+- configure desired dashboard parameters
 - ceph_docker_image and ceph_docker_registry can be changed to support a localized and possibly customized container image
+- ceph can make some optimizations if you intend to run other tasks, ie OpenStack Compute, on the same hosts (HCI=Hyper-Converged-Infrastructure)
+- cephx requires considerable additional configuration in OpenStack, and some corrections too
 <pre>
 % diff ceph-all.yml ceph-all-sample.yml
-< generate_fsid: true
-< journal_size: 5120
+
+< ceph_docker_image_tag: master-86da1a4-nautilus-centos-7
+<
 < radosgw_interface: bond4
 < monitor_interface: bond4
 < cluster_interface: bond5
+<
 < public_network: 172.18.0.0/24
 < cluster_network: 172.19.0.0/24
-< ceph_docker_image: "ceph/daemon"
-< ceph_docker_image_tag: master-86da1a4-nautilus-centos-7
-< containerized_deployment: true
-< ceph_docker_registry: docker.io
-< dashboard_admin_password: s3cr3t
-< grafana_admin_password: s3cr3t
-< is_hci: true
-< cephx: true
-< configure_firewall: false
+<
 < dashboard_enabled: True
 < dashboard_protocol: https
+< dashboard_frontend_vip: '172.18.0.10'
 < dashboard_port: 8443
+< dashboard_admin_password: s3cr3t
+< grafana_admin_password: s3cr3t
 < dashboard_crt: ''
 < dashboard_key: ''
-< dashboard_frontend_vip: '172.18.0.10'
+<
+< ceph_docker_image: "ceph/daemon"
+< containerized_deployment: true
+< ceph_docker_registry: docker.io
+<
+< is_hci: true
+<
+< cephx: true
 
 > # Dummy variable to avoid error because ansible does not recognize the
 > # file as a good configuration file when no variable in it.
@@ -139,21 +153,21 @@ For me, this configuration includes:
 </pre>
 
 #### Force Docker Over Podman
-I've decided I'm using Docker, ceph-ansible team has decided they won't do docker on CentOS 8.
+For automation compatibility reasons elsewhere, I've decided I'm using Docker.  The ceph-ansible team has decided they won't do docker on CentOS 8.
 
-In $CEPH_CHECKOUT_DIR/ceph-site-docker.yml:
+I have to override 'podman' logic in $CEPH_CHECKOUT_DIR/ceph-site-docker.yml:
 <pre>
 #container_binary: "{{ 'podman' if (podman_binary.stat.exists and ansible_facts['distribution'] == 'Fedora') or (ansible_facts['os_family'] == 'RedHat' and ansible_facts['distribution_major_version'] == '8') else 'docker' }}"
 container_binary: "{{ 'docker' }}"
 </pre>
 
-In $CEPH_CHECKOUT_DIR/roles/ceph-facts/tasks/container_binary.yml:
+And also in $CEPH_CHECKOUT_DIR/roles/ceph-facts/tasks/container_binary.yml:
 <pre>
 #container_binary: "{{ 'podman' if (podman_binary.stat.exists and ansible_facts['distribution'] == 'Fedora') or (ansible_facts['os_family'] == 'RedHat' and ansible_facts['distribution_major_version'] == '8') else 'docker' }}"
 container_binary: 'docker'
 </pre>
 
-In $CEPH_CHECKOUT_DIR/roles/ceph-container-engine/tasks/pre_requisites/prerequisites.yml, comment out everything _except_:
+And in $CEPH_CHECKOUT_DIR/roles/ceph-container-engine/tasks/pre_requisites/prerequisites.yml, I comment out everything _except_:
 <pre>
 - name: include specific variables
   include_vars: "{{ item }}"
@@ -168,17 +182,18 @@ In $CEPH_CHECKOUT_DIR/roles/ceph-container-engine/tasks/pre_requisites/prerequis
   tags: with_pkg
 </pre>
 
-#### OSDs
-Right now I've got a single OSD volume in each OSD server.  Each OSD volume consists of a spinning data drive, and an SSD db drive.  It's also possible to specify a WAL drive, but it will default to the DB drive if not provided (which will be the data drive if no DB drive is provided).  Recommendations I've seen are 4% DB to DATA sizing - I'm doing 240GB vs 4TB, 6%.
 
-I'm using Bluestore, because it's the only good way, now:
-- Elimination of the unnecessary filesystem intermediate layer is huge.
+#### OSDs
+Right now I've got a single OSD volume in each OSD server.  Each OSD volume consists of a spinning data drive for data, and an SSD db drive for DB and WAL.  It's possible to specify a separate WAL drive for each OSD, but it will default to the DB drive if not provided.  Both DB and WALL will be on the data drive if no DB drive is provided.  Sizing recommendations I've seen are 4% DB to DATA - I'm doing 240GB vs 4TB, 6%.
+
+I'm using Bluestore, because it's the only sensible way, now (vs Filestore):
+- Elimination of the unnecessary filesystem intermediate layer is huge, for performance and architectural correctness.
 - Block-level checksumming provides an entirely different category of data reliability.
 - Bluestore allows erasure coded pools to serve CephFS and RBD.
     - Maintaining rollback information for data overwrites is too expensive through the old OSD-on-Filesystem model.
     - Bluestore provides additional primitives to make this feasible.
 
-I'm using LVM OSD's for one reason: predictable device identification.  The other way would be to specify the raw devices, but even my Proliant servers don't give me 100% reliable device naming, and udev still doesn't support renaming the block devices.
+I'm using LVM OSD's for one reason: predictable device identification via LVM names.  The other way would be to specify the raw devices, but even my Proliant servers don't give me 100% reliable device naming, and udev still doesn't support renaming the block devices.
 
 $CEPH_CHECKOUT_DIR/group_vars/osds.yml:
 <pre>
@@ -192,11 +207,11 @@ lvm_volumes:
     db: OSD_1_db
     db_vg: OSD_1_db
 </pre>
-In addition to using LVM for reliable OSD identification by ceph-ansible, I'm also putting the LVM into a gpt partition, rather on the raw disk.  I do this so that my OSD management scripts can easily identify my OSD devices by partition name.
+In addition to using LVM for reliable OSD identification by ceph-ansible, I'm also putting LVM into a gpt partition, rather on the raw disk.  I do this so that my OSD management scripts can easily identify my OSD devices by partition name, and I can rebuild those devices without ever risking losing the identifying handle.
 
 To prepare these devices, I run on each OSD server:
 <pre>
-# ASSUME BLANK DRIVES
+# ASSUMING BLANK DRIVES
 DATA_VG=OSD_1_data   DATA_DEV=/dev/sdX
 DB_VG=OSD_1_db       DB_DEV=/dev/sdY
 
@@ -221,13 +236,18 @@ done
 
 
 ## Deploy
+Finally, we can wrap this up!  Nope, stick around, buddy.
+<pre>
 ansible-playbook $CEPH_CHECKOUT_DIR/site-docker.yml -i $INVENTORY -e container_package_name=docker-ce
+</pre>
 
 ## Ceph / OpenStack Integration
 Ceph and Kolla-Ansible require substantial additional configuration to work together.<br>
-(CLIENT AUTH DETAILS HERE:  https://docs.ceph.com/en/latest/rbd/rbd-openstack/)
+(More client auth details can be found here :  https://docs.ceph.com/en/latest/rbd/rbd-openstack/)
 
-My configuration enables glance, cinder, nova, and gnocchi to use ceph-backed storage.  I tried enabling manila, encountered problems, and will revisit as time allows.
+My configuration enables glance, cinder, nova, and gnocchi to use ceph-backed storage.  This gives me all the storage functionality I need for images, volumes, provisioning instances, and stack telemetry.
+
+I tried enabling manila, encountered problems, and will revisit as time allows.  It would be very nice to leverage my ceph cluster to provision fileservers.  With block-level checksumming and fragment-parity data resilience, we finally have a viable free multi-node alternative to single-node ZFS.
 
 ### Kolla-Ansible - Ceph Configuration
 Enable desired systems in kolla-ansible's globals.yml:
@@ -243,10 +263,10 @@ nova_backend_ceph: "yes"
 
 external_ceph_cephx_enabled: "yes"
 </pre>
-Cephx can be disabled, above, if needed to debug integration issues.
+It can be helpful to disable cephx (in both kolla-ansible's globals.yml and ceph-ansible's all.yml), to debug integration issues.
 
-### Kolla-Ansible - Ceph Authentication
-On the ansible controller, run:
+### Kolla-Ansible's External Ceph
+On the ansible controller, configure ceph mons into kolla-ansible's ceph.conf for all containers:
 <pre>
 # Specify ceph_mon hosts, enable cephx authentication
 MON_HOSTS="strange-api,merlin-api,gandalf-api"
@@ -254,12 +274,16 @@ MON_HOSTS="strange-api,merlin-api,gandalf-api"
 </pre>
 
 
-From within a ceph_mon container run:
+### Pool Setup
+From within a ceph_mon container adjust the page group numbers on the default pools:
 <pre>
 # Default Pools Have Too Few Page Groups
 ceph osd pool set cephfs_data pg_num 16
-ceph osd pool set cephfs_metadata pg_num 16
+ceph osd pool set cephfs_metadata pg_num16
+</pre>
 
+From a ceph_mon container, set up pools and client auth for the OpenStack services we'll be using.
+<pre>
 # CLIENT GLANCE
 ceph osd pool create images 32" $CEPH_MON
 rbd pool init images" $CEPH_MON
@@ -295,13 +319,20 @@ ceph auth get-or-create client.gnocchi mon 'allow r' osd 'allow class-read objec
 ceph auth get-or-create client.gnocchi -o /etc/ceph/ceph.client.gnocchi.keyring
 </pre>
 
-On same ceph mon host, run:
+
+### Ceph Client Authentication
+From the same ceph mon host, sync ceph client credentials to the ansible controller, to be used by kolla-ansible:
 <pre>
 cd /etc/ceph
 rsync   ceph.client.glance.keyring   ceph.client.cinder.keyring   ceph.client.cinder-backup.keyring   ceph.client.nova.keyring   ceph.client.gnocchi.keyring   root@$ANSIBLE_CONTROLLER:/etc/ceph
 </pre>
 
-On the ansible controller, run:
+Kolla-ansible's globals.yml needs a correction for the nova client:
+<pre>
+ceph_nova_keyring: "ceph.client.nova.keyring"
+</pre>
+
+On the ansible controller place the credentials for service deployment:
 <pre>
   cd /etc/kolla/config
   sudo mkdir -p   cinder/cinder-backup/   cinder/cinder-volume/   glance/   nova/   gnocchi/
@@ -314,8 +345,10 @@ On the ansible controller, run:
   sudo cp /etc/ceph/ceph.client.gnocchi.keyring /etc/kolla/config/gnocchi/
 </pre>
 
+### Configure Ceph Client Services
+On the ansible controller, place the following files to configure services via kolla-ansible deploy:
 
-On the ansible controller place /etc/kolla/config/cinder/cinder-backup.conf
+/etc/kolla/config/cinder/cinder-backup.conf
 <pre>
 [DEFAULT]
 backup_ceph_conf=/etc/ceph/ceph.conf
@@ -328,7 +361,7 @@ backup_ceph_stripe_count = 0
 restore_discard_excess_bytes = true
 </pre>
 
-On the ansible controller place /etc/kolla/config/cinder/cinder-volume.conf
+/etc/kolla/config/cinder/cinder-volume.conf
 <pre>
 [DEFAULT]
 enabled_backends=rbd-1
@@ -344,7 +377,7 @@ rbd_secret_uuid = {{ cinder_rbd_secret_uuid }}
 rados_connect_timeout = -1
 </pre>
 
-On the ansible controller place /etc/kolla/config/glance/glance-api.conf
+/etc/kolla/config/glance/glance-api.conf
 <pre>
 [glance_store]
 stores = rbd
@@ -362,7 +395,7 @@ show_image_direct_url = True
 flavor = keystone
 </pre>
 
-On the ansible controller place /etc/kolla/config/nova/nova-compute.conf
+/etc/kolla/config/nova/nova-compute.conf
 <pre>
 [libvirt]
 images_rbd_pool=vms
@@ -371,7 +404,7 @@ images_rbd_ceph_conf=/etc/ceph/ceph.conf
 rbd_user=nova
 </pre>
 
-On the ansible controller place /etc/kolla/config/gnocchi/gnocchi.conf
+/etc/kolla/config/gnocchi/gnocchi.conf
 <pre>
 [storage]
 driver = ceph
@@ -381,13 +414,16 @@ ceph_conffile = /etc/ceph/ceph.conf
 </pre>
 
 
-On the ansible controller, run:
+Stage the generic config to all client services:
 <pre>
 sudo cp /etc/ceph/ceph.conf /etc/kolla/config/cinder/
 sudo cp /etc/ceph/ceph.conf /etc/kolla/config/glance/
 sudo cp /etc/ceph/ceph.conf /etc/kolla/config/nova/
 sudo cp /etc/ceph/ceph.conf /etc/kolla/config/gnocchi/
+</pre>
 
+And add a little more configuration for nova:
+<pre>
 echo "
 [client]
   rbd_cache = true
@@ -396,9 +432,3 @@ echo "
   log_file = /var/log/qemu/qemu-guest-$pid.log
   rbd_concurrent_management_ops = 20" | sudo tee -a /etc/kolla/config/nova/ceph.conf
 </pre>
-
-Finally, in your kolla-ansible's globals.yml file, fix the nova client's keyring for ceph:
-<pre>
-ceph_nova_keyring: "ceph.client.nova.keyring"
-</pre>
-
