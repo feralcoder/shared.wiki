@@ -10,7 +10,7 @@
 [[IT: HOWTO: Kolla-Ansible Container Management]]<br>
 [[IT: HOWTO: Setup Octavia LBAAS]]<br>
 
-## HOWTO
+## Discussion
 ### Preface
 My Ceph installation is useful by itself, but its higher purpose is to serve as the storage layer for OpenStack.  As such, this HOWTO is written to be used in conjunction with the [[Kolla-Ansible OpenStack Deployment HOWTO|IT: Kolla-Ansible OpenStack Deployment]].  Some requirements for Ceph won't be listed here because they're already outlined there.  I will try to note and refer, though.
 
@@ -31,7 +31,7 @@ Requiremnts already handled in the OpenStack HOWTO include, at least: users, pyt
 
 I'm using the stack user for both kolla-ansible and ceph-ansible deployments.
 
-### Setup
+## Setup
 #### Get Ceph
 <pre>
 VERSION=4.0 # Nautilus
@@ -249,7 +249,7 @@ My configuration enables glance, cinder, nova, and gnocchi to use ceph-backed st
 
 I tried enabling manila, encountered problems, and will revisit as time allows.  It would be very nice to leverage my ceph cluster to provision fileservers.  With block-level checksumming and fragment-parity data resilience, we finally have a viable free multi-node alternative to single-node ZFS.
 
-### Kolla-Ansible - Ceph Configuration
+#### Kolla-Ansible - Ceph Configuration
 Enable desired systems in kolla-ansible's globals.yml:
 <pre>
 enable_cinder: "yes"
@@ -265,7 +265,7 @@ external_ceph_cephx_enabled: "yes"
 </pre>
 It can be helpful to disable cephx (in both kolla-ansible's globals.yml and ceph-ansible's all.yml), to debug integration issues.
 
-### Kolla-Ansible's External Ceph
+#### Kolla-Ansible's External Ceph
 On the ansible controller, configure ceph mons into kolla-ansible's ceph.conf for all containers:
 <pre>
 # Specify ceph_mon hosts, enable cephx authentication
@@ -274,7 +274,7 @@ MON_HOSTS="strange-api,merlin-api,gandalf-api"
 </pre>
 
 
-### Pool Setup
+#### Pool Setup
 From within a ceph_mon container adjust the page group numbers on the default pools:
 <pre>
 # Default Pools Have Too Few Page Groups
@@ -320,7 +320,7 @@ ceph auth get-or-create client.gnocchi -o /etc/ceph/ceph.client.gnocchi.keyring
 </pre>
 
 
-### Ceph Client Authentication
+#### Ceph Client Authentication
 From the same ceph mon host, sync ceph client credentials to the ansible controller, to be used by kolla-ansible:
 <pre>
 cd /etc/ceph
@@ -345,7 +345,7 @@ On the ansible controller place the credentials for service deployment:
   sudo cp /etc/ceph/ceph.client.gnocchi.keyring /etc/kolla/config/gnocchi/
 </pre>
 
-### Configure Ceph Client Services
+#### Configure Ceph Client Services
 On the ansible controller, place the following files to configure services via kolla-ansible deploy:
 
 /etc/kolla/config/cinder/cinder-backup.conf
