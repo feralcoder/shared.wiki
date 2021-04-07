@@ -188,7 +188,7 @@ ENV CLOUD_INIT_DATASOURCES="ConfigDrive, OpenStack"
 CMD ./diskimage-create.sh -a amd64 -i centos-minimal -s 3
 </pre>
 
-I actually use my own custom centos:8: 192.168.127.220:4001/feralcoder/centos-feralcoder:8.  I've pointed its yum repos at my own local repos, this is my base image for everything, and it helps a lot.  I recommend it, see the Container HOWTO linked above.
+I actually use my own custom centos:8 image, 192.168.127.220:4001/feralcoder/centos-feralcoder:8.  I've pointed its yum repos at my own local repos, this is my base image for everything, and it helps a lot.  I recommend doing the same, see the Container HOWTO linked above.
 
 The diskimage-create.sh tool is part of the octavia codebase, and you'll map it into the container below:
 <pre>
@@ -222,4 +222,9 @@ Install the Octavia client and test:
 <pre>
 pip3 install python-octaviaclient
 </pre>
+
+## Acknowledgements
+This site was very helpful as I worked through networking issues:
+https://leftasexercise.com/2020/05/01/openstack-octavia-architecture-and-installation/<
+
 
