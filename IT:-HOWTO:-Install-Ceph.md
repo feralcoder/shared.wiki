@@ -184,7 +184,7 @@ And in $CEPH_CHECKOUT_DIR/roles/ceph-container-engine/tasks/pre_requisites/prere
 
 
 #### OSDs
-Right now I've got a single OSD volume in each OSD server.  Each OSD volume consists of a spinning data drive for data, and an SSD db drive for DB and WAL.  It's possible to specify a separate WAL drive for each OSD, but it will default to the DB drive if not provided.  Both DB and WALL will be on the data drive if no DB drive is provided.  Sizing recommendations I've seen are 4% DB to DATA - I'm doing 240GB vs 4TB, 6%.
+Right now I've got a single OSD volume in each OSD server.  Each OSD volume consists of a spinning data drive for data, and an SSD db drive for DB and WAL.  It's possible to specify a separate WAL drive for each OSD, but it will default to the DB drive if not provided.  Both DB and WAL will be on the data drive if no DB drive is provided.  Sizing recommendations I've seen are 4% DB to DATA - I'm doing 240GB vs 4TB, 6%.
 
 I'm using Bluestore, because it's the only sensible way, now (vs Filestore):
 - Elimination of the unnecessary filesystem intermediate layer is huge, for performance and architectural correctness.
@@ -207,7 +207,7 @@ lvm_volumes:
     db: OSD_1_db
     db_vg: OSD_1_db
 </pre>
-In addition to using LVM for reliable OSD identification by ceph-ansible, I'm also putting LVM into a gpt partition, rather on the raw disk.  I do this so that my OSD management scripts can easily identify my OSD devices by partition name, and I can rebuild those devices without ever risking losing the identifying handle.
+In addition to using LVM for reliable OSD identification by ceph-ansible, I'm also putting LVM into a gpt partition, rather than on the raw disk.  I do this so that my OSD management scripts can easily identify my OSD devices by partition name, and I can rebuild those devices without ever risking losing the identifying handle.
 
 To prepare these devices, I run on each OSD server:
 <pre>
@@ -250,6 +250,8 @@ My configuration enables glance, cinder, nova, and gnocchi to use ceph-backed st
 I tried enabling manila, encountered problems, and will revisit as time allows.  It would be very nice to leverage my ceph cluster to provision fileservers.  With block-level checksumming and fragment-parity data resilience, we finally have a viable free multi-node alternative to single-node ZFS.
 
 #### Kolla-Ansible - Ceph Configuration
+NOTE: It can be helpful to disable cephx to debug integration issues, and enable after everything's working...
+
 Enable desired systems in kolla-ansible's globals.yml:
 <pre>
 enable_cinder: "yes"
@@ -263,14 +265,20 @@ nova_backend_ceph: "yes"
 
 external_ceph_cephx_enabled: "yes"
 </pre>
-It can be helpful to disable cephx (in both kolla-ansible's globals.yml and ceph-ansible's all.yml), to debug integration issues.
+
+On the ansible controller, set cephx to required in kolla-ansible's ceph.conf for all containers:
+<pre>
+echo "auth_cluster_required = cephx
+auth_service_required = cephx
+auth_client_required = cephx" | sudo tee -a /etc/ceph/ceph.conf
+</pre>
 
 #### Kolla-Ansible's External Ceph
 On the ansible controller, configure ceph mons into kolla-ansible's ceph.conf for all containers:
 <pre>
 # Specify ceph_mon hosts, enable cephx authentication
 MON_HOSTS="strange-api,merlin-api,gandalf-api"
-( echo "mon initial members = $MON_HOSTS" && echo "auth_cluster_required = cephx" && echo "auth_service_required = cephx" && echo "auth_client_required = cephx" ) | sudo tee -a /etc/ceph/ceph.conf
+echo "mon initial members = $MON_HOSTS" | sudo tee -a /etc/ceph/ceph.conf
 </pre>
 
 
