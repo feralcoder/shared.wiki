@@ -225,6 +225,8 @@ pip3 install python-octaviaclient
 
 ## Acknowledgements
 This site was very helpful as I worked through networking issues:
-https://leftasexercise.com/2020/05/01/openstack-octavia-architecture-and-installation/<
+https://leftasexercise.com/2020/05/01/openstack-octavia-architecture-and-installation
+
+
 
 
