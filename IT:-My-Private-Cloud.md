@@ -20,12 +20,13 @@ Software Requirements:
 - Multi-Tenant resource provisioning;
 - Ability to provision VM's, Containers, and Bare Metal;
 - Container-Level Orchestration
+- LBAAS
 
 Network Requirements:
 - Isolation, Aggregation, Resiliancy
 - Tenant network tunneling (VXLAN, GRE, etc)
 - DVR (distributed virtual routing)
-- LBAAS
+- Service-Grade Load Balancing
 
 Implicit in "generally useful" is "to anybody".  This build should sit in the sweet spot where prices have fallen considerably to age, yet performance is still much greater than all of the cheaper options.  In 2020 [[Ivy Bridge Xeon|Servers: Ivy Bridge]] is the clear winner in this regard, and sits at an inflection before Intel became more strategic with core counts.
 

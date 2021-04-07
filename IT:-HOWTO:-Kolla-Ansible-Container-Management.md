@@ -8,6 +8,7 @@
 [[IT: HOWTO: Install Kolla-Ansible]]<br>
 [[IT: HOWTO: Install Ceph]]<br>
 [[IT: HOWTO: Setup Docker Registries For OpenStack]]<br>
+[[IT: HOWTO: Setup Octavia LBAAS]]<br>
 
 
 ## Applicability
