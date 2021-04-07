@@ -276,7 +276,7 @@ auth_client_required = cephx" | sudo tee -a /etc/ceph/ceph.conf
 #### Kolla-Ansible's External Ceph
 On the ansible controller, configure ceph mons into kolla-ansible's ceph.conf for all containers:
 <pre>
-# Specify ceph_mon hosts, enable cephx authentication
+# Specify ceph_mon hosts
 MON_HOSTS="strange-api,merlin-api,gandalf-api"
 echo "mon initial members = $MON_HOSTS" | sudo tee -a /etc/ceph/ceph.conf
 </pre>
