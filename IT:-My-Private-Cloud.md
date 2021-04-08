@@ -51,15 +51,17 @@ Ceph offers OpenStack some huge operational benefits:
     - Regional mirroring supported in radosgw for multi-site clustering, allowing site-distributed stacks to share a storage layer
 
 OpenStack is an open-ended cloud offering:
-- eeenie 
-- meenie
-- miniee
-- moe
+- Octavia LBAAS - Service-grade load balancing, including SSL termination, redundant VIP units with failover, L7 application logic, and rich protocol/port monitoring.  Load balancers live alongside compute nodes for massive scalability.
+- Magnum container cluster orchestration - Deploy Kubernetes, Mesos, and Swarm clusters from script.
+- Manila File Store - Provision file system units with all the benefits of a Ceph backend.
+- MultiTenancy - Share the stack across many isolated users.
+- Network Insanity - As much as you can imagine, my head asplode.
 
 HPE Gear:
-- who
-- what
-- when
+- Management: ILO destroys IPMI.  Even ILO2.  I have scripts to switch boot drives, repartition and dump images, switch back, and orchestrate the whole fleet through full wipe-and-rebuilds.  I could not do this with IPMI alone.
+- Reliability: The hardware build quality is the best I've seen.  Maintenance rarely involves a screwdriver.
+- Support: Most "support-contract-required" tools are available for "free", somewhere.  The HPE support site has modern updates for some very old hardware, and helpful HPE support employees in forums who don't obstruct the DIY no-contract crowd.
+- Blades: Rock.  2x10Gbit FlexFabric ports per blade, each offers 4 'virtual NICs' per NIC chip, physical to the OS, with distinct pipelines and buffers.  Up to 6x FF ports with mezzanine expansion cards, up to 24 ports for the OS, each up to 10Gbps, configurable rate per-nic.
 
 ## Software Platform
 #### OpenStack (via Kolla-Ansible)
