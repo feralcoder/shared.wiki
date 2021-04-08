@@ -51,7 +51,7 @@ Ceph offers OpenStack some huge operational benefits:
     - Regional mirroring supported in radosgw for multi-site clustering, allowing site-distributed stacks to share a storage layer
 
 OpenStack is an open-ended cloud offering:
-- Octavia LBAAS - Service-grade load balancing, including SSL termination, redundant VIP units with failover, L7 application logic, and rich protocol/port monitoring.  Load balancers live alongside compute nodes for massive scalability.
+- Octavia LBAAS - Service-grade load balancing, including SSL termination, redundant VIP units with failover, L7 application logic, and rich protocol/port monitoring.  Load balancers live alongside compute instances for massive scalability.
 - Magnum container cluster orchestration - Deploy Kubernetes, Mesos, and Swarm clusters from script.
 - Manila File Store - Provision file system units with all the benefits of a Ceph backend.
 - MultiTenancy - Share the stack across many isolated users.
@@ -60,10 +60,11 @@ OpenStack is an open-ended cloud offering:
 HPE Gear:
 - Management: ILO destroys IPMI.  Even ILO2.  I have scripts to switch boot drives, repartition and dump images, switch back, and orchestrate the whole fleet through full wipe-and-rebuilds.  I could not do this with IPMI alone.
 - Reliability: The hardware build quality is the best I've seen.  Maintenance rarely involves a screwdriver.
-- Support: Most "support-contract-required" tools are available for "free", somewhere.  The HPE support site has modern updates for some very old hardware, and helpful HPE support employees in forums who don't obstruct the DIY no-contract crowd.
-- Blades: Rock.  2x10Gbit FlexFabric ports per blade, each offers 4 'virtual NICs' per NIC chip, physical to the OS, with distinct pipelines and buffers.  Up to 6x FF ports with mezzanine expansion cards, up to 24 ports for the OS, each up to 10Gbps, configurable rate per-nic.
+- Support: Most "support-contract-required" tools are available for "free", somewhere.  The HPE support site has modern updates for some very old hardware. There are hhelpful HPE support employees in forums who don't obstruct the DIY no-contract crowd.
+- Blades: Rock.  2x10Gbit FlexFabric ports per blade.  Each FF port offers 4 'virtual NICs' per NIC chip, physical to the OS, with distinct pipelines and buffers.  Up to 6x FF ports per blade with mezzanine expansion cards, up to 24 interfaces for the OS, each up to 10Gbps, and each with configurable rate for bandwidth isolation guarantees.
+- Blade Network Options: Traditional CISCO network modules exist for the enclosure, for when advanced traditional networking is required, such as trunk ports with native VLANs to hosts.  FlexFabric ports in blades operate with these modules, but without the x4 port expansion.  Blades can connect to FF modules and traditional network modules at the same time on different network cards.
 
-## Software Platform
+## My Software Platform
 #### OpenStack (via Kolla-Ansible)
 I'm using OpenStack Victoria on CentOS 8.  I've already specifically tried and given up on MAAS and especially Ubuntu, as well as the OpenStack on OpenStack installer.<br>
 [[IT: Kolla-Ansible OpenStack Deployment]]
@@ -89,7 +90,6 @@ I chose Ivy Bridge for compute and storage nodes because that was one of the las
 
 [[Westmere|Servers: Nehalem Westmere EP]] - Low power hyperthreading.<br>
 I'm using Westmere for control nodes because they have lower power options than Ivy Bridge, and can populate my [[HP blade enclosure|Servers: HP BLC7000 Blade Enclosure]] very cheaply.<br>
-
 
 
 
