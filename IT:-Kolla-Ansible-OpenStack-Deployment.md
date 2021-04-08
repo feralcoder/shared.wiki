@@ -29,8 +29,25 @@ Kolla is both a container lifecycle management system, and a community building 
 #### The Future: More Kolla
 Currently I'm building my server and network environment before starting the Kolla-Ansible deployment.  The larger Kolla project also maintains Koyobe (Kolla-on-Bifrost).  Bifrost is a baremetal and network provisioning system, and given my good experience with Kolla-Ansible, I expect Koyobe to be a good way to provision from scratch.
 
-#### Right Now
-I'm deploying OpenStack Victoria, on top of Ceph Nautilus.<br>
+## Current State of Success and Failure
+My Ceph cluster is redundant, top to bottom, and secure:
+- 3 Manager / Monitor nodes for a HA control plane
+    
+    - radosgw object API, serving images
+    - cephx auth required within cluster
+    - cephx auth required of clients
+    - cephfs enabled, metadata layer for future file store clients
+- 5 OSD 
+
+My OpenStack deployment currently includes:
+- Core Components
+    - 
+
+### Future Interest
+Features I'd like to work out in Ceph include:
+- manila client in OpenStack to use cephfs, to enable file-server-as-a-service usage
+- 
+
 
 
 ## My Infrastructure
