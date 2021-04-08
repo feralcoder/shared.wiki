@@ -55,10 +55,10 @@ I'm deploying OpenStack Victoria, on top of Ceph Nautilus, on top of HPE Prolian
     - Regional mirroring supported in radosgw for multi-site clustering, allowing site-distributed stacks to share a storage layer
 
 **OpenStack** is an open-ended cloud offering:
-- Octavia LBAAS - Service-grade load balancing, including SSL termination, redundant VIP units with failover, L7 application logic, and rich protocol/port monitoring.  Load balancers live alongside compute instances for massive scalability.
-- Magnum container cluster orchestration - Deploy Kubernetes, Mesos, and Swarm clusters from script.
-- Manila File Store - Provision file system units with all the benefits of a Ceph backend.
-- MultiTenancy - Share the stack across many isolated users.
+- **Octavia** LBAAS - Service-grade load balancing, including SSL termination, redundant VIP units with failover, L7 application logic, and rich protocol/port monitoring.  Load balancers live alongside compute instances for massive scalability.
+- **Magnum** container cluster orchestration - Deploy Kubernetes, Mesos, and Swarm clusters from script.
+- **Manila** File Store - Provision file system units with all the benefits of a Ceph backend.
+- **MultiTenancy** - Share the stack across many isolated users.
 - Network Insanity - As much as you can imagine, my head asplode.
 
 **HPE Gear**:
