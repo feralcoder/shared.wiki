@@ -2,6 +2,9 @@
 #### Public
 [[feralcoder public Home|Home]]<br>
 [[feralcoder IT|IT]]<br>
+
+## FeralStack
+[[IT: My Private Cloud]]<br>
 [[IT: Kolla-Ansible OpenStack Deployment]]<br>
 
 ## HOWTOS

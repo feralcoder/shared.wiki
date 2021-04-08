@@ -6,6 +6,10 @@
 
 ## HOWTO Do It Yourself
 [[IT: Kolla-Ansible OpenStack Deployment]]
+[[IT: HOWTO: Install Kolla-Ansible]]<br>
+[[IT: HOWTO: Setup Docker Registries For OpenStack]]<br>
+[[IT: HOWTO: Kolla-Ansible Container Management]]<br>
+[[IT: HOWTO: Setup Octavia LBAAS]]<br>
 
 ## IAAS Mission / Requirements
 Design a generally useful DIY reference architecture which is suitable to any environment.
@@ -60,8 +64,8 @@ OpenStack is an open-ended cloud offering:
 HPE Gear:
 - Management: ILO destroys IPMI.  Even ILO2.  I have scripts to switch boot drives, repartition and dump images, switch back, and orchestrate the whole fleet through full wipe-and-rebuilds.  I could not do this with IPMI alone.
 - Reliability: The hardware build quality is the best I've seen.  Maintenance rarely involves a screwdriver.
-- Support: Most "support-contract-required" tools are available for "free", somewhere.  The HPE support site has modern updates for some very old hardware. There are hhelpful HPE support employees in forums who don't obstruct the DIY no-contract crowd.
-- Blades: Rock.  2x10Gbit FlexFabric ports per blade.  Each FF port offers 4 'virtual NICs' per NIC chip, physical to the OS, with distinct pipelines and buffers.  Up to 6x FF ports per blade with mezzanine expansion cards, up to 24 interfaces for the OS, each up to 10Gbps, and each with configurable rate for bandwidth isolation guarantees.
+- Support: Most "support-contract-required" tools are available for "free", somewhere.  The HPE support site has modern updates for some very old hardware. There are helpful HPE support employees in forums who don't obstruct the DIY no-contract crowd.
+- Blades: Rock.  2x10Gbit FlexFabric ports per blade.  Each FF port offers 4 'virtual NICs' per NIC chip, physical to the OS, with distinct pipelines and buffers.  Up to 6x FF ports per blade with mezzanine expansion cards, up to 24 interfaces for the OS, each up to 10Gbps, and each with configurable rate for bandwidth isolation guarantees.  And all without cables.
 - Blade Network Options: Traditional CISCO network modules exist for the enclosure, for when advanced traditional networking is required, such as trunk ports with native VLANs to hosts.  FlexFabric ports in blades operate with these modules, but without the x4 port expansion.  Blades can connect to FF modules and traditional network modules at the same time on different network cards.
 
 ## My Software Platform
