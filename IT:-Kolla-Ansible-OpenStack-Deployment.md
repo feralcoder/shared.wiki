@@ -8,10 +8,10 @@
 I'm building on enterprise servers and network, with an entirely production mindset.  As much as is possible in my living room.  I've hijacked 240V power from the kitchen stove for this, with redundant power from 2 other house circuits.
 
 ## HOWTOS
-[[IT: HOWTO: Install Kolla-Ansible]]<br>
-[[IT: HOWTO: Install Ceph]]<br>
-[[IT: HOWTO: Setup Docker Registries For OpenStack]]<br>
-[[IT: HOWTO: Kolla-Ansible Container Management]]<br>
+[[HOWTO: Install Kolla-Ansible|IT: HOWTO: Install Kolla-Ansible]]<br>
+[[HOWTO: Install Ceph|IT: HOWTO: Install Ceph]]<br>
+[[HOWTO: Setup Docker Registries For OpenStack|IT: HOWTO: Setup Docker Registries For OpenStack]]<br>
+[[HOWTO: Kolla-Ansible Container Management|IT: HOWTO: Kolla-Ansible Container Management]]<br>
 
 ## History
 #### Abandoned: OpenStack On OpenStack
