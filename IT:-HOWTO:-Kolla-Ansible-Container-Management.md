@@ -4,6 +4,16 @@
 [[feralcoder IT|IT]]<br>
 
 ## FeralStack
+[[My Private Cloud|IT: My Private Cloud]]<br>
+[[Kolla-Ansible OpenStack Deployment|IT: Kolla-Ansible OpenStack Deployment]]<br>
+
+## HOWTOS
+[[HOWTO: Install Kolla-Ansible|IT: HOWTO: Install Kolla-Ansible]]<br>
+[(HOWTO: Install Ceph|IT: HOWTO: Install Ceph]]<br>
+[[HOWTO: Setup Docker Registries For OpenStack|IT: HOWTO: Setup Docker Registries For OpenStack]]<br>
+[[HOWTO: Setup Octavia LBAAS|IT: HOWTO: Setup Octavia LBAAS]]<br>
+
+## FeralStack
 [[IT: My Private Cloud]]<br>
 [[IT: Kolla-Ansible OpenStack Deployment]]<br>
 
@@ -15,7 +25,7 @@
 
 
 ## Applicability
-I'm building OpenStack:Victoria via Kolla-Ansible, with Ceph:Nautilus via Ceph-Ansible, on CentOS 8.  Both deployments are containerized on baremetal.  I'm using Docker instead of Podman, and am having to fight code in ceph-ansible to do it, more on that in the Ceph HOWTO linked above.
+I'm building OpenStack:Victoria via Kolla-Ansible, with Ceph:Nautilus via Ceph-Ansible, on CentOS 8.  Both deployments are containerized on baremetal.  I'm using Docker instead of Podman, for reasons in the kolla-ansible code, and am having to fight code in ceph-ansible to do it, more on that in the Ceph HOWTO linked above.
 
 #### Binary vs Source Containers
 You can use containers built from binary packages or source, configured via kolla_install_type=[binary|source] in globals.yml.  This setting does not mean "fetch built containers" vs "pull code and build".  The difference is, rather, "containers built from RPM's" vs "containers built from source".  Docker.io hosts both types, and you can build both types locally.

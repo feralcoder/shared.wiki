@@ -4,14 +4,14 @@
 [[feralcoder IT|IT]]<br>
 
 ## FeralStack
-[[IT: My Private Cloud]]<br>
-[[IT: Kolla-Ansible OpenStack Deployment]]<br>
+[[My Private Cloud|IT: My Private Cloud]]<br>
+[[Kolla-Ansible OpenStack Deployment|IT: Kolla-Ansible OpenStack Deployment]]<br>
 
 ## HOWTOS
-[[IT: HOWTO: Install Kolla-Ansible]]<br>
-[[IT: HOWTO: Setup Docker Registries For OpenStack]]<br>
-[[IT: HOWTO: Kolla-Ansible Container Management]]<br>
-[[IT: HOWTO: Setup Octavia LBAAS]]<br>
+[[HOWTO: Install Kolla-Ansible|IT: HOWTO: Install Kolla-Ansible]]<br>
+[[HOWTO: Setup Docker Registries For OpenStack|IT: HOWTO: Setup Docker Registries For OpenStack]]<br>
+[[HOWTO: Kolla-Ansible Container Management|IT: HOWTO: Kolla-Ansible Container Management]]<br>
+[[HOWTO: Setup Octavia LBAAS|IT: HOWTO: Setup Octavia LBAAS]]<br>
 
 ## Discussion
 ### Preface
