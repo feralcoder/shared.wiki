@@ -30,6 +30,36 @@ Network Requirements:
 
 Implicit in "generally useful" is "to anybody".  This build should sit in the sweet spot where prices have fallen considerably to age, yet performance is still much greater than all of the cheaper options.  In 2020 [[Ivy Bridge Xeon|Servers: Ivy Bridge]] is the clear winner in this regard, and sits at an inflection before Intel became more strategic with core counts.
 
+## The Technology
+I'm deploying OpenStack Victoria, on top of Ceph Nautilus, on top of HPE Proliant servers and blades, and ProCurve networking.<br>
+
+Ceph offers OpenStack some huge operational benefits:
+- images and volumes are fragmented across ceph OSD nodes
+    - high performance access
+    - transparent redundancy
+    - management and scalability
+- Bluestore on-disk storage
+    - Massively more efficient than blocks-on-filesystem storage (Filestore)
+    - Ground-up storage design to support distributed block fs operations
+    - Block-level checksums for automatic detection of bit-rot
+    - Allows for erasure-encoding on any type of storage pool - think "cluster RAID X+Y"
+- Robust authentication built into the storage layer
+    - Could potentially serve multiple stacks with different requirements and data privilege
+    - Auth lives with data, for granular control and architectural security segmentation
+- Robust regional clustering in the storage layer
+    - Data replication / offlining with other ceph clusters, eg for active-standby configuration, or production / oversubscribed infrastructure separation
+    - Regional mirroring supported in radosgw for multi-site clustering, allowing site-distributed stacks to share a storage layer
+
+OpenStack is an open-ended cloud offering:
+- eeenie 
+- meenie
+- miniee
+- moe
+
+HPE Gear:
+- who
+- what
+- when
 
 ## Software Platform
 #### OpenStack (via Kolla-Ansible)
