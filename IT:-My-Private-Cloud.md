@@ -68,7 +68,8 @@ I'm deploying OpenStack Victoria, on top of Ceph Nautilus, on top of HPE Prolian
 - **Blades**: Rock.  2x10Gbit FlexFabric ports per blade.  Each FF port offers 4 'virtual NICs' per NIC chip, physical to the OS, with distinct pipelines and buffers.  Up to 6x FF ports per blade with mezzanine expansion cards, up to 24 interfaces for the OS, each up to 10Gbps, and each with configurable rate for bandwidth isolation guarantees.  And all without cables.
 - **Blade Network Options**: Traditional CISCO network modules exist for the enclosure, for when advanced traditional networking is required, such as trunk ports with native VLANs to hosts.  FlexFabric ports in blades operate with these modules, but without the x4 port expansion.  Blades can connect to FF modules and traditional network modules at the same time on different network cards.
 
-## My Software Platform
+## My Platform
+### Software
 #### OpenStack (via Kolla-Ansible)
 I'm using OpenStack Victoria on CentOS 8.  I've already specifically tried and given up on MAAS and especially Ubuntu, as well as the OpenStack on OpenStack installer.<br>
 [[IT: Kolla-Ansible OpenStack Deployment]]
@@ -79,7 +80,7 @@ Ceph Nautilus is my backend for all storage, and every OpenStack compute server 
 In addition to providing block-level checksumming, Ceph now provides erasure coding, so redundancy can be implemented via parity instead of wholesale duplication.  For example, previously N+2 redundancy in storage meant +200% volume usage.  Now it can be achieved, for example, with 8+2 fragment+parity configuration, at +25% volume usage.  While the latter may _seem_ less reliable, it's actually more, because the items of redundancy are so much smaller and failure exposure per redundancy unit is greatly reduced.  This is achieved at the cost of CPU cycles, which are in natural abundance on pure storage nodes...
 
 
-## Server Platform
+### Hardware
 [[IT: OpenStack Servers]]<br>
 Initially I had planned to use lower-criticality systems for my admin hosts, but even there encountered disk and RAM reliability liabilities.  Now, every OpenStack component lives on some form of HPE Proliant server.
 
@@ -95,9 +96,7 @@ I chose Ivy Bridge for compute and storage nodes because that was one of the las
 [[Westmere|Servers: Nehalem Westmere EP]] - Low power hyperthreading.<br>
 I'm using Westmere for control nodes because they have lower power options than Ivy Bridge, and can populate my [[HP blade enclosure|Servers: HP BLC7000 Blade Enclosure]] very cheaply.<br>
 
-
-
-## Physical Infrastructure
+#### Physical Infrastructure
 [[Mini Cabinets|Servers: Mini Cabinets]]<br>
 [[c7000 Blade Enclosure|Servers: HP BLC7000 Blade Enclosure]]<br>
 [[Cooling|Servers: Cooling]]<br>
