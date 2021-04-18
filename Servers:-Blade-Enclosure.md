@@ -20,6 +20,10 @@ This eqipment is loud, but not necessarily that loud.  The fans are a bit larger
 
 The box is an absolute beast.  But it can be broken down for moving without any tools, and the cabling overhead is minimal.
 
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2020-12-14%20bladeEnclosure%20008.jpg">
+<IMG WIDTH='25%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2020-12-14%20bladeEnclosure%20008.jpg"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2021-04-18%20blades%20004.JPG">
+<IMG WIDTH='25%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2021-04-18%20blades%20004.JPG"></A>
 
 ## Logistics
 
@@ -30,8 +34,14 @@ One way I've guaranteed power reliability is by choosing the lowest-power server
 
 
 
+
 #### Network
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2021-04-18%20blades%20006.JPG">
+<IMG WIDTH='25%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2021-04-18%20blades%20006.JPG"></A>
+
 This is where the enclosure really shines.  It can be populated with up to 8 network modules, each serving all the contained blades.  Every ProLiant blade has 2 on-board Virtual-Connect NICs, which each provide 4 physical network ports to the OS.  Additionally, every blade can be expanded with 2 mezzanine cards, each providing 2 more VirtualConnect NICs, allowing up to 24 network ports per server.  All of this is done without any cables, automatically available via the enclosure's midplane connections.
+
+Compare this photo with network photos on the [[Server Cabinets|Servers: Mini Cabinets]] page...
 
 Each NIC (up to 6) provides a 10Gbps connection to the network modules, and the x4 'virtual' ports (up to 24) provide configurable rates up to 10Gbps.  These aren't really virtual, either, because each has an independent network pipeline in hardware.  The OS sees 24 physical ports with no abstraction.
 
