@@ -40,7 +40,7 @@ One way I've guaranteed power reliability is by choosing the lowest-power server
 
 #### Network
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2021-04-18%20blades%20006.JPG">
-<IMG WIDTH='25%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2021-04-18%20blades%20006.JPG"></A>
+<IMG WIDTH='40%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2021-04-18%20blades%20006.JPG"></A>
 
 This is where the enclosure really shines.  It can be populated with up to 8 network modules, each serving all the contained blades.  Every ProLiant blade has 2 on-board Virtual-Connect NICs, which each provide 4 physical network ports to the OS.  Additionally, every blade can be expanded with 2 mezzanine cards, each providing 2 more VirtualConnect NICs, allowing up to 24 network ports per server.  All of this is done without any cables, automatically available via the enclosure's midplane connections.
 
