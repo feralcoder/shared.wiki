@@ -2,7 +2,7 @@
 #### Public
 [[feralcoder public Home|Home]]<br>
 [[feralcoder IT|IT]]<br>
-[[Living Room Data Center|Servers: Living Room Data Center]].<br>
+[[Living Room Data Center|Servers: Living Room Data Center]]<br>
 
 
 ## HOWTO Do It Yourself
@@ -105,6 +105,5 @@ I'm using Westmere for control nodes because they have lower power options than 
 
 #### Physical Infrastructure
 [[Mini Cabinets|Servers: Mini Cabinets]]<br>
-[[c7000 Blade Enclosure|Servers: HP BLC7000 Blade Enclosure]]<br>
-[[Cooling|Servers: Cooling]]<br>
+[[c7000 Blade Enclosure|Servers: Blade Enclosure]]<br>
 

@@ -38,10 +38,6 @@ The rest is about reliability - case quality, power supply, fans, etc, which HP 
 
 
 
-# [[Servers: Cooling]]
-I've been forced to use enterprise servers ([[Servers: HP Proliant DL380p Gen8]]).<br>
-I need to really work to move heat out of that system, because those 2u fans are screamers.
-
 # [[Sabertooth X79|Servers: Sabertooth X79 BIOS Update]]
 A monster enthusiast-class consumer-grade motherboard, using the same CPU architecture as my OpenStack compute nodes.
 

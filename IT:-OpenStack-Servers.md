@@ -41,7 +41,8 @@ For the primary controller nodes.<br>
 
 #### BLC7000 Blade Enclosure
 This is where the Blades live.<br>
-[[HP BLC7000 Blade Enclosure|Servers: HP BLC7000 Blade Enclosure]]<br>
+[[HP BLC7000 Blade Enclosure|Servers: Blade Enclosure]]<br>
+[[HP BLC7000 Blade Enclosure Specs|Servers: HP BLC7000 Blade Enclosure]]<br>
 [[(private) HP BLC7000 Management|https://github.com/feralcoder/workstation/wiki/Server-Management%3A-BLC7000-Management]]<br>
 [[HP BLC7000 Firmware and Utilities|Servers: HP BLC7000 Firmware and Utilities]]<br>
 
@@ -79,5 +80,5 @@ Each dl380p server has a SAS controller on the PCI-E riser, a [[perc h310|IT: pe
 ## Physical Infrastructure
 ### [[Server Cabinets|Servers: Mini Cabinets]]
 Sealed with front fans for positive pressure.  Filtered air for non-degrading cooling.  Exhaust vented with barrel fan for improved cooling.
-### [[Servers: Cooling]]
-I need to really work to move heat out of that system, because those 2u fans are screamers.
+### [[HP BLC7000 Blade Enclosure|Servers: Blade Enclosure]]<br>
+This beast is the best bang-for-buck I've ever seen in IT.  The networking power and ease of management alone justify the learning curve and noise management issues.
