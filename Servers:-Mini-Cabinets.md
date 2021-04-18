@@ -13,12 +13,12 @@
 [[OpenStack Servers|IT: OpenStack Servers]]<br>
 
 ## Cabinets Required
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rack/2020-11-21%20serverStack%20009.jpg">
+<IMG WIDTH='25%' ALIGN='LEFT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rack/2020-11-21%20serverStack%20009.jpg"></A>
+
 Now that I'm committed to datacenter servers, the only way to do this is with mini cabinets.  It brings many advantages, but has a setup hump...<br>
 
 Cabinets are required for other things.  The choice of datacenter servers brings a lot of noise, which will need to be managed in the following ways.
-
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rack/2020-11-21%20serverStack%20009.jpg">
-<IMG WIDTH='25%' ALIGN='LEFT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rack/2020-11-21%20serverStack%20009.jpg"></A>
 
 #### Air Flow
 My cabinet filters, controls, and pressurizes air, very quietly.  This goes a long way to quiet the servers' internal fans, and keep them clean and quiet over the long run.
@@ -26,7 +26,7 @@ My cabinet filters, controls, and pressurizes air, very quietly.  This goes a lo
 The cabinets are sealed, with 12x 120mm fans on the front.  All air passage through the cabinet is sealed and directed through the servers.
 
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/fan_boards/2021-01-10%20fan_boards%20003.JPG">
-<IMG WIDTH='90%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/fan_boards/2021-01-10%20fan_boards%20003.JPG"></A>
+<IMG WIDTH='75%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/fan_boards/2021-01-10%20fan_boards%20003.JPG"></A>
 
 <br>
 
