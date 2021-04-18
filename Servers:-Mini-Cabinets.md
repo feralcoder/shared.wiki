@@ -12,7 +12,7 @@
 [[Blade Enclosure|Servers: Blade Enclosure]]<br>
 [[OpenStack Servers|IT: OpenStack Servers]]<br>
 
-## Cabinets Required
+# Cabinets Required
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rack/2020-11-21%20serverStack%20009.jpg">
 <IMG WIDTH='25%' ALIGN='LEFT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rack/2020-11-21%20serverStack%20009.jpg"></A>
 
@@ -20,7 +20,7 @@ Now that I'm committed to datacenter servers, the only way to do this is with mi
 <BR CLEAR='LEFT'>
 
 
-#### Air Flow
+## Air Flow
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/fan_boards/2021-01-10%20fan_boards%20003.JPG">
 <IMG WIDTH='55%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/fan_boards/2021-01-10%20fan_boards%20003.JPG"></A>
 
@@ -38,7 +38,7 @@ The cabinets are sealed, with 12x 120mm fans on the front.  All air passage thro
 
 
 
-#### Noise
+## Noise
 
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/noise_cooling/2021-04-18%20cabinet_exhaust%20001.JPG">
 <IMG WIDTH='30%' ALIGN='LEFT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/noise_cooling/2021-04-18%20cabinet_exhaust%20001.JPG"></A>
@@ -52,7 +52,7 @@ The cooling efforts above will go a long way to keeping things as quiet as possi
 <BR CLEAR='LEFT'>
 
 
-#### Power
+## Power
 All servers and network gear are on redundant power.  The primary circuit is run from my kitchen stove.  The backup circuit is the kitchen appliance circuit, which only draws if the primary fails.  I could survive a failure of either circuit, but I have a lot of headroom on the 240V stove circuit.
 
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/server_power/2021-01-18%20powerSplitter%20001.jpg">
@@ -63,7 +63,7 @@ All servers and network gear are on redundant power.  The primary circuit is run
 I've chosen the lowest power CPUs available, at 65W each.
 
 
-## Network
+# Network
 This is the hairiest part of the cabinet logistics.  Without serious cable management, there would be no way to slide servers in and out without cables getting chopped up between servers and rails.  Every network change is an ordeal.
 
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rackCables/cableArms%202020-08-08%20012.jpg">
@@ -82,7 +82,7 @@ The network gear is HPE ProCurve, also with redundant power.
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rackCables/2020-09-02%20serverStack%20003.jpg">
 <IMG WIDTH='25%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rackCables/2020-09-02%20serverStack%20003.jpg"></A>
 
-## Future Work
+# Future Work
 
-#### Jerky Drying Rack
+## Jerky Drying Rack
 Warmed, filtered air.  A hundred fans.  What technology wants is sometimes very clear.
