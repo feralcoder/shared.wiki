@@ -50,7 +50,7 @@ https://www.brainattic.org/download/hpe-spp/Gen8.1/<br>
 Docs: https://www.brainattic.org/download/hpe-spp/Gen8.1/docs/<br>
 
 Host the iso somewhere for mounting via ILO.  Here, done:<br>
-http://192.168.1.82:8080/share/proliant_dl380p/P03093_001_spp-Gen8.1-SPPGen81.4.iso
+http://192.168.1.82:8080/share/proliant_dl380p_Gen8/P03093_001_spp-Gen8.1-SPPGen81.4.iso
 
 Firmware can be updated interactively or automatically:
 - mount the CD-ROM iso image from ILO virtual media (or burn to disk or USB and boot that way...)
@@ -64,7 +64,7 @@ When to reinstall this?<br>
 After nvram clear, at least.<br>
 https://www.storagereview.com/news/hpe-releases-ilo-4-2-70-firmware-update<br>
 Download the iso.  Host it somewhere, eg here:<br>
-http://192.168.1.82:8080/share/proliant_dl380p/Intelligent_Provisioning/HPIP171.2019_0220.23.iso<br>
+http://192.168.1.82:8080/share/proliant_dl380p_Gen8/Intelligent_Provisioning/HPIP171.2019_0220.23.iso<br>
 Mount it over virtual media, boot it.
 
 

@@ -13,7 +13,7 @@
 [[(private) Server Management|https://github.com/feralcoder/workstation/wiki/Server-Management]]<br>
 
 #### Networking
-[[(private) OOO Networks|https://github.com/feralcoder/workstation/wiki/OOO-Networks]]<br>
+[[(private) OpenStack Networks|https://github.com/feralcoder/workstation/wiki/OpenStack-Networks]]<br>
 [[(private) feralcoder Network|https://github.com/feralcoder/workstation/wiki/feralcoder-Network]]<br>
 [[(private) Network: HP ProCurve 2910al|https://github.com/feralcoder/workstation/wiki/Network:-HP-Procurve-2910al]]<br>
 
