@@ -47,8 +47,8 @@ Here's a rough price breakdown:
 - C7000 240/120V Power Supply: $20
 - [[BL460c Gen6 Blades|Servers: HP Proliant BL460c Gen6]] ([[Westmere Architecture|Servers: Nehalem Westmere EP]]): $35
 - [[BL460c Gen8 Blades|Servers: HP Proliant BL460c Gen8]] ([[Ivy-Bridge Architecture|Servers: Ivy Bridge]]): $50
-- 10Gbps VirtualConnect Module (up to 8 NICs / blade): $50
-- 10Gbps VC Mezzanine card: $10
+- 10Gbps VirtualConnect Enclosure Module (up to 8 NICs / blade): $50
+- 10Gbps VC Server Mezzanine Card: $10
 
 For comparison, equivalent networking to traditional servers would cost at least $50/card, and thousands for the switch.
 
