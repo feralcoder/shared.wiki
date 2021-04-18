@@ -36,7 +36,7 @@ The cabinet is sealed, with front fans for positive pressure.  Exhaust is vented
 ### [[Blade Enclosure|Servers: Blade Enclosure]]
 The blade enclosure is a late addition to my infrastructure, and something I should have done a long time ago.  It holds up to 16 server blades, supporting up to 24 network ports per server.
 
-This thing is amazing for reducing cable madness and unifying management.  At the cost of noise and some hardware optionality.  The baseline networking, in blades and enclosure, is 10Gbps.
+This thing is amazing for reducing cable madness and unifying management.  At the cost of noise and storage capacity.  The baseline networking, in blades and enclosure, is 10Gbps.
 
 Most amazing is how cheap the hardware is on eBay - DIY builders don't look for these, so when enterprise users upgrade their hardware, there's very little demand for this used stuff.  Unlike the servers which I populated my cabinet with, which are very popular in garage stacks.
 
