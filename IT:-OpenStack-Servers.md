@@ -3,6 +3,7 @@
 [[feralcoder public Home|Home]]<br>
 [[feralcoder IT|IT]]<br>
 [[IT: My Private Cloud]]<br>
+[[Living Room Data Center|Servers: Living Room Data Center]]<br>
 
 #### Private
 [[(private) Top Level Wiki|https://github.com/feralcoder/workstation/wiki]]<br>

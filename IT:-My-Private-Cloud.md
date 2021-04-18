@@ -85,6 +85,8 @@ In addition to providing block-level checksumming, Ceph now provides erasure cod
 [[IT: HOWTO: Install Ceph]]<br>
 
 ### Hardware
+I'm doing this in my [[Living Room Data Center|Servers: Living Room Data Center]].<br>
+
 [[IT: OpenStack Servers]]<br>
 Initially I had planned to use lower-criticality systems for my admin hosts, but even there encountered disk and RAM reliability liabilities.  Now, every OpenStack component lives on some form of HPE Proliant server.
 
