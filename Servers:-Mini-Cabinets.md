@@ -22,14 +22,15 @@ Cabinets are required for other things.  The choice of datacenter servers brings
 <BR CLEAR='LEFT'>
 
 #### Air Flow
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/fan_boards/2021-01-10%20fan_boards%20003.JPG">
+<IMG WIDTH='55%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/fan_boards/2021-01-10%20fan_boards%20003.JPG"></A>
+
 My cabinet filters, controls, and pressurizes air, very quietly.  This goes a long way to quiet the servers' internal fans, and keep them clean and quiet over the long run.
 
 The cabinets are sealed, with 12x 120mm fans on the front.  All air passage through the cabinet is sealed and directed through the servers.
 
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/fan_boards/2021-01-10%20fan_boards%20003.JPG">
-<IMG WIDTH='75%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/fan_boards/2021-01-10%20fan_boards%20003.JPG"></A>
+<BR CLEAR='RIGHT'>
 
-<br>
 
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rack/2020-11-21%20serverStack%20015.jpg">
 <IMG WIDTH='25%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rack/2020-11-21%20serverStack%20015.jpg"></A>
