@@ -17,15 +17,15 @@ This monster:
 [[HP BLC7000 Blade Enclosure|Servers: HP BLC7000 Blade Enclosure]]<br>
 
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2021-04-18%20blades%20004.JPG">
-<IMG WIDTH='35%' ALIGN='LEFT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2021-04-18%20blades%20004.JPG"></A><br>
+<IMG WIDTH='35%' ALIGN='LEFT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2021-04-18%20blades%20004.JPG"></A>
+This eqipment is loud, but not necessarily that loud.  The fans are a bit larger than the fans in 2u servers, and much higher quality.  If you're running 6 servers in it, then it will probably run more quietly than an equivalent 6 2u servers.  And definitely more quietly than a single 1u server, with those tiny little screamer fans.
+<BR CLEAR='LEFT'>
+
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2020-12-14%20bladeEnclosure%20008.jpg">
 <IMG WIDTH='35%' ALIGN='LEFT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2020-12-14%20bladeEnclosure%20008.jpg"></A>
-
-This eqipment is loud, but not necessarily that loud.  The fans are a bit larger than the fans in 2u servers, and much higher quality.  If you're running 6 servers in it, then it will probably run more quietly than an equivalent 6 2u servers.  And definitely more quietly than a single 1u server, with those tiny little screamer fans.
-
 The box is an absolute beast.  But it can be broken down for moving without any tools, and the cabling overhead is minimal.
-
 <BR CLEAR='LEFT'>
+
 
 
 ## Logistics
