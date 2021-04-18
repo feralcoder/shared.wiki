@@ -18,7 +18,7 @@ Now that I'm committed to datacenter servers, the only way to do this is with mi
 Cabinets are required for other things.  The choice of datacenter servers brings a lot of noise, which will need to be managed in the following ways.
 
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rack/2020-11-21%20serverStack%20009.jpg">
-<IMG WIDTH='50%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rack/2020-11-21%20serverStack%20009.jpg"></A>
+<IMG WIDTH='25%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rack/2020-11-21%20serverStack%20009.jpg"></A>
 
 #### Air Flow
 My cabinet filters, controls, and pressurizes air, very quietly.  This goes a long way to quiet the servers' internal fans, and keep them clean and quiet over the long run.
@@ -26,16 +26,16 @@ My cabinet filters, controls, and pressurizes air, very quietly.  This goes a lo
 The cabinets are sealed, with 6 120mm fans on the front.  All air passage through the cabinet is sealed and directed through the servers.
 
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/fan_boards/2021-01-10%20fanBoards%20003.jpg">
-<IMG WIDTH='50%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/fan_boards/2021-01-10%20fanBoards%20003.jpg"></A>
+<IMG WIDTH='25%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/fan_boards/2021-01-10%20fanBoards%20003.jpg"></A>
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/fan_boards/2021-01-10%20fan_boards%20003.JPG">
-<IMG WIDTH='50%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/fan_boards/2021-01-10%20fan_boards%20003.JPG"></A>
+<IMG WIDTH='25%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/fan_boards/2021-01-10%20fan_boards%20003.JPG"></A>
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/noise_cooling/2020-12-19%20blades_rack_rita%20006.jpg">
-<IMG WIDTH='50%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/noise_cooling/2020-12-19%20blades_rack_rita%20006.jpg"></A>
+<IMG WIDTH='25%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/noise_cooling/2020-12-19%20blades_rack_rita%20006.jpg"></A>
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rack/2020-11-21%20serverStack%20015.jpg">
-<IMG WIDTH='50%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rack/2020-11-21%20serverStack%20015.jpg"></A>
+<IMG WIDTH='25%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rack/2020-11-21%20serverStack%20015.jpg"></A>
 
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/noise_cooling/2020-11-05%20servers%20006.JPG">
-<IMG WIDTH='50%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/noise_cooling/2020-11-05%20servers%20006.JPG"></A>
+<IMG WIDTH='25%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/noise_cooling/2020-11-05%20servers%20006.JPG"></A>
 
 #### Power
 All servers and network gear are on redundant power.  The primary circuit is run from my kitchen stove.  The backup circuit is the kitchen appliance circuit, which only draws if the primary fails.  I could survive a failure of either circuit, but I have a lot of headroom on the 240V stove circuit.
@@ -43,9 +43,9 @@ All servers and network gear are on redundant power.  The primary circuit is run
 I've chosen the lowest power CPUs available, at 65W each.
 
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/server_power/2021-01-18%20powerSplitter%20001.jpg">
-<IMG WIDTH='50%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/server_power/2021-01-18%20powerSplitter%20001.jpg"></A>
+<IMG WIDTH='25%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/server_power/2021-01-18%20powerSplitter%20001.jpg"></A>
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/server_power/2021-01-18%20powerSplitter%20004.jpg">
-<IMG WIDTH='50%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/server_power/2021-01-18%20powerSplitter%20004.jpg"></A>
+<IMG WIDTH='25%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/server_power/2021-01-18%20powerSplitter%20004.jpg"></A>
 
 ## Network
 This is the hairiest part of the cabinet logistics.  Without serious cable management, there would be no way to slide servers in and out without cables getting chopped up between servers and rails.  Every network change is an ordeal.
@@ -55,15 +55,15 @@ Better to overprovision ahead of time, then manage everything logically.  Which 
 The network gear is HPE ProCurve, also with redundant power.
 
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rackCables/2020-08-30%20cabling2%20001.jpg">
-<IMG WIDTH='50%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rackCables/2020-08-30%20cabling2%20001.jpg"></A>
+<IMG WIDTH='25%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rackCables/2020-08-30%20cabling2%20001.jpg"></A>
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rackCables/cableArms%202020-08-08%20012.jpg">
-<IMG WIDTH='50%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rackCables/cableArms%202020-08-08%20012.jpg"></A>
+<IMG WIDTH='25%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rackCables/cableArms%202020-08-08%20012.jpg"></A>
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rackCables/2020-08-30%20cabling2%20001.mp4">
-<IMG WIDTH='50%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rackCables/2020-08-30%20cabling2%20001.mp4"></A>
+<IMG WIDTH='25%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rackCables/2020-08-30%20cabling2%20001.mp4"></A>
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rackCables/2020-09-02%20serverStack%20003.jpg">
-<IMG WIDTH='50%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rackCables/2020-09-02%20serverStack%20003.jpg"></A>
+<IMG WIDTH='25%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rackCables/2020-09-02%20serverStack%20003.jpg"></A>
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rackCables/2020-09-11%20serverStack%20008.jpg">
-<IMG WIDTH='50%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rackCables/2020-09-11%20serverStack%20008.jpg"></A>
+<IMG WIDTH='25%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rackCables/2020-09-11%20serverStack%20008.jpg"></A>
 
 ## Future Work
 
