@@ -8,10 +8,6 @@ Oh, wow.  A wiki.
 ## [[feralcoder IT|IT]]
 [[My Private Cloud|IT: My Private Cloud]]<br>
 [[Living Room Data Center|Servers: Living Room Data Center]]<br>
-[[Server Cabinets|Servers: Mini Cabinets]]<br>
-[[Blade Enclosure|Servers: HP BLC7000 Blade Enclosure]]<br>
-[[Fileservers|Servers: Fileservers]]<br>
-[[Cooling|Servers: Cooling]]<br>
 
 ## [[Miscellaneous Projects]]
 [[Dry Ageing Beef]]<br>
