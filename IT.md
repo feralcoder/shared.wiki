@@ -24,7 +24,7 @@ All HP, all day.  Proliant [[DL380p G8|Servers: HP Proliant DL380p Gen8]] 2u ser
 ### [[Server Cabinets|Servers: Mini Cabinets]]
 Built around Proliant servers and ProCurve networking.  Sealed with front fans for positive pressure.  Filtered air for non-degrading cooling.  Exhaust vented with barrel fan for improved cooling.
 
-### [[Blade Enclosure|Servers: HP BLC7000 Blade Enclosure]]
+### [[Blade Enclosure|Servers: Blade Enclosure]]
 This thing is amazing for reducing cable madness and unifying management.  At the cost of noise and some hardware optionality.  Perfect for running OpenStack network and controller nodes.
 
 
