@@ -9,9 +9,9 @@
 ### Related
 [[Living Room Data Center|Servers: Living Room Data Center]]<br>
 [[My Private Cloud|IT: My Private Cloud]]<br>
-[[Server Cabinets|Servers: Mini Cabinets]]
-[[Blade Enclosure|Servers: Blade Enclosure]]
-[[IT: OpenStack Servers]]<br>
+[[Server Cabinets|Servers: Mini Cabinets]]<br>
+[[Blade Enclosure|Servers: Blade Enclosure]]<br>
+[[OpenStack Servers|IT: OpenStack Servers]]<br>
 
 ## Blades?  In a living room?
 [[HP BLC7000 Blade Enclosure|Servers: HP BLC7000 Blade Enclosure]]<br>

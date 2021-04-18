@@ -9,9 +9,9 @@
 ### Related
 [[Living Room Data Center|Servers: Living Room Data Center]]<br>
 [[My Private Cloud|IT: My Private Cloud]]<br>
-[[Server Cabinets|Servers: Mini Cabinets]]
-[[Blade Enclosure|Servers: Blade Enclosure]]
-[[IT: OpenStack Servers]]<br>
+[[Server Cabinets|Servers: Mini Cabinets]]<br>
+[[Blade Enclosure|Servers: Blade Enclosure]]<br>
+[[OpenStack Servers|IT: OpenStack Servers]]<br>
 
 ## Cabinets Required
 Now that I'm committed to datacenter servers, the only way to do this is with mini cabinets.  It brings many advantages, but has a setup hump...<br>
