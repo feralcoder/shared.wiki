@@ -15,8 +15,11 @@
 # Cabinets Required
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rack/2020-11-21%20serverStack%20009.jpg">
 <IMG WIDTH='25%' ALIGN='LEFT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rack/2020-11-21%20serverStack%20009.jpg"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rack/2021-04-18%20cabinets%20009">
+<IMG WIDTH='35%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rack/2021-04-18%20cabinets%20009"></A>
 
 Now that I'm committed to datacenter servers, the only way to do this is with mini cabinets.  My home environment is not chilled, so controlling airflow is crucial to keeping these servers cool.  Noise is a primary concern, so airflow is doubly important, and the sound insulation provided by cabinets is also important.
+<BR CLEAR='RIGHT'>
 <BR CLEAR='LEFT'>
 
 
