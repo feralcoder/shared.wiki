@@ -90,7 +90,7 @@ Better to overprovision ahead of time, then manage everything logically.  Which 
 The network gear is HPE ProCurve, also with redundant power.
 
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rackCables/2020-08-30%20cabling2%20001.mp4">
-<IMG WIDTH='25%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rackCables/2020-08-30%20cabling2%20001.mp4"></A>
+<VIDEO WIDTH='25%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rackCables/2020-08-30%20cabling2%20001.mp4"></A>
 
 # Future Work
 
