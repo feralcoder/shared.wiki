@@ -11,25 +11,28 @@ I banged my head against the wall for years to get an OpenStack build, never hav
 
 
 # [[My Private Cloud|IT: My Private Cloud]]
-My cloud is OpenStack, legit real enterprise-grade openstack.  With HA control plane, on a Ceph storage cluster, with real distributed load balancing, isolated multi-nic networking, and all the other service-grade bells and whistles.  This stack could easily support the internal needs of a software engineering org.  With some hardening and more modern hardware it could serve production workloads.
+My cloud is OpenStack, legit real enterprise-grade OpenStack.  With HA control plane, on a Ceph storage cluster, with real distributed load balancing, isolated multi-nic networking, and all the other service-grade bells and whistles.  This stack could easily support the internal needs of a software engineering org.  With some hardening and more modern hardware it could serve production workloads.
 
 Nitty gritty installation details, and how to do it yourself:<br>
 [[IT: Kolla-Ansible Openstack Deployment]]<br>
 
 
 # Cloud Physical
-The cloudy part of my cloud lives on physical servers in my living room.  I've pirated power from my oven's circuit, because that one has 5x more power than the circuit which provides most of the outlets in my house.  For redundancy my servers and network gear also use power from 2 other circuits.  I've chosen the lowest power CPUs I could, so the oven circuit actually has lots of headroom all by itself.
+The cloudy part of my cloud lives on physical servers in my living room.  I've pirated power from my oven's circuit, because that one has 5x more power than the circuit behind most of the outlets in my house.  For redundancy my servers and network gear also use power from 2 other circuits.  I've chosen the lowest power CPUs I could, so the oven circuit actually has lots of headroom all by itself.
 
 ### [[IT: OpenStack Servers]]<br>
 I'm using HP Enterprise for everything, from servers through network gear:  Proliant [[DL380p G8|Servers: HP Proliant DL380p Gen8]] 2u servers ([[Ivy Bridge|Servers: Ivy Bridge]]), [[BL460c G6|Servers: HP Proliant BL460c Gen6]] blades ([[Nehalem Westmere-EP|Servers: Nehalem Westmere-EP]]), and [[BL460c G8|Servers: HP Proliant BL460c Gen8]] blades ([[Ivy Bridge|Servers: Ivy Bridge]]).
 
 ### [[Server Cabinets|Servers: Mini Cabinets]]
 Cat hair and kitchen grease are problems in my house, and huge problems for servers.  All air going into the cabinet is filtered.
+
 The cabinet is sealed, with front fans for positive pressure.  Exhaust is vented with a barrel fan for improved cooling, allowing the servers to run more quietly.
 
-### [[Blade Enclosure|Servers: HP BLC7000 Blade Enclosure]]
+### [[Blade Enclosure|Servers: Blade Enclosure]]
 The blade enclosure is a late addition to my infrastructure, and something I should have done a long time ago.  It holds up to 16 server blades, supporting up to 24 network ports per server.
+
 This thing is amazing for reducing cable madness and unifying management.  At the cost of noise and some hardware optionality.  The baseline networking, in blades and enclosure, is 10Gbps.
-Most amazing is how cheap the hardware is on eBay - there's not much demand for these things at home, so when enterprise users upgrade their hardware, there's very little demand for this used stuff.  Unlike the servers which I populated my cabinet with, which are popular in garage stacks.
+
+Most amazing is how cheap the hardware is on eBay - DIY builders don't look for these, so when enterprise users upgrade their hardware, there's very little demand for this used stuff.  Unlike the servers which I populated my cabinet with, which are very popular in garage stacks.
 
 

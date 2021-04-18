@@ -1,48 +1,44 @@
-## Links
-#### Public
+#### Up-Links
 [[feralcoder Shared Top Level|Home]]<br>
 [[feralcoder IT|IT]]<br>
-[[Living Room Data Center|Servers: Living Room Data Center]]<br>
-[[IT: My Private Cloud]]<br>
 
 #### Private
 [[(private) Top Level Wiki|https://github.com/feralcoder/workstation/wiki]]<br>
 [[(private) Feralcoder IT|https://github.com/feralcoder/workstation/wiki/feralcoder-IT]]<br>
 
-## Tasking
-#### OpenStack
-[[(private) OpenStack on OpenStack|https://github.com/feralcoder/workstation/wiki/OpenStack-On-OpenStack]]<br>
+### Related
+[[Living Room Data Center|Servers: Living Room Data Center]]<br>
+[[My Private Cloud|IT: My Private Cloud]]<br>
+[[Server Cabinets|Servers: Mini Cabinets]]
+[[Blade Enclosure|Servers: Blade Enclosure]]
 [[IT: OpenStack Servers]]<br>
 
-#### ZFS Storage
-[[Servers: Fileservers]]<br>
-I may eventually house ZFS storage servers and their external enclosures within.<br>
-
 ## Cabinets Required
-Now that we're committed to datacenter servers, the only way to do this is with mini cabinets.  It brings many advantages, but has a setup hump...<br>
+Now that I'm committed to datacenter servers, the only way to do this is with mini cabinets.  It brings many advantages, but has a setup hump...<br>
 
 Cabinets are required for other things.  The choice of datacenter servers brings a lot of noise, which will need to be managed in the following ways.
 
-#### AIR FLOW
-This cabinet filters, controls, and pressurizes air, nearly silently.  This goes a long way to address most of my [[cooling (under construction)|Servers: Cooling]] issues.
+#### Air Flow
+This cabinet filters, controls, and pressurizes air, very quietly.  This goes a long way to quiet the servers internal fans, and keep them clean and quiet over the long run.
 
-The chosen cabinets are sealed with 6 120mm fans on the front.  All air passage through the cabinet will be sealed and directed through wind tunnels.  The Proliant servers will slide in and out of these sealed tunnels, and drive arrays will fit in them tightly.
+The cabinets are sealed, with 6 120mm fans on the front.  All air passage through the cabinet is sealed and directed through the servers.
 
-Immediately, this arrangement will result in cooler and quieter operation on all devices.
+#### Power
+All servers and network gear are on redundant power.  The primary circuit is run from my kitchen stove.  The backup circuit is the kitchen appliance circuit, which only draws if the primary fails.  I could survive a failure of either circuit, but I have a lot of headroom on the 240V stove circuit.
 
-Additionally it will allow for open-case operation of the Proliant servers, usage of my custom narrow-ILM LFF CPU coolers, and removal of the array of small, loud hotplug system fans. I think this will work on the first try, and silently enough (in the closet), without any further modifications.
-
-#### POWER
-Insufficient.  Problematic.
-
-#### VENTING
-All venting on the cabinets is sealed, save for the bottom rear exit in the bottom rack.  The cabinet stack sits on a venting platform, with venting hose and barrel fan to outside.
-
+I've chosen the lowest power CPUs available, at 65W each.
 
 
 ## Network
-So many BCD's are brought to rack ATM, I need real switching.
+This is the hairiest part of the cabinet logistics.  Without serious cable management, there would be no way to slide servers in and out without cables getting chopped up between servers and rails.  Every network change is an ordeal.
 
-## Jerky Drying Rack
+Better to overprovision ahead of time, then manage everything logically.  Which is what I did, but I'm already using all of the provisioned networks - 7 per server.
+
+The network gear is HPE ProCurve, also with redundant power.
+
+
+## Future Work
+
+#### Jerky Drying Rack
 Warmed, filtered air.  A hundred fans.  What technology wants is sometimes very clear.
 
