@@ -29,13 +29,16 @@ The cabinets are sealed, with 6 120mm fans on the front.  All air passage throug
 <IMG WIDTH='25%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/fan_boards/2021-01-10%20fanBoards%20003.jpg"></A>
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/fan_boards/2021-01-10%20fan_boards%20003.JPG">
 <IMG WIDTH='25%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/fan_boards/2021-01-10%20fan_boards%20003.JPG"></A>
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/noise_cooling/2020-12-19%20blades_rack_rita%20006.jpg">
-<IMG WIDTH='25%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/noise_cooling/2020-12-19%20blades_rack_rita%20006.jpg"></A>
+
+<br>
+
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rack/2020-11-21%20serverStack%20015.jpg">
 <IMG WIDTH='25%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rack/2020-11-21%20serverStack%20015.jpg"></A>
 
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/noise_cooling/2020-11-05%20servers%20006.JPG">
 <IMG WIDTH='25%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/noise_cooling/2020-11-05%20servers%20006.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/noise_cooling/2020-12-19%20blades_rack_rita%20006.jpg">
+<IMG WIDTH='25%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/noise_cooling/2020-12-19%20blades_rack_rita%20006.jpg"></A>
 
 #### Power
 All servers and network gear are on redundant power.  The primary circuit is run from my kitchen stove.  The backup circuit is the kitchen appliance circuit, which only draws if the primary fails.  I could survive a failure of either circuit, but I have a lot of headroom on the 240V stove circuit.
