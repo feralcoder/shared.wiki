@@ -15,8 +15,7 @@ Nitty gritty installation details, and how to do it yourself:<br>
 [[IT: Kolla-Ansible Openstack Deployment]]<br>
 
 
-## Cloud Physical
-I'm doing this in my [[Living Room Data Center|Servers: Living Room Data Center]].<br>
+## [[Living Room Data Center|Servers: Living Room Data Center]].<br>
 
 ### [[IT: OpenStack Servers]]<br>
 All HP, all day.  Proliant [[DL380p G8|Servers: HP Proliant DL380p Gen8]] 2u servers ([[Ivy Bridge|Servers: Ivy Bridge]]), [[BL460c G6|Servers: HP Proliant BL460c Gen6]] blades ([[Nehalem Westmere-EP|Servers: Nehalem Westmere-EP]]), and [[BL460c G8|Servers: HP Proliant BL460c Gen8]] blades ([[Ivy Bridge|Servers: Ivy Bridge]]).
