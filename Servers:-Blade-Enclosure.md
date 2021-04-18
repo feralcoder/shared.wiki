@@ -16,7 +16,7 @@
 This beast:
 [[HP BLC7000 Blade Enclosure|Servers: HP BLC7000 Blade Enclosure]]<br>
 
-This eqipment is loud, but not necessarily that loud.  The fans are a bit larger than the fans in 2u servers, and much higher quality.  If you're running 6 servers in it, then it will probably run more quietly than an equivalent 6 2u servers.  And definitely more quietly than a single 1u server, with its tiny little screamer fans.
+This eqipment is loud, but not necessarily that loud.  The fans are a bit larger than the fans in 2u servers, and much higher quality.  If you're running 6 servers in it, then it will probably run more quietly than an equivalent 6 2u servers.  And definitely more quietly than a single 1u server, with those tiny little screamer fans.
 
 The box is an absolute beast.  But it can be broken down for moving without any tools, and the cabling overhead is minimal.
 
