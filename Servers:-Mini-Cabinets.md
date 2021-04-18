@@ -23,7 +23,7 @@ Cabinets are required for other things.  The choice of datacenter servers brings
 #### Air Flow
 My cabinet filters, controls, and pressurizes air, very quietly.  This goes a long way to quiet the servers' internal fans, and keep them clean and quiet over the long run.
 
-The cabinets are sealed, with 6 120mm fans on the front.  All air passage through the cabinet is sealed and directed through the servers.
+The cabinets are sealed, with 6x 120mm fans on the front.  All air passage through the cabinet is sealed and directed through the servers.
 
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/fan_boards/2021-01-10%20fanBoards%20003.jpg">
 <IMG WIDTH='45%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/fan_boards/2021-01-10%20fanBoards%20003.jpg"></A>
@@ -35,11 +35,14 @@ The cabinets are sealed, with 6 120mm fans on the front.  All air passage throug
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rack/2020-11-21%20serverStack%20015.jpg">
 <IMG WIDTH='25%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rack/2020-11-21%20serverStack%20015.jpg"></A>
 
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/noise_cooling/2020-11-05%20servers%20006.JPG">
-<IMG WIDTH='25%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/noise_cooling/2020-11-05%20servers%20006.JPG"></A>
 
 #### Noise
 The cooling efforts above will go a long way to keeping things as quiet as possible.  I've addded an inline barrel fan on the exhaust to move air as quietly as possible, and some sound-dampening foam panels help, too.
+
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/noise_cooling/2021-04-18%20cabinet_exhaust%20001.JPG">
+<IMG WIDTH='25%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/noise_cooling/2021-04-18%20cabinet_exhaust%20001.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/noise_cooling/2020-11-05%20servers%20006.JPG">
+<IMG WIDTH='25%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/noise_cooling/2020-11-05%20servers%20006.JPG"></A>
 
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/noise_cooling/2020-12-19%20blades_rack_rita%20006.jpg">
 <IMG WIDTH='25%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/noise_cooling/2020-12-19%20blades_rack_rita%20006.jpg"></A>
