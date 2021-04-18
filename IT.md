@@ -8,17 +8,15 @@
 
 
 # [[My Private Cloud|IT: My Private Cloud]]
-My cloud will be OpenStack.  The installer is a system of its own, with many competitors.<br>
-I'm using Kolla-Ansible to deploy my stack, after other false starts.<br>
+My cloud is OpenStack.  The kolla-ansible installer is a system of its own, with many competitors.<br>
+I arrived at the Kolla-Ansible to deploy my stack after a few other false starts.<br>
 
 Nitty gritty installation details, and how to do it yourself:<br>
 [[IT: Kolla-Ansible Openstack Deployment]]<br>
 
 
-## [[Living Room Data Center|Servers: Living Room Data Center]].<br>
-
-### [[IT: OpenStack Servers]]<br>
-All HP, all day.  Proliant [[DL380p G8|Servers: HP Proliant DL380p Gen8]] 2u servers ([[Ivy Bridge|Servers: Ivy Bridge]]), [[BL460c G6|Servers: HP Proliant BL460c Gen6]] blades ([[Nehalem Westmere-EP|Servers: Nehalem Westmere-EP]]), and [[BL460c G8|Servers: HP Proliant BL460c Gen8]] blades ([[Ivy Bridge|Servers: Ivy Bridge]]).
+# [[Living Room Data Center|Servers: Living Room Data Center]].<br>
+I'm using all HPE gear, from servers to network.  I regret every earlier effort I put into making less-than-enterprise gear work.
 
 ### [[Server Cabinets|Servers: Mini Cabinets]]
 Built around Proliant servers and ProCurve networking.  Sealed with front fans for positive pressure.  Filtered air for non-degrading cooling.  Exhaust vented with barrel fan for improved cooling.
