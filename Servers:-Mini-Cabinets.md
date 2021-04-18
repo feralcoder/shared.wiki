@@ -89,13 +89,6 @@ Better to overprovision ahead of time, then manage everything logically.  Which 
 
 The network gear is HPE ProCurve, also with redundant power.
 
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rackCables/2020-08-30%20cabling2%20001.mp4">
-<VIDEO SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rackCables/2020-08-30%20cabling2%20001.mp4"></A>
-
-<figure class="video_container">
-  <iframe src="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rackCables/2020-08-30%20cabling2%20001.mp4" frameborder="0" allowfullscreen="true"> </iframe>
-</figure>
-
 # Future Work
 
 ## Jerky Drying Rack
