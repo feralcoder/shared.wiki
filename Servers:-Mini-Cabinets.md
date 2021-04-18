@@ -16,9 +16,7 @@
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rack/2020-11-21%20serverStack%20009.jpg">
 <IMG WIDTH='25%' ALIGN='LEFT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rack/2020-11-21%20serverStack%20009.jpg"></A>
 
-Now that I'm committed to datacenter servers, the only way to do this is with mini cabinets.  It brings many advantages, but has a setup hump...<br>
-
-Cabinets are required for other things.  The choice of datacenter servers brings a lot of noise, which will need to be managed in the following ways.
+Now that I'm committed to datacenter servers, the only way to do this is with mini cabinets.  My home environment is not chilled, so controlling airflow is crucial to keeping these servers cool.  Noise is a primary concern, so airflow is doubly important, and the sound insulation provided by cabinets is also important.
 <BR CLEAR='LEFT'>
 
 #### Air Flow
