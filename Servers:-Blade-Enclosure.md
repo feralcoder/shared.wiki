@@ -16,10 +16,10 @@
 This monster:
 [[HP BLC7000 Blade Enclosure|Servers: HP BLC7000 Blade Enclosure]]<br>
 
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2020-12-14%20bladeEnclosure%20008.jpg">
-<IMG WIDTH='35%' ALIGN='LEFT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2020-12-14%20bladeEnclosure%20008.jpg"></A>
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2021-04-18%20blades%20004.JPG">
-<IMG WIDTH='35%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2021-04-18%20blades%20004.JPG"></A>
+<IMG WIDTH='35%' ALIGN='LEFT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2021-04-18%20blades%20004.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2020-12-14%20bladeEnclosure%20008.jpg">
+<IMG WIDTH='35%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2020-12-14%20bladeEnclosure%20008.jpg"></A>
 
 This eqipment is loud, but not necessarily that loud.  The fans are a bit larger than the fans in 2u servers, and much higher quality.  If you're running 6 servers in it, then it will probably run more quietly than an equivalent 6 2u servers.  And definitely more quietly than a single 1u server, with those tiny little screamer fans.
 
@@ -46,6 +46,7 @@ One way I've guaranteed power reliability is by choosing the lowest-power server
 This is where the enclosure really shines.  It can be populated with up to 8 network modules, each serving all the contained blades.  Every ProLiant blade has 2 on-board Virtual-Connect NICs, which each provide 4 physical network ports to the OS.  Additionally, every blade can be expanded with 2 mezzanine cards, each providing 2 more VirtualConnect NICs, allowing up to 24 network ports per server.  All of this is done without any cables, automatically available via the enclosure's midplane connections.
 
 Compare this photo with network photos on the [[Server Cabinets|Servers: Mini Cabinets]] page...
+<BR CLEAR='RIGHT'>
 
 Each NIC (up to 6) provides a 10Gbps connection to the network modules, and the x4 'virtual' ports (up to 24) provide configurable rates up to 10Gbps.  These aren't really virtual, either, because each has an independent network pipeline in hardware.  The OS sees 24 physical ports with no abstraction.
 
