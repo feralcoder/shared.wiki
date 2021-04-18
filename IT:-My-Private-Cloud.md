@@ -101,7 +101,7 @@ Initially I had planned to use lower-criticality systems for my admin hosts, but
 I chose Ivy Bridge for compute and storage nodes because that was one of the last chip lines from Intel which offered very core-dense configurations in "lower-end" server CPUS - dual socket configurations.<br>
 
 [[Westmere|Servers: Nehalem Westmere EP]] - Low power hyperthreading.<br>
-I'm using Westmere for control nodes because they have lower power options than Ivy Bridge, and can populate my [[HP blade enclosure|Servers: HP BLC7000 Blade Enclosure]] very cheaply.<br>
+I'm using Westmere for control nodes because they have lower power options than Ivy Bridge, and can populate my [[HP blade enclosure|Servers: Blade Enclosure]] very cheaply.<br>
 
 #### Physical Infrastructure
 [[Mini Cabinets|Servers: Mini Cabinets]]<br>
