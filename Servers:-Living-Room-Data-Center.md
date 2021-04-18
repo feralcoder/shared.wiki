@@ -11,7 +11,7 @@ I banged my head against the wall for years to get an OpenStack build, never hav
 
 
 # [[My Private Cloud|IT: My Private Cloud]]
-My cloud is OpenStack, legit real enterprise-grade OpenStack.  With HA control plane, on a Ceph storage cluster, with real distributed load balancing, isolated multi-nic networking, and all the other service-grade bells and whistles.  This stack could easily support the internal needs of a software engineering org.  With some hardening and more modern hardware it could serve production workloads.
+My cloud is OpenStack.  Legit real enterprise-grade OpenStack.  With HA control plane, on a Ceph storage cluster, with real distributed load balancing, isolated multi-nic networking, and all the other service-grade bells and whistles.  This stack could easily support the internal needs of a software engineering org.  With some hardening and more modern hardware it could serve production workloads.
 
 Nitty gritty installation details, and how to do it yourself:<br>
 [[IT: Kolla-Ansible Openstack Deployment]]<br>
