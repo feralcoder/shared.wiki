@@ -43,8 +43,8 @@ There are some limitations to using the VirtualConnect technology - some traditi
 There is very low home-and-garage demand for this kind of hardware.  So when enterprise owners upgrade their cages and sell these on eBay, the prices stay ridiculously low.
 
 Here's a rough price breakdown:
-- [[C7000 Enclosure|Servers: HP BLC7000 Blade Enclosure]] (with 10 fans): $200
-- C7000 240/120V Power Supply: $20
+- [[BLC7000 Enclosure|Servers: HP BLC7000 Blade Enclosure]] (with 10 fans): $200
+- BLC7000 240/120V Power Supply: $20
 - [[BL460c Gen6 Blades|Servers: HP Proliant BL460c Gen6]] ([[Westmere Architecture|Servers: Nehalem Westmere EP]]): $35
 - [[BL460c Gen8 Blades|Servers: HP Proliant BL460c Gen8]] ([[Ivy-Bridge Architecture|Servers: Ivy Bridge]]): $50
 - 10Gbps VirtualConnect Enclosure Module (up to 8 NICs / blade): $50
