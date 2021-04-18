@@ -2,6 +2,7 @@
 #### Public
 [[feralcoder public Home|Home]]<br>
 [[feralcoder IT|IT]]<br>
+[[Living Room Data Center|Servers: Living Room Data Center]].<br>
 
 
 ## HOWTO Do It Yourself
