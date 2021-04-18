@@ -32,19 +32,19 @@ The cabinets are sealed, with 12x 120mm fans on the front.  All air passage thro
 
 
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rack/2020-11-21%20serverStack%20015.jpg">
-<IMG WIDTH='30%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rack/2020-11-21%20serverStack%20015.jpg"></A>
+<IMG WIDTH='35%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rack/2020-11-21%20serverStack%20015.jpg"></A>
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/fan_boards/2021-01-10%20fanBoards%20003.jpg">
-<IMG WIDTH='55%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/fan_boards/2021-01-10%20fanBoards%20003.jpg"></A>
+<IMG WIDTH='60%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/fan_boards/2021-01-10%20fanBoards%20003.jpg"></A>
 
 
 
 #### Noise
 
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/noise_cooling/2021-04-18%20cabinet_exhaust%20001.JPG">
-<IMG WIDTH='25%' ALIGN='LEFT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/noise_cooling/2021-04-18%20cabinet_exhaust%20001.JPG"></A>
+<IMG WIDTH='30%' ALIGN='LEFT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/noise_cooling/2021-04-18%20cabinet_exhaust%20001.JPG"></A>
 
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/noise_cooling/2020-11-05%20servers%20006.JPG">
-<IMG WIDTH='25%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/noise_cooling/2020-11-05%20servers%20006.JPG"></A>
+<IMG WIDTH='28%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/noise_cooling/2020-11-05%20servers%20006.JPG"></A>
 
 The cooling efforts above will go a long way to keeping things as quiet as possible.  I've addded an inline barrel fan on the exhaust to move air as quietly as possible, and some sound-dampening foam panels help, too.
 
