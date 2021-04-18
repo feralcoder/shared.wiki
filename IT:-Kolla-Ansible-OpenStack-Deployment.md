@@ -25,7 +25,9 @@ As the Kolla-Ansible project members point out, and I wholeheartedly agree in th
 I learned a bit about OpenStack in the months I spent working with OOO.  But most of my lessons were around how to work with OOO itself - worthless experience after abandoning this approach.
 
 #### Kolla-Ansible Is The Way
-I spent months working through OOO without ever deploying a working stack.  I spent days on Kolla-Ansible before I had a working stack.  It's not perfect, it's just as dynamic as the OOO project, with upstream breakages and documentation gaps, but resolving these is so much more straightforward.  I continue to layer increasing complexity, so I continue rebuilding and working through issues.  This blog post captures a point-in-time that is _nearly_ production-worthy.  Most notably I'm missing LBAAS, Octavia, and that deserves a whole post of its own.
+I spent months working through OOO without ever deploying a working stack.  I spent days on Kolla-Ansible before I had a working stack.  It's not perfect: it's just as dynamic as the OOO project, with upstream breakages and documentation gaps, but resolving these is so much more straightforward.
+
+I continue to layer increasing complexity, so I continue rebuilding and working through issues.  This blog post captures a point-in-time that is _nearly_ production-worthy.  Most recently I've layered on Octavia LBAAS and Magnum container orchestration, both of which deserve their own pages.
 
 Kolla is both a container lifecycle management system, and a community building tools around that system.  Generally, Kolla takes upstream OpenStack code and builds Docker images from that.  You can use Kolla-Ansible to pull these built containers to your system, or you can use Kolla to build custom versions for yourself.  You can then use Kolla-Ansible to manage the lifecycle of your stack, and use Kolla directly for deeper control of container configurations.
 
@@ -95,4 +97,4 @@ I build custom containers, for a few reasons:<br>
 - I still don't have Octavia running, and I believe the fix will involve some customization of the Octavia container.
 
 #### Docker Registry Setup
-See the [[HOWTO: Setup Docker Registries|IT: HOWTO: Setup Docker Registries For Ansible-Kolla]] page for details on setting up local and pull-thru Docker registries.
+See the [[HOWTO: Setup Docker Registries|IT: HOWTO: Setup Docker Registries For OpenStack]] page for details on setting up local and pull-thru Docker registries.
