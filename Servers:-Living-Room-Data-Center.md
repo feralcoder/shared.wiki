@@ -23,10 +23,10 @@ The cloudy part of my cloud lives on physical servers in my living room.  I've p
 ### [[IT: OpenStack Servers]]<br>
 I'm using HP Enterprise for everything, from servers through network gear:  
 - Proliant [[DL380p G8|Servers: HP Proliant DL380p Gen8]] 2u servers ([[Ivy Bridge|Servers: Ivy Bridge]])
+- [[HP BLC7000 Blade Enclosure|Servers: HP BLC7000 Blade Enclosure]]
 - [[BL460c G6|Servers: HP Proliant BL460c Gen6]] blades ([[Nehalem Westmere-EP|Servers: Nehalem Westmere-EP]])
 - [[BL460c G8|Servers: HP Proliant BL460c Gen8]] blades ([[Ivy Bridge|Servers: Ivy Bridge]])
 - ProCurve 2910AL Switches with 10Gbps trunk modules
-- [[HP BLC7000 Blade Enclosure|Servers: HP BLC7000 Blade Enclosure]]
 
 ### [[Server Cabinets|Servers: Mini Cabinets]]
 Cat hair and kitchen grease are problems in my house, and huge problems for servers.  All air going into the cabinet is filtered.
