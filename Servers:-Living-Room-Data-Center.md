@@ -14,13 +14,13 @@ I banged my head against the wall for years to get an OpenStack build, never hav
 My cloud is OpenStack.  Legit real enterprise-grade OpenStack.  With HA control plane, on a Ceph storage cluster, with real distributed load balancing, isolated multi-nic networking, and all the other service-grade bells and whistles.  This stack could easily support the internal needs of a software engineering org.  With some hardening and more modern hardware it could serve production workloads.
 
 Nitty gritty installation details, and how to do it yourself:<br>
-[[IT: Kolla-Ansible Openstack Deployment]]<br>
+[[Kolla-Ansible Openstack Deployment|IT: Kolla-Ansible Openstack Deployment]]<br>
 
 
 # Cloud Physical
 The cloudy part of my cloud lives on physical servers in my living room.  I've pirated power from my oven's circuit, because that one has 5x more power than the circuit behind most of the outlets in my house.  For redundancy my servers and network gear also use power from 2 other circuits.  I've chosen the lowest power CPUs I could, so the oven circuit actually has lots of headroom all by itself.
 
-### [[IT: OpenStack Servers]]<br>
+### [[OpenStack Servers|IT: OpenStack Servers]]<br>
 I'm using HP Enterprise for everything, from servers through network gear:  
 - Proliant [[DL380p G8|Servers: HP Proliant DL380p Gen8]] 2u servers ([[Ivy Bridge|Servers: Ivy Bridge]])
 - [[HP BLC7000 Blade Enclosure|Servers: HP BLC7000 Blade Enclosure]]
