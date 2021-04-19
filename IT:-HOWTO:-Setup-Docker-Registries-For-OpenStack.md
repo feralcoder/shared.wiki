@@ -14,7 +14,7 @@
 [[HOWTO: Kolla-Ansible Container Management|IT: HOWTO: Kolla-Ansible Container Management]]<br>
 [[HOWTO: Setup Octavia LBAAS|IT: HOWTO: Setup Octavia LBAAS]]<br>
 
-## Local and Pullthru Registries
+# Local and Pullthru Registries
 My Ceph and OpenStack deployment process requires 2 different registry setups:
 - Pull-thru Registry, to cache all the upstream containers I use over many hosts and deployments
 - Local Registry, which I can push retagged and custom containers to
@@ -25,7 +25,7 @@ See [[IT: Kolla Ansible-OpenStack Deployment]] for more discussion on the need f
 
 See [[IT: HOWTO: Kolla-Ansible Container Management]] for how to use these registries to manage the container lifecycle.
 
-## Setup Docker
+# Setup Docker
 <pre>
 sudo dnf -y install yum-utils
 sudo yum-config-manager     --add-repo     https://download.docker.com/linux/centos/docker-ce.repo
@@ -58,7 +58,7 @@ Now, start Docker.
 sudo systemctl enable --now docker
 </pre>
 
-## About Registry Storage
+# About Registry Storage
 You'll want the registries to store onto a volume outside the containers.  This will allow you to locate container storage separate from registry storage, and also more easily manage registry persistence across rebuilds.  As the registry containers are destroyed and recreated, all registry state will persist in the cache.
 
 I mount a /registry/ volume from a raided array which persists acrross host rebuilds.
@@ -68,8 +68,8 @@ This line in the registry start scripts does the mapping:
  -v /registry/docker/local-registry:/var/lib/registry
 </pre>
 
-## Setup Local Registry
-#### Place Files
+# Setup Local Registry
+### Place Files
 sudo vi /usr/local/bin/docker-local-registry-start.sh
 <pre>
 #!/bin/bash
@@ -110,7 +110,7 @@ ExecStop=/usr/local/bin/docker-local-registry-stop.sh
 WantedBy=multi-user.target
 </pre>
 
-#### Run on Host
+### Run on Host
 <pre>
 sudo mkdir -p /registry/docker-local-registry
 sudo chmod 755 /usr/local/bin/docker-local-registry-start.sh
@@ -122,9 +122,9 @@ sudo systemctl start docker-local-registry
 </pre>
 
 
-## Setup Pullthru Registry
+# Setup Pullthru Registry
 
-#### Place Files
+### Place Files
 
 sudo vi usr/local/bin/docker-pullthru-registry-start.sh
 <pre>
@@ -167,7 +167,7 @@ ExecStop=/usr/local/bin/docker-pullthru-registry-stop.sh
 WantedBy=multi-user.target
 </pre>
 
-#### Run on Host
+### Run on Host
 <pre>
 sudo mkdir -p /registry/docker-pullthru-registry
 sudo chmod 755 /usr/local/bin/docker-pullthru-registry-start.sh
@@ -179,20 +179,20 @@ sudo systemctl start docker-pullthru-registry
 </pre>
 
 
-## Firewall Configuration
+# Firewall Configuration
 <pre>
 sudo firewall-cmd --zone=public --permanent --add-service=4000
 sudo firewall-cmd --zone=public --permanent --add-service=4001
 sudo firewall-cmd --reload
 </pre>
 
-## Client Configuration
+# Client Configuration
 All clients should have the same daemon.conf installed as above, then restart Docker.
 <pre>
 sudo systemctl restart Docker
 </pre>
 
-## Verify
+# Verify
 Run tcpdump on the registry server and pull a container image on a client to verify Docker is behaving properly.
 
 On registry server:

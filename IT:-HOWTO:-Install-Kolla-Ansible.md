@@ -14,11 +14,13 @@
 [[HOWTO: Kolla-Ansible Container Management|IT: HOWTO: Kolla-Ansible Container Management]]<br>
 [[HOWTO: Setup Octavia LBAAS|IT: HOWTO: Setup Octavia LBAAS]]<br>
 
-#### Ceph
+# Got Ceph?
 Kolla-Ansible used to also deploy Ceph.  This is no longer the case.<br>
-I'm using ceph-ansible to deploy ceph.  There are some mismatced configurations to resolve before this layering works.
+I'm using ceph-ansible to deploy ceph.  There are some mismatced configurations to resolve before this layering works.<br>
+[[HOWTO: Install Ceph|IT: HOWTO: Install Ceph]]<br>
 
-## HOWTO
+
+# HOWTO
 ### Pre Install Requirements
 #### Hostnames
 Your API network must be configured on all hosts.  In addition, your hostname must resolve to this IP.  This creates a problem if you access the hosts from a different network, like the Control Plane, and their names point to this other network.
@@ -88,8 +90,8 @@ localhost          ansible_connection=local ansible_sudo_pass=s3cr3t become=true
 </pre>
 
 
-#### Network
-##### Asymmetric Routing
+### Network
+#### Asymmetric Routing
 If you're building with network isolation then it's possible you'll run into asymmetric routing issues.  CentOS 8, by default, drops return packets if they egress a different interface than ingress.
 
 For example: All your stack networks live on the same switch, and your switch has IP's on multiple of those networks.  If that switch does your routing then it may send directly to any of your stack's networks.  Let's say you connect from your desktop machine, on a network completely disconnected from the stack, to an interface on the control plane.  If the default route for your stack hosts isn't via a gateway on the control plane network, then return packets will ingress on control plane and egress on a different interface.
@@ -105,7 +107,7 @@ sed -i 's/.*net.ipv4.conf.all.rp_filter.*/net.ipv4.conf.all.rp_filter=0/g' /etc/
 
 
 
-##### Bonds
+#### Bonds
 I create bonds on my interfaces to enable consistent naming across the nodes.  This allows me to have a simple globals.yml to drive kolla-ansible:
 <pre>
 network_interface: "bond1"
@@ -171,7 +173,7 @@ ifdown ens5f0
 ifup bond1
 </pre>
 
-##### Disable Firewall
+#### Disable Firewall
 Before you go to production, you really should figure out exactly which allowances you need and configure them in your firewall.
 
 Until I do that, I'm doing this on all stack hosts:

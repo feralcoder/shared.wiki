@@ -14,7 +14,7 @@
 [[HOWTO: Kolla-Ansible Container Management|IT: HOWTO: Kolla-Ansible Container Management]]<br>
 [[HOWTO: Setup Octavia LBAAS|IT: HOWTO: Setup Octavia LBAAS]]<br>
 
-## Discussion
+# Discussion
 ### Preface
 My Ceph installation is useful by itself, but its higher purpose is to serve as the storage layer for OpenStack.  As such, this HOWTO is written to be used in conjunction with the [[Kolla-Ansible OpenStack Deployment HOWTO|IT: Kolla-Ansible OpenStack Deployment]].  Some requirements for Ceph won't be listed here because they're already outlined there.  I will try to note and refer, though.
 
@@ -35,7 +35,7 @@ Requiremnts already handled in the OpenStack HOWTO include, at least: users, pyt
 
 I'm using the stack user for both kolla-ansible and ceph-ansible deployments.
 
-## Setup
+# Setup
 #### Get Ceph
 <pre>
 VERSION=4.0 # Nautilus
@@ -239,13 +239,13 @@ done
 </pre>
 
 
-## Deploy
+# Deploy
 Finally, we can wrap this up!  Nope, stick around, buddy.
 <pre>
 ansible-playbook $CEPH_CHECKOUT_DIR/site-docker.yml -i $INVENTORY -e container_package_name=docker-ce
 </pre>
 
-## Ceph / OpenStack Integration
+# Ceph / OpenStack Integration
 Ceph and Kolla-Ansible require substantial additional configuration to work together.<br>
 (More client auth details can be found here :  https://docs.ceph.com/en/latest/rbd/rbd-openstack/)
 

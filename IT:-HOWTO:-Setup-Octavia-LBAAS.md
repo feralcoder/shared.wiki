@@ -15,7 +15,7 @@
 [[HOWTO: Kolla-Ansible Container Management|IT: HOWTO: Kolla-Ansible Container Management]]<br>
 
 
-## Background
+# Background
 OpenStack has offered LBAAS in Neutron for several releases.  Neutron-LBAAS has been retired in favor of Octavia, which offers many improvements and enables the new virtual and software network technologies in the pipeline.  Another is that amphorae are deployed as VM's, not controller services, making the whole architecture much more scaleable.
 
 One noteable facility in Octavia is support for redundant load balancer units (amphorae) for failover and capacity.
@@ -35,13 +35,13 @@ A custom-built amphora image is required, and this was worse than non-trivial.  
 The management services communicate with amphorae using certs on both ends.  The managers create certs for the amphorae and install them on amphora creation.  This process isn't fully working at the moment and requires a code patch on the managers, and some hand-configuration.
 
 
-## Configuration
+# Configuration
 Enable Octavia in globals.yml:
 <pre>
 enable_octavia: "yes"
 </pre>
 
-#### Certs
+### Certs
 Kolla-ansible does allow for generation of Octavia certs.  Start by editing these configurables into global.yml:
 <pre>
 octavia_certs_country: US
@@ -51,7 +51,7 @@ octavia_certs_organizational_unit: Octavia
 </pre>
 
 
-#### Network
+### Network
 I'm running the Octavia management network on a VLAN on my external physical network.  To enable this interface on all nodes (since the amphorae run on compute nodes) I have to enable provider networks in neutron.  The 'v-lbaas' network interface isn't defined anywhere, yet - this is one I have to set up outside of kolla-ansible.
 
 In globals.yml:
@@ -89,7 +89,7 @@ network_vlan_ranges = physnet1:131:131
 
 More network configuration is required, which I'll detail later, in the Post-Install section.
 
-#### Amphora
+### Amphora
 Configure a flavor for your amphora instances, in globals.yml:
 <pre>
 octavia_amp_flavor:
@@ -108,7 +108,7 @@ user_data_config_drive = true
 
 Some code patching is required on the octavia-workers, which I'll come back to post-deployment.
 
-## Deployment
+# Deployment
 I'm currently deploying Octavia after I do a full Ceph/OpenStack deployment with all my other components - I update globals.yml between deployments.  I will probably bring all configs together at some point in the future, after I have my tooling worked out better, and have more confidence in the repeatability of the process.
 
 Run this to deploy Octavia.  Note the other services I'm updating, too: notably the horizon dashboard and neutron.
@@ -119,9 +119,9 @@ Run this to deploy Octavia.  Note the other services I'm updating, too: notably 
 
 
 
-## Post-Deployment Configuration
+# Post-Deployment Configuration
 
-#### Amphora
+### Amphora
 Some code patching is required on the octavia-workers to allow the user data (certs) to be transferred to new amphorae.  
 
 This can also be done before the containers are built and stuffed into your registry, see the "Custom Containers" section of the [[Kolla-Ansible Container Management HOWTO|IT: HOWTO: Kolla-Ansible Container Management]] for that.
@@ -175,7 +175,7 @@ ssh root@$CONTROLLER docker cp /tmp/user_data_config_drive.template \
 There's no need to restart the octavia-workers afterward.
 
 
-## Build the Amphora Image
+# Build the Amphora Image
 This was one of the most frustrating parts of the process, partly due to above configurations which weren't known to me as I tested build-deploy of amphorae repeatedly.  The final process is satisfyingly simple.
 
 I use a centos-8 docker container to do the work, which then builds a qcow image.  Here's the Dockerfile:
@@ -221,13 +221,13 @@ Upload the amphora image:
     --file $CODE_DIR/openstack/octavia/diskimage-create/amphora-x64-haproxy.qcow2
 </pre>
 
-## Finally
+# Finally
 Install the Octavia client and test:
 <pre>
 pip3 install python-octaviaclient
 </pre>
 
-## Acknowledgements
+# Acknowledgements
 This site was very helpful as I worked through networking issues:
 https://leftasexercise.com/2020/05/01/openstack-octavia-architecture-and-installation
 

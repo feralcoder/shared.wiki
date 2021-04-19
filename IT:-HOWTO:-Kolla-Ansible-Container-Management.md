@@ -15,15 +15,15 @@
 [[HOWTO: Setup Octavia LBAAS|IT: HOWTO: Setup Octavia LBAAS]]<br>
 
 
-## Applicability
+# Applicability
 I'm building OpenStack:Victoria via Kolla-Ansible, with Ceph:Nautilus via Ceph-Ansible, on CentOS 8.  Both deployments are containerized on baremetal.  I'm using Docker instead of Podman, for reasons in the kolla-ansible code, and am having to fight code in ceph-ansible to do it, more on that in the Ceph HOWTO linked above.
 
-#### Binary vs Source Containers
+### Binary vs Source Containers
 You can use containers built from binary packages or source, configured via kolla_install_type=[binary|source] in globals.yml.  This setting does not mean "fetch built containers" vs "pull code and build".  The difference is, rather, "containers built from RPM's" vs "containers built from source".  Docker.io hosts both types, and you can build both types locally.
 
 
-## Localizing Kolla-Ansible Images
-### The Why
+# Localizing Kolla-Ansible Images
+## The Why
 The kolla-ansible images are only tagged by OpenStack release upstream, eg "victoria".  As published, there's no way for me to guarantee version stability across rebuilds.  Even when I use a local pull-thru cache, there's no way to guarantee my next build will be using a version in that cache.
 
 To give myself version stability I have separated the image pull process from deployment, and I retag all images to a point-in-time identifier.  I then push those localized images into a local Docker registry.  This allows me to deploy predictably and quickly, and update containers for future building and testing outside the deployment cycle.  Also, if I run into issues after an update, I have the earlier version tagged locally to roll back to.
@@ -32,15 +32,15 @@ A local registry is also required to customize and build my own container versio
 
 Since you can't push packages to a pull-thru registry, I need 2 Docker registries to do this cacheing and versioning.
 
-### The How
-#### High-Level View
+## The How
+### High-Level View
 My fetching (of prebuilt images) is still done by the kolla-ansible scripts, be it updates from upstream, or pinned localized versions.  I toggle settings in /etc/kolla/globals.yml at different stages of deployment to do the fetch-localize-push-use dance.
 - When I run "kolla-ansible bootstrap-servers" I need the local registry configured, so that stack hosts are configured with appropriate insecure-registries Docker configs.
 - I use "kolla-ansible pull" to prefetch the latest packages, when I want to update. For this I reconfigure globals.yml to point at "kolla/*:victoria" images."
 - After I fetch the latest containers, I run a loop on one of my stack hosts to pull them from my pull-through cache, tag them to my local registry with a date stamp tag, and push them to my local registry.
 - Before I run the actual deploy I configure globals.yml to use my local registry and tags.
 
-#### Pseudocode
+### Pseudocode
 
 These are the settings of interest in /etc/kolla/globals.yml:
 <pre>
@@ -91,7 +91,7 @@ use_localized_containers
 kolla-ansible -i $INVENTORY deploy
 </pre>
 
-## Customizing the Kolla-Ansible Container Images
+# Customizing the Kolla-Ansible Container Images
 To build your own containers, you'll need to use Kolla, the container lifecycle system which Kolla-Ansible is built around.
 
 When building your own containers you'll benefit by having local RPM/APT repos so all your containers aren't refetching all the same packages over the internet.  It's essential, really.  I won't explain this process here, it's straightforward and well documented by the internet.  There are many ways to do it, and your solution will depend on your own preferences and environment, but it should be easy.  The hardest part will be waiting the day(s) for your initial syncs to finish.
@@ -162,7 +162,7 @@ xxx
 Iterate over 
 
 
-## Why Local Docker Registries?
+# Why Local Docker Registries?
 It's highly advisable to set up a local Docker pull-thru registry, so you're only pulling each container once, however many hosts you deploy to, and however many times you redeploy.
 
 I've got reasons to build my own Kolla containers, so I need a local Docker registry to push them to.  Even without custom containers, you'd benefit from setting up a local Docker Registry to push to:
@@ -182,7 +182,7 @@ To achieve "version-pinning", I do something like this:
     - Build
 
 
-#### Custom Containers
+# Custom Containers
 I build custom containers, for a few reasons:<br>
 - Binary containers don't always come ready to support other optional components.
     - The horizon dashboard isn't built with templates to support the magnum container manager, leaving you with CLI but no GUI control on your Kubernetes clusters.
