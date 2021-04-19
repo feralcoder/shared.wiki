@@ -6,7 +6,7 @@
 
 
 ## [[My Private Cloud|IT: My Private Cloud]]<br>
-I'm building on enterprise servers and network, with an entirely production mindset.  As much as is possible in my living room.  I've hijacked 240V power from the kitchen stove for this, with redundant power from 2 other house circuits.
+I'm building on enterprise servers and network, with an entirely production mindset.  As much as is possible [[in my living room|Servers: Living Room Data Center]].  I've hijacked 240V power from the kitchen stove for this, with redundant power from 2 other house circuits.
 
 ## HOWTOS
 [[HOWTO: Install Kolla-Ansible|IT: HOWTO: Install Kolla-Ansible]]<br>
