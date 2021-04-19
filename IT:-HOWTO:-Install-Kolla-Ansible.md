@@ -42,7 +42,7 @@ To deal with this, I change each host's own hostname to xxx-api.feralcoder.org b
 ...
 </pre>
 
-Be aware that on CentOS 8 hostname changes don't stick the way they used to - it's not sufficient to run 'hostname xxx.yyy.zzz' or edit /etc/hostname anymore.  Now you must run "hostnamectl set-hostname xxx.yyy.zzz".
+Be aware that on CentOS 8 hostname changes don't stick the way they used to - it's not sufficient to run 'hostname xxx.yyy.zzz' or edit /etc/hostname anymore.  Now you must run "hostnamectl set-hostname xxx.yyy.zzz", the systemd way.
 <pre>
 hostnamectl set-hostname merlin-api.feralcoder.org
 </pre>
@@ -94,7 +94,7 @@ localhost          ansible_connection=local ansible_sudo_pass=s3cr3t become=true
 #### Asymmetric Routing
 If you're building with network isolation then it's possible you'll run into asymmetric routing issues.  CentOS 8, by default, drops return packets if they egress a different interface than ingress.
 
-For example: All your stack networks live on the same switch, and your switch has IP's on multiple of those networks.  If that switch does your routing then it may send directly to any of your stack's networks.  Let's say you connect from your desktop machine, on a network completely disconnected from the stack, to an interface on the control plane.  If the default route for your stack hosts isn't via a gateway on the control plane network, then return packets will ingress on control plane and egress on a different interface.
+For example: All your stack networks live on the same switch, and your switch has IP's on multiple of those networks.  If that switch does your routing then it may send directly to any of your stack's networks.  Let's say you connect from your desktop machine, on a network completely disconnected from the stack, to an interface on the control plane.  If the default route for your stack hosts isn't via a gateway on the control plane network, then packets will ingress on control plane and egress on a different interface, and be dropped.
 
 One way to avoid this would be to make sure your switch only has a router IP on one subnet, the same which the stack hosts use for their default route.
 
