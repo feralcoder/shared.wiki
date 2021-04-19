@@ -10,7 +10,7 @@
 
 ## HOWTOS
 [[HOWTO: Install Kolla-Ansible|IT: HOWTO: Install Kolla-Ansible]]<br>
-[(HOWTO: Install Ceph|IT: HOWTO: Install Ceph]]<br>
+[[HOWTO: Install Ceph|IT: HOWTO: Install Ceph]]<br>
 [[HOWTO: Kolla-Ansible Container Management|IT: HOWTO: Kolla-Ansible Container Management]]<br>
 [[HOWTO: Setup Octavia LBAAS|IT: HOWTO: Setup Octavia LBAAS]]<br>
 

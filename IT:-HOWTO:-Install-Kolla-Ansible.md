@@ -10,7 +10,7 @@
 
 ## HOWTOS
 [[HOWTO: Setup Docker Registries For OpenStack|IT: HOWTO: Setup Docker Registries For OpenStack]]<br>
-[(HOWTO: Install Ceph|IT: HOWTO: Install Ceph]]<br>
+[[HOWTO: Install Ceph|IT: HOWTO: Install Ceph]]<br>
 [[HOWTO: Kolla-Ansible Container Management|IT: HOWTO: Kolla-Ansible Container Management]]<br>
 [[HOWTO: Setup Octavia LBAAS|IT: HOWTO: Setup Octavia LBAAS]]<br>
 
