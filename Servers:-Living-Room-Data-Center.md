@@ -29,14 +29,20 @@ I'm using HP Enterprise for everything, from servers through network gear:
 - ProCurve 2910AL Switches with 10Gbps trunk modules
 
 ### [[Server Cabinets|Servers: Mini Cabinets]]
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rack/2020-11-21%20serverStack%20009.jpg">
+<IMG WIDTH='25%' ALIGN='LEFT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rack/2020-11-21%20serverStack%20009.jpg"></A>
 Cat hair and kitchen grease are problems in my house, and huge problems for servers.  All air going into the cabinet is filtered.
 
 The cabinet is sealed, with front fans for positive pressure.  Exhaust is vented with a barrel fan for improved cooling, allowing the servers to run more quietly.
+<BR CLEAR='LEFT'>
 
 ### [[Blade Enclosure|Servers: Blade Enclosure]]
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2021-04-18%20blades%20004.JPG">
+<IMG WIDTH='35%' ALIGN='LEFT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2021-04-18%20blades%20004.JPG"></A>
 The blade enclosure is a late addition to my infrastructure, and something I should have done a long time ago.  It holds up to 16 server blades, supporting up to 24 network ports per server.
 
 This thing is amazing for reducing cable madness and unifying management.  At the cost of noise and storage capacity.  The baseline networking, in blades and enclosure, is 10Gbps.
+<BR CLEAR='LEFT'>
 
 Most amazing is how cheap the hardware is on eBay - DIY builders don't look for these, so when enterprise users upgrade their hardware, there's very little demand for this used stuff.  Unlike the servers which I populated my cabinet with, which are very popular in garage stacks.
 
