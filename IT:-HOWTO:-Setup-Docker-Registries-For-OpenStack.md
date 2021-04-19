@@ -18,12 +18,6 @@
 [[IT: My Private Cloud]]<br>
 [[IT: Kolla-Ansible OpenStack Deployment]]<br>
 
-## HOWTOS
-[[IT: HOWTO: Install Kolla-Ansible]]<br>
-[[IT: HOWTO: Install Ceph]]<br>
-[[IT: HOWTO: Kolla-Ansible Container Management]]<br>
-[[IT: HOWTO: Setup Octavia LBAAS]]<br>
-
 ## Local and Pullthru Registries
 My Ceph and OpenStack deployment process requires 2 different registry setups:
 - Pull-thru Registry, to cache all the upstream containers I use over many hosts and deployments

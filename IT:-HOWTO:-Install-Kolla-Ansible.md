@@ -18,12 +18,6 @@
 [[IT: My Private Cloud]]<br>
 [[IT: Kolla-Ansible OpenStack Deployment]]<br>
 
-## HOWTOS
-[[IT: HOWTO: Install Ceph]]<br>
-[[IT: HOWTO: Setup Docker Registries For OpenStack]]<br>
-[[IT: HOWTO: Kolla-Ansible Container Management]]<br>
-[[IT: HOWTO: Setup Octavia LBAAS]]<br>
-
 #### Ceph
 Kolla-Ansible used to also deploy Ceph.  This is no longer the case.<br>
 I'm using ceph-ansible to deploy ceph.  There are some mismatced configurations to resolve before this layering works.
