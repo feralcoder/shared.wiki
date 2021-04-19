@@ -31,7 +31,7 @@ I'm using HP Enterprise for everything, from servers through network gear:
 ### [[Server Cabinets|Servers: Mini Cabinets]]
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rack/2020-11-21%20serverStack%20009.jpg">
 <IMG WIDTH='25%' ALIGN='LEFT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rack/2020-11-21%20serverStack%20009.jpg"></A>
-Cat hair and kitchen grease are problems in my house, and huge problems for servers.  All air going into the cabinet is filtered.
+Cat hair and kitchen grease are problems in my house, and huge problems for servers.  All air going into the cabinet is filtered.<br>
 
 The cabinet is sealed, with front fans for positive pressure.  Exhaust is vented with a barrel fan for improved cooling, allowing the servers to run more quietly.
 <BR CLEAR='LEFT'>
@@ -39,7 +39,7 @@ The cabinet is sealed, with front fans for positive pressure.  Exhaust is vented
 ### [[Blade Enclosure|Servers: Blade Enclosure]]
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2021-04-18%20blades%20004.JPG">
 <IMG WIDTH='35%' ALIGN='LEFT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2021-04-18%20blades%20004.JPG"></A>
-The blade enclosure is a late addition to my infrastructure, and something I should have done a long time ago.  It holds up to 16 server blades, supporting up to 24 network ports per server.
+The blade enclosure is a late addition to my infrastructure, and something I should have done a long time ago.  It holds up to 16 server blades, supporting up to 24 network ports per server.<br>
 
 This thing is amazing for reducing cable madness and unifying management.  At the cost of noise and storage capacity.  The baseline networking, in blades and enclosure, is 10Gbps.
 <BR CLEAR='LEFT'>
