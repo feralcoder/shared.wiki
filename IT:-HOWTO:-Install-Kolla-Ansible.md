@@ -14,10 +14,6 @@
 [[HOWTO: Kolla-Ansible Container Management|IT: HOWTO: Kolla-Ansible Container Management]]<br>
 [[HOWTO: Setup Octavia LBAAS|IT: HOWTO: Setup Octavia LBAAS]]<br>
 
-## FeralStack
-[[IT: My Private Cloud]]<br>
-[[IT: Kolla-Ansible OpenStack Deployment]]<br>
-
 #### Ceph
 Kolla-Ansible used to also deploy Ceph.  This is no longer the case.<br>
 I'm using ceph-ansible to deploy ceph.  There are some mismatced configurations to resolve before this layering works.

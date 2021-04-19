@@ -14,10 +14,6 @@
 [[HOWTO: Setup Docker Registries For OpenStack|IT: HOWTO: Setup Docker Registries For OpenStack]]<br>
 [[HOWTO: Setup Octavia LBAAS|IT: HOWTO: Setup Octavia LBAAS]]<br>
 
-## FeralStack
-[[IT: My Private Cloud]]<br>
-[[IT: Kolla-Ansible OpenStack Deployment]]<br>
-
 
 ## Applicability
 I'm building OpenStack:Victoria via Kolla-Ansible, with Ceph:Nautilus via Ceph-Ansible, on CentOS 8.  Both deployments are containerized on baremetal.  I'm using Docker instead of Podman, for reasons in the kolla-ansible code, and am having to fight code in ceph-ansible to do it, more on that in the Ceph HOWTO linked above.
