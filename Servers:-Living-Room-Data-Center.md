@@ -20,14 +20,6 @@ Nitty gritty installation details, and how to do it yourself:<br>
 # Cloud Physical
 The cloudy part of my cloud lives on physical servers in my living room.  I've pirated power from my oven's circuit, because that one has 5x more power than the circuit behind most of the outlets in my house.  For redundancy my servers and network gear also use power from 2 other circuits.  I've chosen the lowest power CPUs I could, so the oven circuit actually has lots of headroom all by itself.
 
-### [[OpenStack Servers|IT: OpenStack Servers]]<br>
-I'm using HP Enterprise for everything, from servers through network gear:  
-- Proliant [[DL380p G8|Servers: HP Proliant DL380p Gen8]] 2u servers ([[Ivy Bridge CPU|Servers: Ivy Bridge]])
-- [[HP BLC7000 Blade Enclosure|Servers: HP BLC7000 Blade Enclosure]]
-- [[BL460c G6|Servers: HP Proliant BL460c Gen6]] blades ([[Westmere-EP CPU|Servers: Nehalem Westmere-EP]])
-- [[BL460c G8|Servers: HP Proliant BL460c Gen8]] blades ([[Ivy Bridge CPU|Servers: Ivy Bridge]])
-- ProCurve 2910AL Switches with 10Gbps trunk modules
-
 ### [[Server Cabinets|Servers: Mini Cabinets]]
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rack/2020-11-21%20serverStack%20009.jpg">
 <IMG WIDTH='25%' ALIGN='LEFT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rack/2020-11-21%20serverStack%20009.jpg"></A>
@@ -49,3 +41,11 @@ This thing is amazing for reducing cable madness and unifying management.  At th
 Most amazing is how cheap the hardware is on eBay - DIY builders don't look for these, so when enterprise users upgrade their hardware, there's very little demand for this used stuff.  Unlike the servers which I populated my cabinet with, which are very popular in garage stacks.
 
 
+
+### [[OpenStack Servers|IT: OpenStack Servers]]<br>
+I'm using HP Enterprise for everything, from servers through network gear:  
+- Proliant [[DL380p G8|Servers: HP Proliant DL380p Gen8]] 2u servers ([[Ivy Bridge CPU|Servers: Ivy Bridge]])
+- [[HP BLC7000 Blade Enclosure|Servers: HP BLC7000 Blade Enclosure]]
+- [[BL460c G6|Servers: HP Proliant BL460c Gen6]] blades ([[Westmere-EP CPU|Servers: Nehalem Westmere-EP]])
+- [[BL460c G8|Servers: HP Proliant BL460c Gen8]] blades ([[Ivy Bridge CPU|Servers: Ivy Bridge]])
+- ProCurve 2910AL Switches with 10Gbps trunk modules
