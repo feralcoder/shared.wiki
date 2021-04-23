@@ -28,7 +28,7 @@ Thrust Angle: -.33/0.33
 
 My homemade camber gauge.
 <br>
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/alignment/alignment_2020-03-09_005.JPG">
-<IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/alignment/alignment_2020-03-09_005.JPG"></A>
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/alignment/alignment_2020-03-09_006.JPG">
-<IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/alignment/alignment_2020-03-09_006.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/alignment/alignment%202020-03-09%20005.JPG">
+<IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/alignment/alignment%202020-03-09%20005.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/alignment/alignment%202020-03-09%20006.JPG">
+<IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/alignment/alignment%202020-03-09%20006.JPG"></A>
