@@ -19,20 +19,20 @@ I'll need to restore the rear control arms while a car is in the shop, but at le
 ### Burning Out the Bushings
 I've given up on press-out / press-in bushing work.  Bring the fire!!!
 <br>
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/controlArms_2020-02-16_002.JPG">
-<IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/controlArms_2020-02-16_002.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/controlArms/controlArms%202020-02-16%20002.JPG">
+<IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/controlArms/controlArms%202020-02-16%20002.JPG"></A>
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/controlArms/controlArms%202020-02-16%20006.JPG">
 <IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/controlArms/controlArms%202020-02-16%20006.JPG"></A>
 <br>
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/controlArms/struts%20009.JPG">
 <IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/controlArms/struts%20009.JPG"></A>
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/struts_018.JPG">
-<IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/struts_018.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/controlArms/struts%20018.JPG">
+<IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/controlArms/struts%20018.JPG"></A>
 <br>
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/controlArms/struts%20023.JPG">
 <IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/controlArms/struts%20023.JPG"></A>
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/struts_020.JPG">
-<IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/struts_020.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/controlArms/struts%20020.JPG">
+<IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/controlArms/struts%20020.JPG"></A>
 <br><br>
 
 ### The Road to Chassis Black
@@ -46,8 +46,8 @@ You can't actually see much rust here because I was already using Eastwood Fast 
 <br><br>
 Eventually I did what I should have done first: I pulled out my cheap Harbor Freight needle scaler and tore it up.
 
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-24_010.JPG">
-<IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-02-24_010.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/controlArms/controlArms%202020-02-24%20010.JPG">
+<IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/controlArms/controlArms%202020-02-24%20010.JPG"></A>
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/controlArms/controlArms%202020-02-24%20011.JPG">
 <IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/controlArms/controlArms%202020-02-24%20011.JPG"></A>
 <br>
@@ -61,8 +61,8 @@ NOW it's time for Fast Etch, and ready to paint.
 <br>
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/controlArms/controlArms%202020-02-24%20023.JPG">
 <IMG WIDTH='40%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/controlArms/controlArms%202020-02-24%20023.JPG"></A>
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-03-06_011.JPG">
-<IMG WIDTH='48%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-03-06_011.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/controlArms/controlArms%202020-03-06%20011.JPG">
+<IMG WIDTH='48%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/controlArms/controlArms%202020-03-06%20011.JPG"></A>
 
 <br><br>
 
@@ -73,8 +73,8 @@ Blackened.
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/controlArms/controlArms%202020-03-07%20002.JPG">
 <IMG WIDTH='45%'  ALIGN=LEFT SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/controlArms/controlArms%202020-03-07%20002.JPG"></A>
 
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-03-07_003.JPG">
-<IMG WIDTH='47%'  SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/reblack/controlArms_2020-03-07_003.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/controlArms/controlArms%202020-03-07%20003.JPG">
+<IMG WIDTH='47%'  SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/controlArms/controlArms%202020-03-07%20003.JPG"></A>
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/controlArms/controlArms%202020-03-07%20007.JPG">
 <IMG WIDTH='47%'  SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/controlArms/controlArms%202020-03-07%20007.JPG"></A>
 
@@ -85,8 +85,8 @@ I left the old bushing sleeves in during blacking to keep the inner surfaces cle
 <br>
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/controlArms/controlArms%202020-03-07%20011.JPG">
 <IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/controlArms/controlArms%202020-03-07%20011.JPG"></A>
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/controlArms_2020-03-07_016.JPG">
-<IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/car/controlArms/burnout/controlArms_2020-03-07_016.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/controlArms/controlArms%202020-03-07%20016.JPG">
+<IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/controlArms/controlArms%202020-03-07%20016.JPG"></A>
 <br>
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/controlArms/controlArms%202020-03-07%20028.JPG">
 <IMG WIDTH='47%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/controlArms/controlArms%202020-03-07%20028.JPG"></A>
