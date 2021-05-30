@@ -87,7 +87,7 @@ In addition to providing block-level checksumming, Ceph now provides erasure cod
 
 ### Versions
 CentOS
-- stream8 --> ceph-nautilus
+- stream8 --> ceph-nautilus OpenStack ceph client libraries
     - DNF: centos-release-openstack-wallaby --> centos-release-ceph-nautilus
     - DNF: centos-release-openstack-victoria --> centos-release-ceph-nautilus
 
