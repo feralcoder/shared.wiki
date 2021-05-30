@@ -3,6 +3,7 @@
 [[feralcoder IT|IT]]<br>
 [[Living Room Data Center|Servers: Living Room Data Center]]<br>
 [[IT: My Private Cloud]]<br>
+[[IT: Kolla Ansible OpenStack Deployment]]<br>
 
 
 ## HOWTO Do It Yourself

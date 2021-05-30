@@ -48,13 +48,16 @@ My Ceph cluster is redundant, top to bottom, and secure:
 
 My OpenStack deployment currently includes:
 - Core Components
-    - 
+    - Octavia
+    - Magnum
+    - Manila
 
-### Future Interest
-Features I'd like to work out in Ceph include:
-- manila client in OpenStack to use cephfs, to enable file-server-as-a-service usage
-- 
 
+
+## Versions
+Despite reasons to want to move to Wallaby (ie Manila issues) I'm locked into<br>
+OpenStack:Victoria on Ceph:Nautilus for now...<br>
+[[IT: My Cloud Versions]]<br>
 
 
 ## My Infrastructure
