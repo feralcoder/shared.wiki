@@ -86,6 +86,7 @@ In addition to providing block-level checksumming, Ceph now provides erasure cod
 [[IT: HOWTO: Install Ceph]]<br>
 
 ### Versions
+Despite reasons to want to move to Wallaby (ie Manila issues) I'm locked into<br>
 OpenStack:Victoria on Ceph:Nautilus for now...<br>
 [[IT: My Cloud Versions]]<br>
 
