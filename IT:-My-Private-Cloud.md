@@ -86,25 +86,26 @@ In addition to providing block-level checksumming, Ceph now provides erasure cod
 [[IT: HOWTO: Install Ceph]]<br>
 
 ### Versions
+Ceph
+- Nautilus
+- Octopus: can deploy ceph:octopus fine, but client containers can only use nautilus libs
+
 CentOS
 - 8, stream8 --> Nautilus ceph client libraries in OpenStack
     - DNF: centos-release-openstack-wallaby --> centos-release-ceph-nautilus
     - DNF: centos-release-openstack-victoria --> centos-release-ceph-nautilus
 
 Kolla
-- stable/wallaby: cannot force build with octopus libraries, DNF dependencies in CentOS
-- stable/victoria: cannot force build with octopus libraries, DNF dependencies in CentOS
-
-Ceph
-- Nautilus
-- Octopus: can deploy ceph:octopus fine, but client containers can only use nautilus libs
+- stable/wallaby: NOK with nautilus libs; Cannot force build with octopus libraries
+- stable/victoria: OK with nautilus libs; Cannot force build with octopus libraries
 
 Kolla-Ansible
-- can build and deploy wallaby or victoria, but only with nautilus client libraries
+- stable/wallaby: NOK with nautilus libs; Cannot force build with octopus libraries
+- stable/victoria: OK with nautilus libs; Cannot force build with octopus libraries
 
 OpenStack
-- Victoria: came of age during nautilus
-- Wallaby
+- Victoria: came of age during nautilus - USE NAUTILUS
+- Wallaby: Needs Octopus, Can't have Octopus.  DON'T USE
     - Manila 12.0.0: ceph driver has Octopus conventions (ie 'mon-mgr' target)
 
 
@@ -113,6 +114,16 @@ OpenStack
 Wallaby not an option - Wallaby:Manila needs Octopus, but can't be built with Octopus client libs.<br>
 Victoria:Nautilus is my only option.
 
+##### Asked On #openstack-manila IRC
+<pre>
+-feralcoder- I'm having an issue with Manila in Wallaby on CentOS stream8.  It seems manila 12 was written against ceph octopus client code, but CentOS stream8's wallaby yum repo requires the ceph-nautilus repo.
+-feralcoder- The specific problem I encountered is in drivers/cephfs/driver.py:
+-feralcoder- def rados_command(rados_client, prefix=None, args=None, json_obj=False, target=('mon-mgr', )):
+-feralcoder- The target 'mon-mgr' isn't valid in ceph_argparse.py's send_command from nautilus, it was added in octopus.
+-feralcoder- Looking at the code, it seems like I can just change the target to 'mgr' and make this one call work with nautilus client code.  But I'm reluctant, not knowing what other dragons lurk elsewhere.
+-feralcoder- Can somebody say whether manila 12 has other, harder octopus dependencies?
+-feralcoder- Working around the yum dependency wallaby-->nautilus to using octopus isn't much of an option for me, because I'm using kolla to build my containers.  Unless somebody can mention a fix with some assurance it'll work...
+</pre>
 
 ### Hardware
 I'm doing this in my [[Living Room Data Center|Servers: Living Room Data Center]].<br>
