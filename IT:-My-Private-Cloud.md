@@ -85,6 +85,31 @@ In addition to providing block-level checksumming, Ceph now provides erasure cod
 
 [[IT: HOWTO: Install Ceph]]<br>
 
+### Versions
+#### CentOS
+- stream8 --> ceph-nautilus
+    - DNF: centos-release-openstack-wallaby --> centos-release-ceph-nautilus
+    - DNF: centos-release-openstack-victoria --> centos-release-ceph-nautilus
+#### Kolla
+- stable/wallaby: cannot force build with octopus libraries, DNF dependencies in CentOS
+- stable/victoria: cannot force build with octopus libraries, DNF dependencies in CentOS
+#### Ceph
+- Nautilus
+- Octopus: can deploy ceph:octopus fine, but client containers can only use nautilus libs
+#### Kolla-Ansible
+- can build and deploy wallaby or victoria, but only with nautilus client libraries
+#### OpenStack
+- Victoria: came of age during nautilus
+- Wallaby
+    - Manila 12.0.0: ceph driver has Octopus conventions (ie 'mon-mgr' target)
+
+
+#### Bottom Line
+(Assuming I use CentOS 8):<br>
+Wallaby not an option - Wallaby:Manila needs Octopus, but can't be built with Octopus client libs.<br>
+Victoria:Nautilus is my only option.
+
+
 ### Hardware
 I'm doing this in my [[Living Room Data Center|Servers: Living Room Data Center]].<br>
 
