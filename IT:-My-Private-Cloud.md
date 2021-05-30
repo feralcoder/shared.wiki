@@ -90,14 +90,18 @@ CentOS
 - stream8 --> ceph-nautilus
     - DNF: centos-release-openstack-wallaby --> centos-release-ceph-nautilus
     - DNF: centos-release-openstack-victoria --> centos-release-ceph-nautilus
+
 Kolla
 - stable/wallaby: cannot force build with octopus libraries, DNF dependencies in CentOS
 - stable/victoria: cannot force build with octopus libraries, DNF dependencies in CentOS
+
 Ceph
 - Nautilus
 - Octopus: can deploy ceph:octopus fine, but client containers can only use nautilus libs
+
 Kolla-Ansible
 - can build and deploy wallaby or victoria, but only with nautilus client libraries
+
 OpenStack
 - Victoria: came of age during nautilus
 - Wallaby
