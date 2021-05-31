@@ -44,13 +44,11 @@ OpenStack
 Wallaby not an option - Wallaby:Manila needs Octopus, but can't be built with Octopus client libs.<br>
 Victoria:Nautilus is my only option.
 
-### Asked On #openstack-manila IRC
+### Asked On #openstack-manila IRC (OFTC server)
+
 <pre>
--feralcoder- I'm having an issue with Manila in Wallaby on CentOS stream8.  It seems manila 12 was written against ceph octopus client code, but CentOS stream8's wallaby yum repo requires the ceph-nautilus repo.
--feralcoder- The specific problem I encountered is in drivers/cephfs/driver.py:
--feralcoder- def rados_command(rados_client, prefix=None, args=None, json_obj=False, target=('mon-mgr', )):
--feralcoder- The target 'mon-mgr' isn't valid in ceph_argparse.py's send_command from nautilus, it was added in octopus.
--feralcoder- Looking at the code, it seems like I can just change the target to 'mgr' and make this one call work with nautilus client code.  But I'm reluctant, not knowing what other dragons lurk elsewhere.
--feralcoder- Can somebody say whether manila 12 has other, harder octopus dependencies?
--feralcoder- Working around the yum dependency wallaby-->nautilus to using octopus isn't much of an option for me, because I'm using kolla to build my containers.  Unless somebody can mention a fix with some assurance it'll work...
+<feralcoder> Hi, manila ppl.  I'm having an issue with Manila in Wallaby on CentOS stream8.  It seems manila 12 was written against ceph octopus client code, but CentOS stream8's wallaby yum repo requires the ceph-nautilus repo.d
+<feralcoder> Repo.  The specific problem I have is easily fixed - drivers/cephfs/driver.py defines "rados_command(... target=('mon-mgr', ))", while ceph_argparse.py's send_command doesn't recognize target 'mon-mgr' in nautilus code, just octopus.  I changed 'mon-mgr' to 'mgr' and things are working for me.
+<feralcoder> My question is, can somebody say whether manila 12 has other, harder octopus dependencies?  I'm wondering if I should go back to Victoria before committing to a problematic path.
+<feralcoder> Working around centos-stream8's wallaby-->nautilus yum dependency to using octopus isn't much of an option for me, because I'm using kolla to build my containers.  Unless somebody has done that already and knows it'll work...
 </pre>
