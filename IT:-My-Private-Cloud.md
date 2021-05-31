@@ -88,6 +88,7 @@ In addition to providing block-level checksumming, Ceph now provides erasure cod
 ### Versions
 Despite reasons to want to move to Wallaby (ie Manila issues) I'm locked into<br>
 OpenStack:Victoria on Ceph:Nautilus for now...<br>
+Nope.  OpenStack:Wallaby on Ceph:Nautilus for now, with hacks.<br>
 [[IT: My Cloud Versions]]<br>
 
 ### Hardware
