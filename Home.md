@@ -14,6 +14,10 @@ Oh, wow.  A wiki.
 [[Supplement Audit]]<br>
 [[Kitchen and Bar]]<br>
 
+## [[Photo Galleries]]
+[[Photos: California]]<br>
+
+
 ## Code & Electronics
 [[Automation Everywhere]] (placeholder)<br>
 
