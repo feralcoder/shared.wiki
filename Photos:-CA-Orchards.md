@@ -6,6 +6,9 @@ Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 [[Photos: CA Orchards]]<br>
 [[Photos: CA Skies]]<br>
 [[Photos: CA Canals and Rivers]]<br>
+[[Photos: CA Crops]]<br>
+[[Photos: CA Stuff]]<br>
+
 
 # California Orchards
 Olives near Zamora:<br>
