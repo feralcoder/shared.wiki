@@ -1,11 +1,11 @@
-## UpLinks
+### UpLinks
 Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 [[Photo Galleries]]<br>
 
-## [[Photos: California]]
+### [[Photos: California]]
 [[Photos: CA Orchards]]<br>
 
-## California Orchards
+# California Orchards
 Olives near Zamora:<br>
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/CA_scenery/drive%202020-07-04%20013.JPG">
 <IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/CA_scenery/drive%202020-07-04%20013.JPG"></A>
