@@ -2,6 +2,6 @@
 Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 [[Photo Galleries]]<br>
 
-## Other California Galleries
+## [[Photos: California]]
 [[Photos: CA Orchards]]<br>
 
