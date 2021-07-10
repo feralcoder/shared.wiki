@@ -2,16 +2,16 @@ Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 [[Photo Galleries]]<br>
 
 
-<A HREF="http://192.168.1.82:8080/feralcoder/wiki_files/trips/CA_scenery/drive%202020-07-04%20013.JPG">
-<IMG WIDTH='100%' SRC="http://192.168.1.82:8080/feralcoder/wiki_files/trips/CA_scenery/drive%202020-07-04%20013.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/CA_scenery/drive%202020-07-04%20013.JPG">
+<IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/CA_scenery/drive%202020-07-04%20013.JPG"></A>
 <br>
 
-<A HREF="http://192.168.1.82:8080/feralcoder/wiki_files/trips/CA_scenery/flowerTrip%202020-07-03%20004.JPG">
-<IMG WIDTH='100%' SRC="http://192.168.1.82:8080/feralcoder/wiki_files/trips/CA_scenery/flowerTrip%202020-07-03%20004.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/CA_scenery/flowerTrip%202020-07-03%20004.JPG">
+<IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/CA_scenery/flowerTrip%202020-07-03%20004.JPG"></A>
 <br>
 
-<A HREF="http://192.168.1.82:8080/feralcoder/wiki_files/trips/CA_scenery/flowerTrip%202020-07-03%20024.JPG">
-<IMG WIDTH='100%' SRC="http://192.168.1.82:8080/feralcoder/wiki_files/trips/CA_scenery/flowerTrip%202020-07-03%20024.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/CA_scenery/flowerTrip%202020-07-03%20024.JPG">
+<IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/CA_scenery/flowerTrip%202020-07-03%20024.JPG"></A>
 <br>
 
 <A HREF="http://192.168.1.82:8080/feralcoder/wiki_files/trips/CA_scenery/flowerTrip%202020-07-03%20065.JPG">
