@@ -49,7 +49,7 @@ Dark Sky, Bright Field, Observed:<br>
 
 Todo California:<br>
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/driving/driving%202020-03-18%20021.jpg">
-<IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/driving/driving%202020-03-19%20012.JPG"></A>
+<IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/driving/driving%202020-03-18%20021.jpg"></A>
 <br>
 
 Orchard Behind Tracks:<br>
