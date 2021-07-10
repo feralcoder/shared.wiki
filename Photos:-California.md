@@ -47,14 +47,14 @@ Dark Sky, Bright Field, Observed:<br>
 <IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/driving/driving%202020-03-15%20023.JPG"></A>
 <br>
 
-Orchard Behind Tracks:<br>
+Todo California:<br>
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/driving/driving%202020-03-18%20021.jpg">
-<IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/driving/driving%202020-03-18%20021.jpg"></A>
+<IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/driving/driving%202020-03-19%20012.JPG"></A>
 <br>
 
 Orchard Behind Tracks:<br>
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/driving/driving%202020-03-19%20012.JPG">
-<IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/driving/driving%202020-03-19%20016.JPG"></A>
+<IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/driving/driving%202020-03-19%20012.JPG"></A>
 <br>
 
 Clouds on Hills:<br>
