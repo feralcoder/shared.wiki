@@ -11,7 +11,7 @@ Olives near Zamora:<br>
 <IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/CA_scenery/drive%202020-07-04%20013.JPG"></A>
 <br>
 
-White Walnut:<br>
+White Walnut near Cressey:<br>
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/driving/20200115_driving/orchards_valley/valleyWandering%20028.jpg">
 <IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/driving/20200115_driving/orchards_valley/valleyWandering%20028.jpg"></A>
 <br>
