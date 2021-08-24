@@ -13,4 +13,4 @@ I have multiple programs I use in combination to achieve different things:<br>
 [[Supplements: BioShield Stack]]<br>
 
 ## DIY Pills
-[[Supplements: DIY Pilss]]: Some of these are expensive and can be obtained in bulk.
+[[Supplements: DIY Pills]]: Some of these are expensive and can be obtained in bulk.
