@@ -31,3 +31,14 @@ Cinnamon Bark Extract (???, 40% polyphenols, 5x Type-A Polymers of Cinnulin PF)<
 Their Recommended Dosage: 125mg / meal<br>
 Dosage To Match Current Type-A Polymer Regime: 250mg / meal<br>
 
+## FORMULATIONS
+0000 ~= 750mg powder<br>
+
+#### Cinnamon + Garlic
+Morning + Meals: 0000 capsule<br>
+250mg Badmonkey Cinnamon Bark Extract<br>
+500mg Aged Black Garlic Powder<br>
+
+#### Pure Aged Black Garlic Powder
+Evening: 0000 capsule<br>
+770mg Aged Black Garlic Powder<br>
