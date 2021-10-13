@@ -1,5 +1,5 @@
 Oh, wow.  A wiki.<br>
-My [[private wiki|https://github.com/feralcoder/workstation/]].<br>
+My [[private wiki|https://github.com/feralcoder/workstation/wiki]].<br>
 
 ## [[The Shop|Shop]]
 [[Car Work]]<br>
