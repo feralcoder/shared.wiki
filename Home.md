@@ -1,4 +1,5 @@
-Oh, wow.  A wiki.
+Oh, wow.  A wiki.<br>
+My [[private wiki|https://github.com/feralcoder/workstation/wiki/Finance:-Credit]].<br>
 
 ## [[The Shop|Shop]]
 [[Car Work]]<br>
