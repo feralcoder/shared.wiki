@@ -22,9 +22,9 @@ My older 2005 will be built toward off-road ability and less toward comfort / sp
 * off-road springs (1" lift front and rear, higher load rear for hauling)
 * track/trail struts
 * poly bushings all over
+* wheel / tire upgrades
+* stiffer anti-sway bars
 * LATER: 1" spacer lift
-* LATER: wheel / tire upgrades
-* LATER: stiffer anti-sway bars
 
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/struts/struts%20003.JPG">
 <IMG WIDTH='60%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/struts/struts%20003.JPG"></A>
