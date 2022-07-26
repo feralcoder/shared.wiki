@@ -6,7 +6,7 @@ One level up: [[Wood Shop]]<br>
 Don't call them tables!
 
 This design comes from a small aircraft fabrication forum:<br>
-http://www.eaa1000.av.org/technicl/worktabl/worktabl.htm<br>
+https://www.eaa.org/eaa/aircraft-building/builderresources/while-youre-building/building-articles/tools-and-workshop/worktables<br>
 Thank you Bob Waldmiller and Russ Erb!
 
 The primary goals of their design being:
