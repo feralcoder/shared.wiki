@@ -15,11 +15,9 @@ The primary goals of their design being:
 * targeted toward assembly: waist-level work height;
 
 My design improves on theirs:
-* only kiln-dried lumber;
-* choicest 10% of those, wrt grain density, defects, and dimensional stability;
-* redimensioned for improved straightness, joint strength;
+* only picked, kiln-dried lumber;
+* resurfaced 4 sides for improved straightness, joint strength;
 * individually-leveling feet, with 3" range of adjustment;
-
 
 By putting ideal surfaces on my boards I get a much stronger and slightly lighter table.  The joint strength of surfaced wood vs 'raw' framing lumber is categorically different.  The glue strength between well-mated surfaces is much better at immobilizing a joint, improving fastener strength and durability also.
 
