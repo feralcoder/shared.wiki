@@ -35,4 +35,4 @@ _2024 Update: Most problems are stably resolved, except for a slot parasitic dra
 ### HEAT DESTRUCTION
 Plastic and rubber everywhere, as well as all under-hood insulation, were destroyed.
 
-All suspension bushings were shot.  I pull all suspension off the car to burn out the old bushings, restore the now totally heat-damaged parts surfaces, and press in new poly-urethane bushings.  The results were very satisfying.
+All suspension bushings were shot.  I pull all suspension off the car to burn out the old bushings, restore the now totally heat-damaged parts surfaces, and press in new poly-urethane bushings.  [[The results were very satisfying|Subarus: Control Arms]].
