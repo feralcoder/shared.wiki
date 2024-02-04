@@ -23,7 +23,7 @@ Internal electronics have also been glitchy to broken - window and lock controls
 
 Even center console button/control issues.  I've sprayed cleaners and chems into my dash trying to make problems go away, and they have...?
 
-Grease everywhere was compromised by clay intrusion.  Multiple windows would not roll down, for example, because their slides were full of hardened bentonite clay.   I dismantled every door component for thorough cleaning and greasing with appropriate lubes, and while everything worked better, all of the motors were flaky, failing at different points.
+Grease everywhere was compromised by clay intrusion.  Multiple windows would not roll down, for example, because their slides were full of hardened bentonite clay.   I dismantled every door component for thorough cleaning and greasing with appropriate lubes.  While everything worked better, all of the motors were flaky, failing at different points.
 
 As with the window scissors and slides, the lock mechanics were fully seized, contributing to a couple servo failures, too.
 
