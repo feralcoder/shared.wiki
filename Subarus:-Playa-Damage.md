@@ -20,11 +20,11 @@ _2024 Update: I have removed almost all suspension, brake, steering, and maybe s
 ### ELECTROMECHANICAL DAMAGE
 All exposed electrical components have corroded and failed, including every window motor, door switches, and multiple door lock servos.
 
-Engine electronics and mechanics have had high failure rate: I've replaced all coils, lower emissions sensors, and a couple under-hood connectors, due to corrosion.  The coils were all ruptured, some spectacularly, and I think that's why I now need a new cat.
+Engine electronics and mechanics have had high failure rate: I've replaced all coils, lower emissions sensors, and a couple under-hood connectors, due to corrosion.  The coils were all ruptured, some spectacularly, and I'm sure that's why I need a new catalytic convertor.
 
 Internal electronics have also been glitchy to broken - window and lock controls which could not be activated or which would not turn off.  Windows which would sometimes work - leaving you parking in the Tenderloin with a down window, or driving on highway 80 in Way Out Nevada in a blizzard (happened (sucked)).
 
-Even center console button/control issues.  I've sprayed cleaners and chems into my dash trying to make problems go away, and they have...?
+Even center console button/control issues.  I've sprayed cleaners and chemicals into my dash trying to make problems go away, and they have...?
 
 Grease everywhere was compromised by clay intrusion.  Multiple windows would not roll down, for example, because their slides were full of hardened bentonite clay.   I dismantled every door component for thorough cleaning and greasing with appropriate lubes.  While everything worked better, all of the motors were flaky, failing at different points.
 
@@ -35,4 +35,4 @@ _2024 Update: Most problems are stably resolved, except for a slot parasitic dra
 ### HEAT DESTRUCTION
 Plastic and rubber everywhere, as well as all under-hood insulation, were destroyed.
 
-All suspension bushings were shot.
+All suspension bushings were shot.  I pull all suspension off the car to burn out the old bushings, restore the now totally heat-damaged parts surfaces, and press in new poly-urethane bushings.  The results were very satisfying.
