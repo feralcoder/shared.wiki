@@ -14,7 +14,7 @@ Maybe it was a multi-year burn vehicle, or maybe it just lived in an alkali dese
 
 Every time I removed a suspension component for the first time, flip a coin, a bolt may have been previously cross-threaded or otherwise neglected.  I've dismantled everything, recovered or replaced all the threads, except for 1 which I need to rebuild somehow in the middle of my crossmember.  It's in a sheet metal suspension component with limited backing nut, so my options are limited...  There's another bolt there, and the assembly's not at risk of coming apart (under non-crash conditions), but I can hear it creaking underneath me.
 
-_2024 Update: I have removed almost all suspension, brake, steering, and maybe soon all transmission and AWD-related bolts. I've pulled out and restored everything in the cabin save the dash.  It no longer smells like dust.  You can now appreciate all the subtle nuances of cracking-but-oily dash plastic and orange crumble seat foam._
+_2024 Update: I have removed almost all suspension, brake, steering, and maybe soon all transmission and AWD-related bolts. I've pulled out and restored everything in the doors and cabin save the dash.  It no longer smells like dust.  You can now appreciate all the subtle nuances of cracking-but-oily dash plastic and orange crumble seat foam._
 
 
 ### ELECTROMECHANICAL DAMAGE
@@ -29,6 +29,8 @@ Even center console button/control issues.  I've sprayed cleaners and chems into
 Grease everywhere was compromised by clay intrusion.  Multiple windows would not roll down, for example, because their slides were full of hardened bentonite clay.   I dismantled every door component for thorough cleaning and greasing with appropriate lubes.  While everything worked better, all of the motors were flaky, failing at different points.
 
 As with the window scissors and slides, the lock mechanics were fully seized, contributing to a couple servo failures, too.
+
+_2024 Update: Most problems are stably resolved, except for a slot parasitic draw when everything's off. I have checked EVERY circuit at the fuse boxes and haven't caught a draw in the act.  I'm wondering if it's not just conductivity over surface dust caked into connectors.  If I leave it parked a couple of months it depletes the battery, so I've added a battery cutoff switch and a high-durability AGM battery.  Otherwise the electrical issues have been hammered out._
 
 ### HEAT DESTRUCTION
 Plastic and rubber everywhere, as well as all under-hood insulation, were destroyed.
