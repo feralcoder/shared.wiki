@@ -19,7 +19,7 @@ All exposed electrical components have corroded and failed, including every wind
 
 Engine electronics and mechanics have had high failure rate: I've replaced all coils, lower emissions sensors, and a couple under-hood connectors, due to corrosion.  The coils were all ruptured, some spectacularly, and I think that's why I now need a new cat.
 
-Internal electronics have also been glitchy to broken - window and lock controls which could not be activated or which would not turn off.  Windows which would sometimes work - leaving you stranded in the Tenderloin with a down window, or on highway 80 in Way Out Nevada in a blizzard (happened (sucked)).
+Internal electronics have also been glitchy to broken - window and lock controls which could not be activated or which would not turn off.  Windows which would sometimes work - leaving you parking in the Tenderloin with a down window, or driving on highway 80 in Way Out Nevada in a blizzard (happened (sucked)).
 
 Even center console button/control issues.  I've sprayed cleaners and chems into my dash trying to make problems go away, and they have...?
 
