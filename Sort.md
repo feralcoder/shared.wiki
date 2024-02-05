@@ -1,3 +1,6 @@
+## Somebody Else's Stuff
+[[Mail Theft is Shitty]]<br>
+
 ### Code & Electronics
 [[Automation Everywhere]] (placeholder)<br>
 
