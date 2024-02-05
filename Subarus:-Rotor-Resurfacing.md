@@ -2,14 +2,12 @@ Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 I do car, sewing, wood, and other work in my [[SHOP]]<br>
 One level up: [[Car Work]]<br>
 
-### How Much Precision?
-Attempting to fully resurface by hand will only increase rotational surface flux.
+### Trading Flaws
+Generally, resurfacing freehand will decrease radial flux (grooves and bands) and increase rotational flux (low and high spots in rotation).  
 
-Minimal resurfacing by hand will only decrease radial flux.  80% of the surface variation can be removed in the first 20% of grinding.  Trying to get the last 20% will be the most costly for introducing rotational flux.
+There is some sweet spot to be find where you've removed most grooves and glazing, but haven't introduced much rotational deviation.
 
-There is a transition where net improvement becomes net degradation, err on the side of 'not enough'.
-
-### Guidelines
+### The Doing
 The outer and inner lips need to be removed with a grinder first.
 
-The faces should be minimally ground and honed flat-on-flat.  At a minimum, all glazing should be removed.
+My hunch is that it's more important to remove glazing than to remove bands.  Glazing will lead to uneven wear, hotspots, and pulsing.  But a new pad will conform to light banding.
