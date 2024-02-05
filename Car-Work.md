@@ -27,12 +27,8 @@ Some shops will use OEM parts, but you can't count on it.  I've learned that mos
 
 The same goes for headlamps. My Outbacks used to go through bulbs like crazy, and I'd have heat-damaged and sometimes fire damaged lens assemblies.  The reason is that AutoZone sells the wrong wattage bulbs, literally out-of-spec but listed as correct.  The reason's reason is that lower power bulbs are always longer life, all other things being equal.
 
-#### Awareness
-There's a lot of value in knowing your car mechanically while driving, and to knowing your car's driving behavior when working on it.  Even after a shop tells you why something's happening, it's a different kind of real when you tear it apart and examine how it all works.  There's more of an intuition about what sounds and sensations mean, and checking out concerns is easier when you know your way around.
 
-Every time you work on one thing on your car, you see related and unrelated systems.  You can't help but become aware of important things, and with some regular quick checks you can spot many would-be problems early.
-
-# 2 Outbacks Are Better Than 2 x One
+# 2 Outbacks Are Better Than 2 x 1
 #### Redundancy
 I work in infrastructure.
 #### Hand-Me-Downs
@@ -54,7 +50,7 @@ It's good to have a control to compare against.  If I have a vibration and suspe
 #### Scale
 Some work is good to batch out all at once, for efficiency, like all fluids and filters.  2 of the same is twice the miles for trivially more work.<br>
 <br>
-Also, it makes even more sense to [[rebuild your own parts (placeholder)|Subarus: Rebuild Your Own Parts]] when they're feeding 2 cars instead of one.  I have a DIY-(pre)rebuilt stockpile of:
+Also, it makes even more sense to [[rebuild your own parts (placeholder)|Subarus: Rebuild Your Own Parts]] when they're feeding 2 cars instead of one.  (Below is for my own tracking...)
 - 1 rack (needs rebuild)
 - 1 power steering pump (needs rebuild)
 - 2 rebuilt heavy duty front axles
