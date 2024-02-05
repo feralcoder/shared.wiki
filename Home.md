@@ -19,5 +19,5 @@
 ### [[Photo Galleries]]
 [[Photos: California]]<br>
 
-### MISCC
+### MISC
 [[Sort]]
