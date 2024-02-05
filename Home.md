@@ -3,7 +3,7 @@
 [[Living Room Data Center|Servers: Living Room Data Center]]<br>
 [[private wiki|https://github.com/feralcoder/workstation/wiki]].<br>
 
-## feralcoder Unlimited
+## beyond IT
 
 ### [[The Shop|Shop]]
 [[Car Work]]<br>
