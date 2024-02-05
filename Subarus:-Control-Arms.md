@@ -40,7 +40,7 @@ I've given up on press-out / press-in bushing work.  Bring the fire!!!
 <IMG WIDTH='60%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/controlArms/controlArms%202020-02-23%20002.JPG"></A>
 It wasn't enough to sand and treat for rust.  The more I prepped the surface, the more rust I discovered.
 <br><br>
-You can't actually see much rust here because I was already using Fast Etch.  But underneath...
+You can't see it here because I was already using Fast Etch.  But underneath...
 <BR CLEAR='RIGHT'>
 
 <br><br>
