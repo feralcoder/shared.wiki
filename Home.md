@@ -1,14 +1,14 @@
-Oh, wow.  A wiki.<br>
-My [[private wiki|https://github.com/feralcoder/workstation/wiki]].<br>
+## [[feralcoder IT|IT]]
+[[My Own Private Cloud|IT: My Private Cloud]]<br>
+[[Living Room Data Center|Servers: Living Room Data Center]]<br>
+[[private wiki|https://github.com/feralcoder/workstation/wiki]].<br>
 
-## [[The Shop|Shop]]
+## feralcoder Renaissance
+
+### [[The Shop|Shop]]
 [[Car Work]]<br>
 [[Wood Shop]]<br>
 [[Sewing]]<br>
-
-## [[feralcoder IT|IT]]
-[[My Private Cloud|IT: My Private Cloud]]<br>
-[[Living Room Data Center|Servers: Living Room Data Center]]<br>
 
 ## [[Miscellaneous Projects]]
 [[Dry Ageing Beef]]<br>
@@ -17,7 +17,6 @@ My [[private wiki|https://github.com/feralcoder/workstation/wiki]].<br>
 
 ## [[Photo Galleries]]
 [[Photos: California]]<br>
-
 
 ## Code & Electronics
 [[Automation Everywhere]] (placeholder)<br>
