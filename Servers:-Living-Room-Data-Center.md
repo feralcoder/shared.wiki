@@ -5,11 +5,13 @@
 
 
 # WTF
-I decided years ago that I needed to build [[My Own Private Cloud|IT: My Private Cloud]], for the experience gained in itself, and so that I could do my own projects on my own hardware.  While most software developers can do their service building in a 3rd party cloud, my work involves clusters, pools, layers of services, and other things which multiply my projects into dozens of cores.  It's not that other software devs aren't needing familiarity with the same kinds of systems, its that their focus is on the code itself, while mine is on the underlying systems and the infrastructure.  Most of my peers can be happy building on a few nodes, in mock-up environments.  The whole point of my work is to learn how to build and manage the full systems, for my peers to use.
+I decided years ago that I needed to build [[My Own Private Cloud|IT: My Private Cloud]], for education and my own use, but the feat was beyond me while I had a job and otherwise overextended life.  My work is more "infrastructure" than "application", and this project would require many layers of physical infrastructure, in redundancy, just to get started.
 
-I banged my head against the wall for years to get an OpenStack build, never having the time to work through even the hardware problems.  Eventually I quit my job and upgraded to enterprise gear so that I could pull this off.  It only took several months after that.  But now I'm there, and my electricity bill is outrageous.  But it's considerably cheaper than an actual datacenter, and much better experience (and still cheaper) than using a cloud provider.  It's April 2021, and it's starting to get a lot too warm for this - I may move my cabinet and blades out onto the patio for the summer.  Really.
+In contrast a code mock-up for a web service could be complete with all components running on a single VM.  My work is everything underneath the real-world version of that, all the layers between the power company and the cloud services.  It's impossible to mock that up without building it in all layers.
 
-_Update 2024: I did move my cabinet onto the balcony, and the house was still outrageously hot.  I ran a $700 electric bill each of the last few months the stack ran.  I was hired back at LinkedIn in September 2021, I shut down the whole stack very shortly after that, and it's been in darkness since.  100% worth it._
+Eventually I quit my job and upgraded to enterprise gear so that I could pull this off.  It only took several months after that.  But now I'm there, and my electricity bill is outrageous.  But it's considerably cheaper than an actual datacenter.  It's April 2021, and it's starting to get a lot too warm for this - I may move my cabinet and blades out onto the patio for the summer.  Really.
+
+_Update 2024: I did move my cabinet onto the balcony, and the blades alone still kept the house outrageously hot.  I ran a $700 electric bill each of the last few months the stack ran.  I was hired back at LinkedIn in September 2021, I shut down the whole stack very shortly after that, and it's been dark since.  100% worth it._
 
 
 # [[My Private Cloud|IT: My Private Cloud]]
