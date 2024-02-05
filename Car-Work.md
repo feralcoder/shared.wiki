@@ -23,9 +23,9 @@ One remarkable example: I've had 5 Outbacks, and they have all been a bit roughe
 
 
 #### Quality Parts
-The dealer will use quality parts.  Some shops, too.  But you can't count on it.  I've learned that some parts are liabilities.  Eg, on I think all Subaru Outbacks, AutoZone sells a sub-spec unit that fits many cars, and causes Outbacks to overheat.  Outbacks are famous for this, but the fault is cheap parts - confirmed in multiple instances on my own cars.
+Some shops will use OEM parts, but you can't count on it.  I've learned that most parts stores are liabilities.  Eg, on multiple Outback versions AutoZone sells a sub-spec unit that "fits" many makes and models, and causes Outbacks to overheat.  Outbacks are famous for this, but the fault is cheap parts.  I have confirmed this fix on multiple of my own cars.
 
-The same goes for headlamps. My Outbacks used to go through bulbs like crazy, and I'd have heat-damaged and sometimes fire damaged lens assemblies.  The reason is they're engineered for a wattage that AutozZone doesn't sell, in the "long life" (lower heat) category, but AZ lists the higher-power ones as the correct ones.  It's obvious why AZ doesn't sell Long Life parts, but Subaru has the black eye, not AutoZone, and I don't trust the average shop to do their research or go long on parts.
+The same goes for headlamps. My Outbacks used to go through bulbs like crazy, and I'd have heat-damaged and sometimes fire damaged lens assemblies.  The reason is that AutoZone sells the wrong wattage bulbs, literally out-of-spec but listed as correct.  The reason's reason is that lower power bulbs are always longer life, all other things being equal.
 
 #### Awareness
 There's a lot of value in knowing your car mechanically while driving, and to knowing your car's driving behavior when working on it.  Even after a shop tells you why something's happening, it's a different kind of real when you tear it apart and examine how it all works.  There's more of an intuition about what sounds and sensations mean, and checking out concerns is easier when you know your way around.
