@@ -19,5 +19,5 @@
 [[Photos: California]]<br>
 
 ## Somebody Else's Stuff
-[[Mail Theft is Shitty]]
+[[Mail Theft is Shitty]]<br>
 [[Sort]]
