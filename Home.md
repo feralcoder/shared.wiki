@@ -1,6 +1,6 @@
 ## [[feralcoder IT|IT]]
-[[My Own Private Cloud|IT: My Private Cloud]]<br>
 [[Living Room Data Center|Servers: Living Room Data Center]]<br>
+[[My Own Private Cloud|IT: My Private Cloud]]<br>
 [[private wiki|https://github.com/feralcoder/workstation/wiki]].<br>
 
 ## beyond IT
