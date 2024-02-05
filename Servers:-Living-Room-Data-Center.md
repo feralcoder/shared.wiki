@@ -9,6 +9,8 @@ I decided years ago that I needed to build [[My Own Private Cloud|IT: My Private
 
 I banged my head against the wall for years to get an OpenStack build, never having the time to work through even the hardware problems.  Eventually I quit my job and upgraded to enterprise gear so that I could pull this off.  It only took several months after that.  But now I'm there, and my electricity bill is outrageous.  But it's considerably cheaper than an actual datacenter, and much better experience (and still cheaper) than using a cloud provider.  It's April 2021, and it's starting to get a lot too warm for this - I may move my cabinet and blades out onto the patio for the summer.  Really.
 
+_Update 2024: I did move my cabinet onto the balcony, and the house was still outrageously hot.  I ran a $700 electric bill each of the last few months the stack ran.  I was hired back at LinkedIn in September 2021, I shut down the whole stack very shortly after that, and it's been in darkness since.  100% worth it._
+
 
 # [[My Private Cloud|IT: My Private Cloud]]
 My cloud is OpenStack.  Legit real enterprise-grade OpenStack.  With HA control plane, on a Ceph storage cluster, with real distributed load balancing, isolated multi-nic networking, and all the other service-grade bells and whistles.  This stack could easily support the internal needs of a software engineering org.  With some hardening and more modern hardware it could serve production workloads.
