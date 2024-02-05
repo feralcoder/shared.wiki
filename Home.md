@@ -1,3 +1,5 @@
+Pardon the mess and mundanities.  This project is as much to keep track of my own mess as to share it.
+
 ## [[feralcoder IT|IT]]
 [[Living Room Data Center|Servers: Living Room Data Center]]<br>
 [[My Own Private Cloud|IT: My Private Cloud]]<br>
