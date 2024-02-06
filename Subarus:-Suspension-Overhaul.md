@@ -26,8 +26,8 @@ My older 2005 will be built toward off-road ability and less toward comfort / sp
 * stiffer anti-sway bars
 * LATER: 1" spacer lift
 
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/struts/struts%20003.JPG">
-<IMG WIDTH='60%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/struts/struts%20003.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/struts/struts_003.JPG">
+<IMG WIDTH='60%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/struts/struts_003.JPG"></A>
 Even though this one won't be targeted toward "cruising", per se, handling's already bad enough, that if I eventually raise this 2", plus more from wheels, I'm going to have to stiffen it.
 <BR CLEAR='RIGHT'>
 
@@ -40,18 +40,18 @@ My newer 2007 will be the one I take cornering, and will always lean more toward
 * LATER: 1" - 2" spacer lift
 * LATER: wheel / tire upgrades
 * LATER: stiffening between struts
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/struts/struts%20003%20-%20Copy.JPG">
-<IMG WIDTH='60%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/struts/struts%20003%20-%20Copy.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/struts/struts_003_-_Copy.JPG">
+<IMG WIDTH='60%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/struts/struts_003_-_Copy.JPG"></A>
 Even though this one won't be "the off-road one", it may get some lift down the road to allow it to take more interesting tire options.  Especially if I can swap those with my other car.
 <BR CLEAR='RIGHT'>
 
 ### THE UPGRADES
 Both will be expected to haul trailers, both will be driven off road, and both will be taken on road trips.  Here's the parts lineup for my 2007, minus rear anti-sway bar and some engine / tranny mount stiffeners.
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/struts/struts%20004.JPG">
-<IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/struts/struts%20004.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/struts/struts_004.JPG">
+<IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/struts/struts_004.JPG"></A>
 
 #### [[Control Arms|Subarus: Control Arms]] (placeholder): Restoration and Poly Bushings
 These things get their own page.
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/controlArms/controlArms%202020-03-29%20005.JPG">
-<IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/controlArms/controlArms%202020-03-29%20005.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/controlArms/controlArms_2020-03-29_005.JPG">
+<IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/car/suspension/controlArms/controlArms_2020-03-29_005.JPG"></A>
 

@@ -20,7 +20,7 @@ The vortex is not about suction, it actually costs WRT to pulling power.  It's a
 You can see in this photo how much material has EVER made it past the vortex - I have never emptied the clear plastic bag under the filter bag.  I've emptied the vortex cannister well over a dozen times.  And most of what's in the clear bag, probably 80%, is there because I forgot to check the vortex cannister and it filled up.
 
 
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/dustCollector%202020-04-02%20002.JPG">
-<IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/dustCollector%202020-04-02%20002.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/dustCollector_2020-04-02_002.JPG">
+<IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/dustCollector_2020-04-02_002.JPG"></A>
 
 

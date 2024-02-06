@@ -15,6 +15,6 @@ Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 
 # Thumbnails
 Earthquake Buddhas<br>
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/travel/shrines/drive%202020-07-04%20013.JPG">
-<IMG WIDTH='20%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/travel/shrines/drive%202020-07-04%20013.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/travel/shrines/drive_2020-07-04_013.JPG">
+<IMG WIDTH='20%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/travel/shrines/drive_2020-07-04_013.JPG"></A>
 <br>

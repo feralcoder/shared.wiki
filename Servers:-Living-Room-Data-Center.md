@@ -25,8 +25,8 @@ Nitty gritty installation details, and how to do it yourself:<br>
 The cloudy part of my cloud lives on physical servers in my living room.  I've pirated power from my oven's circuit, because that one has 5x more power than the circuit behind most of the outlets in my house.  For redundancy my servers and network gear also use power from 2 other circuits.  I've chosen the lowest power CPUs I could, so the oven circuit actually has lots of headroom all by itself.
 
 ### [[Server Cabinets|Servers: Mini Cabinets]]
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rack/2020-11-21%20serverStack%20009.jpg">
-<IMG WIDTH='25%' ALIGN='LEFT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rack/2020-11-21%20serverStack%20009.jpg"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rack/2020-11-21_serverStack_009.jpg">
+<IMG WIDTH='25%' ALIGN='LEFT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/rack/2020-11-21_serverStack_009.jpg"></A>
 Cat hair and kitchen grease are problems in my house, and huge problems for servers.  All air going into the cabinet is filtered.<br>
 <br>
 
@@ -34,8 +34,8 @@ The cabinet is sealed, with front fans for positive pressure.  Exhaust is vented
 <BR CLEAR='LEFT'>
 
 ### [[Blade Enclosure|Servers: Blade Enclosure]]
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2021-04-18%20blades%20004.JPG">
-<IMG WIDTH='35%' ALIGN='LEFT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2021-04-18%20blades%20004.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2021-04-18_blades_004.JPG">
+<IMG WIDTH='35%' ALIGN='LEFT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2021-04-18_blades_004.JPG"></A>
 The blade enclosure is a late addition to my infrastructure, and something I should have done a long time ago.  It holds up to 16 server blades, supporting up to 24 network ports per server.<br>
 <br>
 

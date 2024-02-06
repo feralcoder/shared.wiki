@@ -12,23 +12,23 @@ Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 # California, California
 
 Todo California:<br>
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/driving/driving%202020-03-18%20021.jpg">
-<IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/driving/driving%202020-03-18%20021.jpg"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/driving/driving_2020-03-18_021.jpg">
+<IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/driving/driving_2020-03-18_021.jpg"></A>
 <br>
 
 Country Palm Glow:<br>
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/driving/driving%202020-03-25%20125.JPG">
-<IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/driving/driving%202020-03-25%20125.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/driving/driving_2020-03-25_125.JPG">
+<IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/driving/driving_2020-03-25_125.JPG"></A>
 <br>
 
 Tracks Into Clouds #1:<br>
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/driving/driving%202020-03-26%20003.JPG">
-<IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/driving/driving%202020-03-26%20003.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/driving/driving_2020-03-26_003.JPG">
+<IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/driving/driving_2020-03-26_003.JPG"></A>
 <br>
 
 Tracks Into Clouds #2:<br>
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/driving/driving%202020-03-26%20044.JPG">
-<IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/driving/driving%202020-03-26%20044.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/driving/driving_2020-03-26_044.JPG">
+<IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/driving/driving_2020-03-26_044.JPG"></A>
 <br>
 
 Road to Shasta:<br>

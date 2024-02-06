@@ -16,13 +16,13 @@
 This monster:
 [[HP BLC7000 Blade Enclosure|Servers: HP BLC7000 Blade Enclosure]]<br>
 
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2021-04-18%20blades%20004.JPG">
-<IMG WIDTH='35%' ALIGN='LEFT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2021-04-18%20blades%20004.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2021-04-18_blades_004.JPG">
+<IMG WIDTH='35%' ALIGN='LEFT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2021-04-18_blades_004.JPG"></A>
 This eqipment is loud, but not necessarily that loud.  The fans are a bit larger than the fans in 2u servers, and much higher quality.  If you're running 6 servers in it, then it will probably run more quietly than an equivalent 6 2u servers.  And definitely more quietly than a single 1u server, with those tiny little screamer fans.
 <BR CLEAR='LEFT'>
 
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2020-12-14%20bladeEnclosure%20008.jpg">
-<IMG WIDTH='35%' ALIGN='LEFT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2020-12-14%20bladeEnclosure%20008.jpg"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2020-12-14_bladeEnclosure_008.jpg">
+<IMG WIDTH='35%' ALIGN='LEFT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2020-12-14_bladeEnclosure_008.jpg"></A>
 The box is an absolute beast.  But it can be broken down for moving without any tools, and the cabling overhead is minimal.
 <BR CLEAR='LEFT'>
 
@@ -39,8 +39,8 @@ One way I've guaranteed power reliability is by choosing the lowest-power server
 
 
 #### Network
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2021-04-18%20blades%20006.JPG">
-<IMG WIDTH='40%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2021-04-18%20blades%20006.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2021-04-18_blades_006.JPG">
+<IMG WIDTH='40%' ALIGN='RIGHT' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/IT/blades/2021-04-18_blades_006.JPG"></A>
 
 This is where the enclosure really shines.  It can be populated with up to 8 network modules, each serving all the contained blades.  Every ProLiant blade has 2 on-board Virtual-Connect NICs, which each provide 4 physical network ports to the OS.  Additionally, every blade can be expanded with 2 mezzanine cards, each providing 2 more VirtualConnect NICs, allowing up to 24 network ports per server.  All of this is done without any cables, automatically available via the enclosure's midplane connections.
 

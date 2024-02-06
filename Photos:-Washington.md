@@ -14,6 +14,6 @@ Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 
 # Thumbnails
 Ice storm in Lakewood:<br>
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/WA/ice%202020-07-04%20013.JPG">
-<IMG WIDTH='20%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/WA/ice%202020-07-04%20013.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/WA/ice_2020-07-04_013.JPG">
+<IMG WIDTH='20%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/trips/WA/ice_2020-07-04_013.JPG"></A>
 <br>

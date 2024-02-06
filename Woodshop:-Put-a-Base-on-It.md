@@ -22,11 +22,11 @@ This one is on 4 swivels because both sides are "front".
 This will get an upgrade, not ready yet.
 
 ### STORAGE CARTS
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/carts/cart/cart%20014.JPG">
-<IMG WIDTH='40%' ALIGN=RIGHT SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/carts/cart/cart%20014.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/carts/cart/cart_014.JPG">
+<IMG WIDTH='40%' ALIGN=RIGHT SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/carts/cart/cart_014.JPG"></A>
 McMaster casters are a huge upgrade on Harbor Freight carts, a good way to store a lot of heavy stuff.
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/carts/cart/cart%20012.JPG">
-<IMG WIDTH='55%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/carts/cart/cart%20012.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/carts/cart/cart_012.JPG">
+<IMG WIDTH='55%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/carts/cart/cart_012.JPG"></A>
 <br CLEAR=RIGHT>
 
 ### DRILL PRESS
@@ -38,8 +38,8 @@ Both get a cart, eventually.
 ### [[INDUSTRIAL SEWING MACHINE (under construction)|Sewing: Industrial Sewing Machine]]
 On a shitty harbor freight cart raft.  Needs an upgrade, lower-sitting would be nice.
 
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/sewing/sewingMachine/sewing_tape%202020-04-15%20003.JPG">
-<IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/sewing/sewingMachine/sewing_tape%202020-04-15%20003.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/sewing/sewingMachine/sewing_tape_2020-04-15_003.JPG">
+<IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/sewing/sewingMachine/sewing_tape_2020-04-15_003.JPG"></A>
 
 ### [[INDUSTRIAL SERGER (under construction)|Sewing: Brother Industrial Serger]]
 On no cart, but on a sled at least.  Sits lower than my sewer, is more stable.  Wondering how to approach this - the wobble in swivels may be muy no bueno con el rytmo del machino maximo.  I might prefer 2 non-swivels, or flip-down casters...
@@ -50,20 +50,20 @@ Table dollies or kick-down wheels would be nice...
 ### [[DUST COLLECTOR (under construction)|Woodshop: Dust Collector]]
 The dust collector with vortex collection stage is moved around as a unit, like a train.  The wheels on the dust collector wound up in the middle of the train, making the whole thing very tricky to move.  You'd think you could just lift the handle and scoot it sideways, but the handle's cheap and most of the dust collector's weight is right over those wheels and handle.  I only did it a couple times, carefully, and it was noticibly degrading the handle stability.
 
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/dustCollector/dustMask_dustCollector%20010.JPG">
-<IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/dustCollector/dustMask_dustCollector%20010.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/dustCollector/dustMask_dustCollector_010.JPG">
+<IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/dustCollector/dustMask_dustCollector_010.JPG"></A>
 
 By just adding a bar and swivel casters in place of wheels the whole assembly can now be scooted sideways together.
 
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/dustCollector/casters/dustCollector%20023.JPG">
-<IMG WIDTH='49%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/dustCollector/casters/dustCollector%20023.JPG"></A>
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/dustCollector/casters/dustCollector%20027.JPG">
-<IMG WIDTH='49%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/dustCollector/casters/dustCollector%20027.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/dustCollector/casters/dustCollector_023.JPG">
+<IMG WIDTH='49%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/dustCollector/casters/dustCollector_023.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/dustCollector/casters/dustCollector_027.JPG">
+<IMG WIDTH='49%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/dustCollector/casters/dustCollector_027.JPG"></A>
 
 The casters also lock, allowing me to stretch out the hose without the machine following.
 
-<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/dustCollector/casters/dustCollector%20020.JPG">
-<IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/dustCollector/casters/dustCollector%20020.JPG"></A>
+<A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/dustCollector/casters/dustCollector_020.JPG">
+<IMG WIDTH='100%' SRC="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/dustCollector/casters/dustCollector_020.JPG"></A>
 
 The vortex stage is on its own custom casters, too:
 <A HREF="https://feralcoder.global.ssl.fastly.net/feralcoder/wiki_files/shop/dustCollector/IMG_7646.JPG">
