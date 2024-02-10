@@ -2,8 +2,8 @@ Pardon the mess and mundanities.  This project is as much to keep track of my ow
 
 ## [[feralcoder IT|IT]]
 [[Living Room Data Center|Servers: Living Room Data Center]]<br>
-[[My Own Private Cloud|IT: My Private Cloud]]<br>
 [[Server Cabinets|Servers: Mini Cabinets]]<br>
+[[My Own Private Cloud|IT: My Private Cloud]]<br>
 [[private wiki|https://github.com/feralcoder/workstation/wiki]].<br>
 
 <br><br>
