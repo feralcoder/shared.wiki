@@ -40,10 +40,10 @@ Use a sauce with a little sugar or oil on the eye of round to preserve some plia
 ##### Remaining Sauce
 - 4 oz Can Jalapenos (NOT pickled)
 - 4 oz Can Green Chilis
-1/2 cup Green Chili Flakes
-2 cups Hatch Salsa
-1/4 cup Onion Powder
-1/4 cup Garlic Powder
+- 1/2 cup Green Chili Flakes
+- 2 cups Hatch Salsa
+- 1/4 cup Onion Powder
+- 1/4 cup Garlic Powder
 
 ##### Notes
 This may have too much garlic and onion powders, and I think needs more salt.
