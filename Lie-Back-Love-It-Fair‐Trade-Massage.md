@@ -10,7 +10,7 @@ And that pleasure you get, having knots and kinks discovered and worked, it feel
 
 And, frankly, it'll be very nice to feel your body.  Strictly professionally.  It would be delicious, with a lot of oil.
 
-So instead of "Free" I prefer "Fair Trade".  And I will endeavor to earn your company.
+So instead of "Free" I prefer "Fair Trade".  And I will endeavor to earn my share.
 
 # What to Expect?
 Your 100% free, professional, and monogamy-safe massage may start with a discussion of boundaries, which are entirely yours to draw.   If not otherwise discussed, I will do nothing that would be inappropriate from a CMT behind the 7-11.  This is your massage to enjoy however you want.  With no strings attached.
