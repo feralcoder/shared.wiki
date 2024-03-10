@@ -1,5 +1,7 @@
 # Lie Back, Love It
-Welcome to my whole-body-loving massage oasis.  Wiki.  Pardon the hospital walls, I'm not famous for my virtual experiences.  My real-life city-state is much more pictaresque.
+Welcome to my whole-body-loving massage oasis.  Wiki.
+
+Pardon the hospital walls, I'm not famous for my virtual experiences.  My real-life city-state-villa is more pictaresque.
 
 Wear whatever you're comfortable with, I invite you to share as much of yourself as you wish, and enjoy your free massage.
 
