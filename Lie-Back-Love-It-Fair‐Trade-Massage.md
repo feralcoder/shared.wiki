@@ -6,9 +6,7 @@ Pardon the hospital walls, I'm not famous for my virtual experiences.  My real-l
 Wear whatever you're comfortable with, I invite you to share as much of yourself as you wish, and enjoy your free massage.
 
 # Free?  Fair Trade?
-I get the satisfaction of attuning with you, somebody who I think I would like to know better.
-
-All that pleasure receiving?  It feels good giving that.
+All that pleasure receiving?  It feels good giving that, the attuning and finding.
 
 And, frankly, it'll be very nice to feel your body in my hands, and to feel you responding to my work.  Strictly professionally.  It would be delicious, with a lot of oil.
 
