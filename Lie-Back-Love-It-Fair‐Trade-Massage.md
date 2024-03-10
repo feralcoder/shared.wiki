@@ -19,7 +19,7 @@ Your 100% free, professional, and monogamy-safe massage may start with a discuss
 
 This is your massage to enjoy however you want, with no strings attached.
 
-* I use food-grade nut-free oil, with or without scents.
+(* I use food-grade nut-free oil, with or without scents.)
 
 # And?...
 Gifts of your full indulgence, your body, and your company are suggested, and would be thoroughly and skillfully appreciated.
