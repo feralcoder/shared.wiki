@@ -11,7 +11,7 @@ In contrast a code mock-up for a web service could be complete with all componen
 
 Eventually I quit my job and upgraded to enterprise gear so that I could pull this off.  It only took several months after that.  But now I'm there, and my electricity bill is outrageous.  But it's considerably cheaper than an actual datacenter.  It's April 2021, and it's starting to get a lot too warm for this - I may move my cabinet and blades out onto the patio for the summer.  Really.
 
-_Update 2024: I did move my cabinet onto the balcony, and the blades alone still kept the house outrageously hot.  I ran a $700 electric bill each of the last few months the stack ran.  I was hired back at LinkedIn in September 2021, I shut down the whole stack very shortly after that, and it's been dark since.  100% worth it._
+_Update 2024: I did move my cabinet onto the balcony, and the blades alone still kept the house outrageously hot.  I ran a $700 electric bill each of the last few months the stack ran.  I was hired back at LinkedIn in September 2021, I shut down the whole stack very shortly after that, well before its first birthday, and it's been dark since.  Worth it._
 
 
 # [[My Private Cloud|IT: My Private Cloud]]
