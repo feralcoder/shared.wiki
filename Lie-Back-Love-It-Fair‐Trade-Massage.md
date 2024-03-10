@@ -10,7 +10,7 @@ I get the satisfaction of attuning with you, somebody who I think I would like t
 
 All that pleasure receiving?  It feels good giving.
 
-And, frankly, it'll be very nice to feel your body.  Strictly professionally.  It would be delicious, with a lot of oil.
+And, frankly, it'll be very nice to feel your body in my hands, and responding to my work.  Strictly professionally.  It would be delicious, with a lot of oil.
 
 So instead of "Free" I prefer "Fair Trade".  If you're OK with all the ways I would enjoy the strictly professional gift of your body and pleasure, then I'm your man for an amazing massage.
 
