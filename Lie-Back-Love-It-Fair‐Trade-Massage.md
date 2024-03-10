@@ -6,7 +6,7 @@ Wear whatever you're comfortable with, I invite you to share as much of yourself
 # Free?  Fair Trade?
 I get the satisfaction of attuning with you, somebody who I think I would like to know better.
 
-And that pleasure you get, having knots and kinks discovered and worked, it feels good finding and giving that.
+All that pleasure receiving?  It feels good giving.
 
 And, frankly, it'll be very nice to feel your body.  Strictly professionally.  It would be delicious, with a lot of oil.
 
