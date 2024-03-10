@@ -15,7 +15,7 @@ And, frankly, it'll be very nice to feel your body.  Strictly professionally.  I
 So instead of "Free" I prefer "Fair Trade".  If you're OK with all the ways I would enjoy the strictly professional gift of your body and pleasure, then I'm your man for an amazing massage.
 
 # What to Expect?
-Your 100% free, professional, and monogamy-safe massage may start with a discussion of boundaries, which are entirely yours to draw.   If not otherwise discussed, I will do nothing that would be inappropriate coming from that CMT behind the 7-11.  This is your massage to enjoy however you want.  With no strings attached.
+Your 100% free, professional, and monogamy-safe massage may start with a discussion of boundaries, which are entirely yours to draw.   If not otherwise discussed, I will do nothing that would be inappropriate from that CMT behind the 7-11.  This is your massage to enjoy however you want.  With no strings attached.
 
 I use food-grade nut-free oil, with or without scents.
 
