@@ -1,5 +1,5 @@
 # Lie Back, Love It
-Welcome to my whole-body-loving massage oasis.  Wiki.  Pardon the hospital walls, I'm not famous for my websites.
+Welcome to my whole-body-loving massage oasis.  Wiki.  Pardon the hospital walls, I'm not famous for my virtual experiences.
 
 Wear whatever you're comfortable with, I invite you to share as much of yourself as you wish, and enjoy your free massage.
 
