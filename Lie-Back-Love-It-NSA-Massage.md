@@ -1,5 +1,5 @@
 # Lie Back, Love It
-Welcome to my whole body loving massage oasis.  Website.
+Welcome to my whole-body-loving massage oasis.  Wiki.
 
 Wear whatever you're comfortable with, I welcome you to share as much of yourself as you are comfortable with, and enjoy your free massage.
 
