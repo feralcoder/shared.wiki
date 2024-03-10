@@ -22,4 +22,4 @@ This is your massage to enjoy however you want, with no strings attached.
 (* I use food-grade nut-free oil, with or without scents.)
 
 # And?...
-Gifts of your full indulgence, your body, and your company are suggested, and would be thoroughly and skillfully appreciated.
+Gifts of your full indulgence, your body, and/or your company are suggested, and would be thoroughly and skillfully appreciated.
