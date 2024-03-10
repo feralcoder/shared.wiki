@@ -18,4 +18,4 @@ Your 100% free, professional, and monogamy-safe massage may start with a discuss
 I use food-grade nut-free oil, with or without scents.
 
 # And?...
-Gifts of your extra indulgence, your body, and your company are suggested, and would be thoroughly and skillfully appreciated.
+Gifts of your full indulgence, your body, and your company are suggested, and would be thoroughly and skillfully appreciated.
