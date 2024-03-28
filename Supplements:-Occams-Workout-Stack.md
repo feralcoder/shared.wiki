@@ -8,7 +8,7 @@
 ### Other Programs
 I have multiple programs I use in combination to achieve different things:<br>
 [[Supplements: Daily Baseline]]<br>
-[[Supplements: Metabolism]]<br>
+[[Supplements: Metabolism]] (placeholder)<br>
 [[Supplements: Nootropic Stack]]<br>
 
 ## Occam's Workout Stack
