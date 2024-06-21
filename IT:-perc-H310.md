@@ -15,14 +15,14 @@
 ## LSI SAS Controller Specs
 
 
-LSI 9211:
+LSI 9211 (2008):
 PCIe 2.0 (5Gbps) x8
 SAS (6Gbps) x8
 
 LSI SAS 2008:
 PCIe 2.0
 
-LSI 9207:
+LSI 9207 (2308):
 PCIe 3.0
 
 LSI 9361:
