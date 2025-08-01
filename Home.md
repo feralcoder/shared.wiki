@@ -10,7 +10,7 @@ Pardon the mess and mundanities.  This project is as much to keep track of my ow
 ## beyond IT
 
 ### [[Land Project]]
-[[Partners Wanted | Land Project: Partners Wanted]]<br>
+[[Partners Wanted | Land Project: Development Partners]]<br>
 [[AI Tools | Land Project: AI Tools]]<br>
 
 ### [[The Shop|Shop]]
