@@ -1,6 +1,8 @@
 Top Level Public Wiki: [[feralcoder shared|Home]]<br>
 Homestead, Permaculture, Property Hunting...: [[Land Project]]<br>
 
+
+# Already Making Offers
 I'm planning to move forward alone.
 
 But I'm open to legal structures and practical arrangements with like-minded partners.
