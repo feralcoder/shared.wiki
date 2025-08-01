@@ -19,3 +19,4 @@ I can achieve something good by myself.  But I'll have to compromise some of my 
 - Multi-industry shop
 - Production-grade Industrial Kitchen
 - Heavy equipment
+- Below-ground theater / bar / entertaining area
