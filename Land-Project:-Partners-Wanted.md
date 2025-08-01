@@ -7,7 +7,7 @@ But I'm open to legal structures and practical arrangements with like-minded par
 
 # More is More
 I can achieve something good by myself.  But I'll have to compromise some of my desirables, and even some of my initial must-haves:
-- North-facing slope?
+- South-facing slope?
 - Enough forest for Designated Forest?
 - Diversity of terrain
 - In-property microclimates
