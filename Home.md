@@ -4,10 +4,14 @@ Pardon the mess and mundanities.  This project is as much to keep track of my ow
 [[Living Room Data Center|Servers: Living Room Data Center]]<br>
 [[Server Cabinets|Servers: Mini Cabinets]]<br>
 [[My Own Private Cloud|IT: My Private Cloud]]<br>
-[[private wiki|https://github.com/feralcoder/workstation/wiki]].<br>
+[[private wiki|https://github.com/feralcoder/workstation/wiki]]<br>
 
 <br><br>
 ## beyond IT
+
+### [[Land Project]]
+[[Partners Wanted | Land Project: Partners Wanted]]<br>
+[[AI Tools | Land Project: AI Tools]]<br>
 
 ### [[The Shop|Shop]]
 [[Car Work]]<br>
