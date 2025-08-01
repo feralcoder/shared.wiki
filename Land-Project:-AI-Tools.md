@@ -1,6 +1,5 @@
 Top Level Public Wiki: [[feralcoder shared|Home]]<br>
-I do car, sewing, wood, and other work in my [[SHOP]]<br>
-
+Homestead, Permaculture, Property Hunting...: [[Land Project]]<br>
 
 # Projects
 [[Subarus: Suspension Overhaul]]<br>
