@@ -6,6 +6,22 @@
 [[(private) Top Level Wiki|https://github.com/feralcoder/workstation/wiki]]<br>
 [[(private) Feralcoder IT|https://github.com/feralcoder/workstation/wiki/feralcoder-IT]]<br>
 
+#
+## Up Links
+#### Public
+[[feralcoder public Home|Home]]<br>
+[[feralcoder IT|IT]]<br>
+
+
+# [[Servers: Mac Studio AI Server]]
+The Mac Studio server can provide up to 512GB unified memory between CPU and graphics. Done.
+
+### The Server
+Mac Studio M3 Ultra with 256GB RAM.
+
+### The Sidekick
+MacBook M4 Pro 16" with 48GB RAM.
+
 
 # [[My Private Cloud|IT: My Private Cloud]]
 My cloud is OpenStack.  The kolla-ansible installer is a system of its own, with many competitors.<br>
