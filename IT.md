@@ -6,12 +6,6 @@
 [[(private) Top Level Wiki|https://github.com/feralcoder/workstation/wiki]]<br>
 [[(private) Feralcoder IT|https://github.com/feralcoder/workstation/wiki/feralcoder-IT]]<br>
 
-#
-## Up Links
-#### Public
-[[feralcoder public Home|Home]]<br>
-[[feralcoder IT|IT]]<br>
-
 
 # [[Mac Studio AI Server|Servers: Mac Studio AI Server]]
 The Mac Studio server can provide up to 512GB unified memory between CPU and graphics. Done.
