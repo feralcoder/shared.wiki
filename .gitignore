@@ -1,1 +1,5 @@
 *.swp
+
+# Garden-local runtime policy and target overlays (stamped by garden-init; do not commit)
+.worktree-policy
+.garden-target
