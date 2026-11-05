@@ -7,6 +7,8 @@ Pardon the mess and mundanities.  This project is as much to keep track of my ow
 [[My Own Private Cloud|IT: My Private Cloud]]<br>
 [[private wiki|https://github.com/feralcoder/workstation/wiki]]<br>
 
+## [[Cornucopulator|IT: Cornucopulator]]
+
 <br><br>
 ## beyond IT
 
