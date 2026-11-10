@@ -20,19 +20,6 @@ First_Docs is 2 different things at the same time, used together:
 The catalog fcdocs is implemented on the fcdocs repo.
 The garden fcdocs/First_Docs is implemented in the repo branch fcdocs/First_Docs
 
-# Operation
-main of the collection's repo is for collection management meta.  Our equivalent to main is 'First_Docs'
-
-See [README.catalog.md](https://github.com/feralcoder/fcdocs/blob/main/README.catalog.md) for catalog overview, clone instructions, and garden bootstrap.
-
-See [PROJECTS.catalog.md](https://github.com/feralcoder/fcdocs/blob/main/PROJECTS.catalog.md) for the submodule manifest and garden definitions.
-
-CODE: https://github.com/feralcoder/fcdocs
-
-WIKI: https://github.com/feralcoder/fcdocs/wiki
-
-
-
 
 # fcenv / cliff-dev
 fcenv Is the collection of tools and configuratons used to build specific feralcoder environments.
