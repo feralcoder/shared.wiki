@@ -12,3 +12,6 @@ Mac Studio M3 Ultra with 256GB RAM.
 
 # The Sidekick
 MacBook M4 Pro 16" with 48GB RAM.
+
+# Expansion
+One has cards and more standard chassis.  Other must expand via TB4-to-enclosure PCIE breakout.
