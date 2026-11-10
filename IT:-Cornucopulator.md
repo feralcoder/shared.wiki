@@ -15,7 +15,7 @@ AI_Tools is 2 different things at the same time, used together:
 - A garden named AI_Tools of the catalog named cornucopulator - see 'Operation' notes
 
 The catalog cornucopulator is implemented on the cornucopulator repo.
-The catalog:garden cornucopulator:AI_Tools is implemented in the repo branch cornucopulator:AI_Tools
+The garden cornucopulator/AI_Tools is implemented in the repo branch cornucopulator/AI_Tools
 
 
 # Operation
