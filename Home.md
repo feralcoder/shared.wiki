@@ -17,8 +17,6 @@ Pardon the mess and mundanities.  This project is as much to keep track of my ow
 <br><br>
 ## beyond IT
 
-### [[Land Project]]
-
 ### [[The Shop|Shop]]
 [[Car Work]]<br>
 [[Wood Shop]]<br>
@@ -28,6 +26,8 @@ Pardon the mess and mundanities.  This project is as much to keep track of my ow
 [[Dry Ageing Beef]]<br>
 [[Supplement Audit]]<br>
 [[Kitchen and Bar]]<br>
+
+### [[Land Project]]
 
 ### [[Photo Galleries]]
 [[Photos: California]]<br>
