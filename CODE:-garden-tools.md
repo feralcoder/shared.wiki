@@ -81,7 +81,7 @@ cornucopulator is my whole set of AI tools and knowledge.<br>
 
 Note `thoughtVaultClients` is conceptual *here* but utility in other gardens — role is per-garden, not per-repo.
 
-## fcdocs / First_Docs
+## [[fcdocs / First_Docs|https://github.com/feralcoder/shared/wiki/CODE:-fcdocs]]
 fcdocs is the collection of scattered feralcoder documentation sources — realized on disk as the three old wikis plus thoughtVault.<br>
 
 **Type:** advisory — `desired_branch = garden/First_Docs`.<br>
