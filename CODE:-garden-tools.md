@@ -66,17 +66,43 @@ git submodule update --init           # gets garden-tools
 
 # Examples
 
-## fcdocs / First_Docs
-fcdocs Is the collection of scattered feralcoder documentation sources.  A old private/public (workstation/shared) wikis, github.io wiki, oneNote, thoughtVault (and no obsidian?)
+## cornucopulator / AI_Tools
+cornucopulator is my whole set of AI tools and knowledge.<br>
 
-## fcdocs / publish
-This garden may be a curated subset of some elements of fcdocs.  For publication, obviously.
+**Type:** advisory — `desired_branch = garden/AI_Tools`, warns never blocks.<br>
+**Conceptual** (on `garden/AI_Tools`): `thoughtVault`, `thoughtVaultMCP`, `thoughtVaultClients`, `thoughtVaultDockets`, `dworkinsPattern`, `machine-ops`.<br>
+**Utility:** `garden-tools` (base `main`, target `utility`).<br>
+
+Note `thoughtVaultClients` is conceptual *here* but utility in other gardens — role is per-garden, not per-repo.
+
+## fcdocs / First_Docs
+fcdocs is the collection of scattered feralcoder documentation sources — realized on disk as the three old wikis plus thoughtVault.<br>
+
+**Type:** advisory — `desired_branch = garden/First_Docs`.<br>
+**Conceptual:** `workstation.wiki` (old private wiki), `shared.wiki` (old public wiki), `feralcoder.github.io.wiki` (github.io wiki), `thoughtVault`.<br>
+**Utility:** `garden-tools`.<br>
+
+oneNote is not (yet) a submodule — it lives outside as `GARDENS/oneNote_Obsidian_Exports`, an unmanaged staging dir.
 
 ## fcenv / cliff-dev
-fcenv Is the collection of tools and configuratons used to build specific feralcoder environments.
+fcenv is the collection of tools and configurations used to build specific feralcoder environments.<br>
 
-## cornucopulator / AI_Tools
-cornucopulator is my whole set of AI tools and knowledge.
+**Type:** advisory — `desired_branch = garden/cliff-dev`.<br>
+**Conceptual:** `machine-ops` (ansible), `workstation`, `bootstrap-scripts`, `myenv`, `machine-bootstrap`.<br>
+**Utility:** `garden-tools`, plus `thoughtVaultClients` pinned on `main`.<br>
 
-## cornucopulator / demonstration-alphabet
-This garden might be a curated and staged set of my AI tools for a client or employer.
+## frutenlumens / Obsidian_Sync
+The Obsidian↔git sync bridge — the production example of a singleton garden.<br>
+
+**Type:** singleton — `enforcement = block`, `allow_branch_switch = false`, lockfile `/tmp/frutenlumens-obsidian.lock`. Changes aggregate one-way on `garden/Obsidian_Sync`, then promote to `main` on schedule.<br>
+**Conceptual:** `thoughtVault`, `thoughtVaultDockets`, `thoughtJournal`.<br>
+**Utility:** `garden-tools`, `thoughtVaultClients` (both on `main`).<br>
+
+## fcdocs / publish (proposed)
+Not on disk yet. A curated subset of First_Docs, for publication. Likely advisory, with the wiki repos as conceptual inclusions and a stricter publish flow via `catalog-snapshot.sh`.
+
+## cornucopulator / demonstration-alphabet (proposed)
+Not on disk yet. A curated and staged set of my AI tools for a client or employer — same catalog as AI_Tools, different garden branch and submodule subset.
+
+## Non-garden neighbors in GARDENS/
+`oneNote_Obsidian_Exports/` and `thoughtVault_ObsidianSync/` sit in `GARDENS/` but are not catalog gardens — no `.gitmodules`, no catalog worktree. The latter is the raw Obsidian vault the singleton garden syncs.
