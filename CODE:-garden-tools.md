@@ -72,7 +72,7 @@ git submodule update --init           # gets garden-tools
 
 # Examples
 
-## cornucopulator / AI_Tools
+## [[cornucopulator / AI_Tools|https://github.com/feralcoder/shared/wiki/IT%3A-Cornucopulator]]
 cornucopulator is my whole set of AI tools and knowledge.<br>
 
 **Type:** advisory — `desired_branch = garden/AI_Tools`, warns never blocks.<br>
