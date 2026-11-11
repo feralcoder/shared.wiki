@@ -7,6 +7,12 @@
 [[(private) Feralcoder IT|https://github.com/feralcoder/workstation/wiki/feralcoder-IT]]<br>
 
 
+#### [[feralcoder CODE|CODE]]
+[[Cornucopulator|IT: Cornucopulator]]<br>
+[[garden-tools|CODE: garden-tools]]<br>
+[[fcenv|CODE: fcenv]]<br>
+[[MusicMind|CODE: MusicMind]]<br>
+
 # Cornucopulator / AI_Tools
 DELETED
 
