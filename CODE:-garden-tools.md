@@ -7,8 +7,11 @@
 [[(private) Feralcoder IT|https://github.com/feralcoder/workstation/wiki/feralcoder-IT]]<br>
 
 # Catalog / Garden Structure
-A catalog is a named logical collection of repos (submodules) at published versions.<br>
-A garden is a physical catalog checkout, itself on a branch and its submodules on same or other branches.
+A catalog is a named logical collection of repos (submodules) at published versions, implemented itself in a repo.<br>
+
+A garden is a physical catalog checkout. It is frequently on a branch of the same name (eg the AI_Tools garden lives in branch "AI_Tools").  Its submodules may be on their own branches of same or different name.
+
+One of the submodules in all gardens is garden-tools which is driven by...
 
 # Examples
 
