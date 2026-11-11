@@ -103,6 +103,3 @@ Not on disk yet. A curated subset of First_Docs, for publication. Likely advisor
 
 ## cornucopulator / demonstration-alphabet (proposed)
 Not on disk yet. A curated and staged set of my AI tools for a client or employer — same catalog as AI_Tools, different garden branch and submodule subset.
-
-## Non-garden neighbors in GARDENS/
-`oneNote_Obsidian_Exports/` and `thoughtVault_ObsidianSync/` sit in `GARDENS/` but are not catalog gardens — no `.gitmodules`, no catalog worktree. The latter is the raw Obsidian vault the singleton garden syncs.
