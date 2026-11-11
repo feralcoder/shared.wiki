@@ -7,6 +7,12 @@
 [[(private) Feralcoder IT|https://github.com/feralcoder/workstation/wiki/feralcoder-IT]]<br>
 
 
+#### [[feralcoder CODE|CODE]]
+[[garden-tools|CODE: garden-tools]]<br>
+[[fcdocs|CODE: fcdocs]]<br>
+[[fcenv|CODE: fcenv]]<br>
+[[MusicMind|CODE: MusicMind]]<br>
+
 # Cornucopulator / AI_Tools
 Cornucopulator is the collection of tools and resources required to build, operate, and extend itself.
 
