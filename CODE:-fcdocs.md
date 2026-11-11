@@ -1,13 +1,13 @@
 ## Up Links
-#### Public
+### Public
 [[feralcoder public Home|Home]]<br>
 
-#### Private
+### Private
 [[(private) Top Level Wiki|https://github.com/feralcoder/workstation/wiki]]<br>
 [[(private) Feralcoder IT|https://github.com/feralcoder/workstation/wiki/feralcoder-IT]]<br>
 
 
-#### [[feralcoder CODE|CODE]]
+## [[feralcoder CODE|CODE]]
 [[Cornucopulator|IT: Cornucopulator]]<br>
 [[garden-tools|CODE: garden-tools]]<br>
 [[fcenv|CODE: fcenv]]<br>
