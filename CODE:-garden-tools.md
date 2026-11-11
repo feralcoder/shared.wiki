@@ -6,6 +6,12 @@
 [[(private) Top Level Wiki|https://github.com/feralcoder/workstation/wiki]]<br>
 [[(private) Feralcoder IT|https://github.com/feralcoder/workstation/wiki/feralcoder-IT]]<br>
 
+#### [[feralcoder CODE|CODE]]
+[[Cornucopulator|IT: Cornucopulator]]<br>
+[[fcdocs|CODE: fcdocs]]<br>
+[[fcenv|CODE: fcenv]]<br>
+[[MusicMind|CODE: MusicMind]]<br>
+
 # Catalog / Garden Structure
 A **catalog** is a named logical collection of repos (submodules) at published versions, implemented itself in a repo. It is a lightweight umbrella: a list of names, URLs, and SHAs. Its weight is entirely referential — it points at things; it does not contain them.<br>
 
