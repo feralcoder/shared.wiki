@@ -9,7 +9,7 @@
 
 ## [[feralcoder CODE|CODE]]
 [[garden-tools|CODE: garden-tools]]<br>
-[[cornucopulator|IT: cornucopulator]]<br>
+[[cornucopulator|CODE: cornucopulator]]<br>
 [[fcdocs|CODE: fcdocs]]<br>
 [[MusicMind|CODE: MusicMind]]<br>
 
