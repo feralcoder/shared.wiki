@@ -7,7 +7,7 @@
 [[(private) Feralcoder IT|https://github.com/feralcoder/workstation/wiki/feralcoder-IT]]<br>
 
 ## [[feralcoder CODE|CODE]]
-[[cornucopulator|IT: Cornucopulator]]<br>
+[[cornucopulator|CODE: Cornucopulator]]<br>
 [[fcdocs|CODE: fcdocs]]<br>
 [[fcenv|CODE: fcenv]]<br>
 [[MusicMind|CODE: MusicMind]]<br>
@@ -72,7 +72,7 @@ git submodule update --init           # gets garden-tools
 
 # Examples
 
-## [[cornucopulator / AI_Tools|https://github.com/feralcoder/shared/wiki/IT%3A-Cornucopulator]]
+## [[cornucopulator / AI_Tools|https://github.com/feralcoder/shared/wiki/CODE%3A-Cornucopulator]]
 cornucopulator is my whole set of AI tools and knowledge.<br>
 
 **Type:** advisory — `desired_branch = garden/AI_Tools`, warns never blocks.<br>
