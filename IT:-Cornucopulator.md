@@ -33,10 +33,3 @@ See [PROJECTS.catalog.md](https://github.com/feralcoder/cornucopulator/blob/main
 CODE: https://github.com/feralcoder/cornucopulator
 
 WIKI: https://github.com/feralcoder/cornucopulator/wiki
-
-
-# fcdocs / First_Docs
-fcdocs Is the collection of scattered feralcoder documentation sources.  A old private/public (workstation/shared) wikis, github.io wiki, oneNote, thoughtVault (and no obsidian?)
-
-# fcenv / cliff-dev
-fcenv Is the collection of tools and configuratons used to build specific feralcoder environments.
