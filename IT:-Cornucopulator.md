@@ -13,8 +13,8 @@
 [[fcenv|CODE: fcenv]]<br>
 [[MusicMind|CODE: MusicMind]]<br>
 
-# Cornucopulator / AI_Tools
-Cornucopulator is the collection of tools and resources required to build, operate, and extend itself.
+# cornucopulator / AI_Tools
+cornucopulator is the collection of tools and resources required to build, operate, and extend itself.
 
 Cornucopulator is built on the [[garden / catalog|https://github.com/feralcoder/shared/wiki/CODE:-garden-tools]] system.  It is the catalog, and AI_Tools is the garden instance which is my whole collection of AI tools and knowledge.
 
