@@ -8,7 +8,7 @@ Pardon the mess and mundanities.  This project is as much to keep track of my ow
 [[private wiki|https://github.com/feralcoder/workstation/wiki]]<br>
 
 ## [[feralcoder CODE|CODE]]
-[[Cornucopulator|IT: Cornucopulator]]<br>
+[[Cornucopulator|CODE: Cornucopulator]]<br>
 [[garden-tools|CODE: garden-tools]]<br>
 [[fcdocs|CODE: fcdocs]]<br>
 [[fcenv|CODE: fcenv]]<br>
