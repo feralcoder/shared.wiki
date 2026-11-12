@@ -26,6 +26,8 @@ First_Docs is 2 different things at the same time, used together:
 # Operation
 Implemented on the [[garden / catalog|https://github.com/feralcoder/shared/wiki/CODE:-garden-tools]] system, 'main' branch of the fcdocs repo is for catalog (the abstract collection) management.  Our user-equivalent of 'main' (for the 'First_Docs' garden, a physical instance of the catalog) is in the 'First_Docs' branch.  Other branches may also be used functionally, but the _identity_ First_Docs is stable in configurations created and used by [[garden-tools|https://github.com/feralcoder/shared/wiki/CODE:-garden-tools]].<br>
 
+
+(Following links not yet implemented in target...)<br>
 See [README.catalog.md](https://github.com/feralcoder/fcdocs/blob/main/README.catalog.md) for catalog overview, clone instructions, and garden bootstrap.
 
 See [PROJECTS.catalog.md](https://github.com/feralcoder/fcdocs/blob/main/PROJECTS.catalog.md) for the submodule manifest and garden definitions.
