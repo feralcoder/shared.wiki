@@ -90,7 +90,7 @@ fcdocs is the collection of scattered feralcoder documentation sources — reali
 
 oneNote is not (yet) a submodule — it lives outside as `GARDENS/oneNote_Obsidian_Exports`, an unmanaged staging dir.
 
-## fcenv / cliff-dev
+## [[fcenv / cliff-dev|https://github.com/feralcoder/shared/wiki/CODE:-fcenv]]
 fcenv is the collection of tools and configurations used to build specific feralcoder environments.<br>
 
 **Type:** advisory — `desired_branch = garden/cliff-dev`.<br>
