@@ -23,6 +23,12 @@ One catalog → many gardens (different machines, different branch policies).<br
 
 One of the submodules in all gardens is `garden-tools`, which provides the bootstrap scripts, policy hooks, and lifecycle tooling described below.
 
+
+# CODE
+CODE: https://github.com/feralcoder/garden-tools
+
+WIKI: https://github.com/feralcoder/garden-tools/wiki
+
 # How It Works
 
 ## Worktree-Shared-Store Layout
