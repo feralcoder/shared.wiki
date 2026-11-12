@@ -9,9 +9,13 @@ cornucopulator is the collection of tools and resources required to build, opera
 cornucopulator is built on the [garden / catalog](https://github.com/feralcoder/shared/wiki/CODE:-garden-tools) system. It is the catalog, and AI_Tools is the garden instance which is my whole collection of AI tools and knowledge.
 
 ## [[fcdocs|CODE: fcdocs]]<br>
+fcdocs Is the collection of scattered feralcoder documentation sources. A old private/public (workstation/shared) wikis, github.io wiki, oneNote, thoughtVault (and no obsidian?)
 
+fcdocs is built on the [garden / catalog](https://github.com/feralcoder/shared/wiki/CODE:-garden-tools) system. It is the catalog, and First_Docs is the garden instance which is my whole initial collection of docs to build, migrate, and integrate.
 
 ## [[fcenv|CODE: fcenv]]<br>
+fcenv is the collection of configuration and tooling to build my machines and network.
 
+fcenv is built on the [garden / catalog](https://github.com/feralcoder/shared/wiki/CODE:-garden-tools) system. It is the catalog, and cliff-dev is the garden instance which is my home and dev environments.
 
 ## [[MusicMind|CODE: MusicMind]]<br>
