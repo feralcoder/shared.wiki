@@ -13,8 +13,6 @@
 [[fcenv|CODE: fcenv]]<br>
 [[MusicMind|CODE: MusicMind]]<br>
 
-# Cornucopulator / AI_Tools
-DELETED
 
 # fcdocs / First_Docs
 fcdocs Is the collection of scattered feralcoder documentation sources.  A old private/public (workstation/shared) wikis, github.io wiki, oneNote, thoughtVault (and no obsidian?)
