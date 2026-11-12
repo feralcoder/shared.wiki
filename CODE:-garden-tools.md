@@ -7,7 +7,7 @@
 [[(private) Feralcoder IT|https://github.com/feralcoder/workstation/wiki/feralcoder-IT]]<br>
 
 ## [[feralcoder CODE|CODE]]
-[[Cornucopulator|IT: Cornucopulator]]<br>
+[[cornucopulator|IT: Cornucopulator]]<br>
 [[fcdocs|CODE: fcdocs]]<br>
 [[fcenv|CODE: fcenv]]<br>
 [[MusicMind|CODE: MusicMind]]<br>
