@@ -34,6 +34,7 @@ WIKI: https://github.com/feralcoder/garden-tools/wiki
 # POR EXEMPLO:
 CATALOG=cornucopulator
 GARDEN=AI_Tools
+GARDEN_HOME=~/Workspace/repos/GARDENS
 ```
 To check out the _existing_ shared garden on a particular location:
 
@@ -47,15 +48,15 @@ git submodule update --init
 
 # 3. Stand up the AI_Tools garden — creates the garden worktrees and
 #    clones the child repos defined in .garden-catalog
-./garden-tools/scripts/garden-init.sh $GARDEN ~/Workspace/repos/GARDENS/$CATALOG/$GARDEN garden/$GARDEN
+./garden-tools/scripts/garden-init.sh $GARDEN $GARDEN_HOME/$CATALOG/$GARDEN garden/$GARDEN
 ```
 That produces:
 
-- ~/Workspace/repos/GARDENS/$CATALOG/$GARDEN — garden worktree on garden/$GARDEN with all submodules checked out on their target branches
-- ~/Workspace/repos/GARDENS/$CATALOG/$GARDEN-main (or {name}-main) — the read-only base mirror worktree
+- $GARDEN_HOME/$CATALOG/$GARDEN — garden worktree on garden/$GARDEN with all submodules checked out on their target branches
+- $GARDEN_HOME/$CATALOG/$GARDEN-main (or {name}-main) — the read-only base mirror worktree
 
 ```
-cd ~/Workspace/repos/GARDENS/$CATALOG/AI_Tools
+cd $GARDEN_HOME/$CATALOG/AI_Tools
 ./garden-tools/scripts/garden-refresh-base.sh --include-utility --execute   # pull bases, merge up
 ./garden-tools/scripts/garden-push-state.sh --include-utility --execute     # push state (dry-run without --execute)
 ```
