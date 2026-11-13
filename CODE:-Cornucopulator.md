@@ -22,6 +22,19 @@ AI_Tools is 2 different things at the same time, used together:
 - A branch named AI_Tools of the cornucopulator repo, the 'main' of my AI Tools work
 - A garden named AI_Tools of the catalog named cornucopulator - see 'Operation' notes
 
+# Bootstrapping
+To check out the _existing_ shared AI_Tools garden on a particular location:
+
+`# 1. Clone the catalog repo
+git clone git@github.com:feralcoder/cornucopulator.git catalog-cornucopulator
+cd catalog-cornucopulator
+
+# 2. Initialize submodules defined by the catalog (incl. garden-tools)
+git submodule update --init
+
+# 3. Stand up the AI_Tools garden — creates the garden worktrees and
+#    clones the child repos defined in .garden-catalog
+./garden-tools/scripts/garden-init.sh AI_Tools ~/Workspace/repos/GARDENS/cornucopulator/AI_Tools garden/AI_Tools`
 
 # Operation
 Implemented on the [[garden / catalog|https://github.com/feralcoder/shared/wiki/CODE:-garden-tools]] system, 'main' branch of the cornucopulator repo is for catalog (the abstract collection) management.  Our user-equivalent of 'main' (for the 'AI_Tools' garden, a physical instance of the catalog) is in the 'AI_Tools' branch.  Other branches may also be used functionally, but the _identity_ AI_Tools is stable in configurations created and used by [[garden-tools|https://github.com/feralcoder/shared/wiki/CODE:-garden-tools]].<br>
