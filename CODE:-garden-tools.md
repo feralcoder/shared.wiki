@@ -46,12 +46,12 @@ git submodule update --init
 
 # 3. Stand up the AI_Tools garden — creates the garden worktrees and
 #    clones the child repos defined in .garden-catalog
-./garden-tools/scripts/garden-init.sh AI_Tools ~/Workspace/repos/GARDENS/$CATALOG/AI_Tools garden/AI_Tools
+./garden-tools/scripts/garden-init.sh $GARDEN ~/Workspace/repos/GARDENS/$CATALOG/$GARDEN garden/$GARDEN
 ```
 That produces:
 
-- ~/Workspace/repos/GARDENS/$CATALOG/AI_Tools — garden worktree on garden/AI_Tools with all submodules checked out on their target branches
-- ~/Workspace/repos/GARDENS/$CATALOG/AI_Tools-main (or {name}-main) — the read-only base mirror worktree
+- ~/Workspace/repos/GARDENS/$CATALOG/$GARDEN — garden worktree on garden/$GARDEN with all submodules checked out on their target branches
+- ~/Workspace/repos/GARDENS/$CATALOG/$GARDEN-main (or {name}-main) — the read-only base mirror worktree
 
 ```
 cd ~/Workspace/repos/GARDENS/$CATALOG/AI_Tools
