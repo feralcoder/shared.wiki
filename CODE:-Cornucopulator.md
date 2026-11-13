@@ -37,6 +37,16 @@ git submodule update --init
 #    clones the child repos defined in .garden-catalog
 ./garden-tools/scripts/garden-init.sh AI_Tools ~/Workspace/repos/GARDENS/cornucopulator/AI_Tools garden/AI_Tools
 ```
+That produces:
+
+- ~/Workspace/repos/GARDENS/cornucopulator/AI_Tools — garden worktree on garden/AI_Tools with all submodules checked out on their target branches
+- ~/Workspace/repos/GARDENS/cornucopulator/AI_Tools-main (or {name}-main) — the read-only base mirror worktree
+
+```
+cd ~/Workspace/repos/GARDENS/cornucopulator/AI_Tools
+./garden-tools/scripts/garden-refresh-base.sh --include-utility --execute   # pull bases, merge up
+./garden-tools/scripts/garden-push-state.sh --include-utility --execute     # push state (dry-run without --execute)
+```
 
 # Operation
 Implemented on the [[garden / catalog|https://github.com/feralcoder/shared/wiki/CODE:-garden-tools]] system, 'main' branch of the cornucopulator repo is for catalog (the abstract collection) management.  Our user-equivalent of 'main' (for the 'AI_Tools' garden, a physical instance of the catalog) is in the 'AI_Tools' branch.  Other branches may also be used functionally, but the _identity_ AI_Tools is stable in configurations created and used by [[garden-tools|https://github.com/feralcoder/shared/wiki/CODE:-garden-tools]].<br>
