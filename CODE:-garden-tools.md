@@ -31,6 +31,7 @@ WIKI: https://github.com/feralcoder/garden-tools/wiki
 
 # Bootstrapping An Existing Garden
 ```
+# POR EXEMPLO:
 CATALOG=cornucopulator
 GARDEN=AI_Tools
 ```
