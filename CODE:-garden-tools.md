@@ -29,6 +29,37 @@ CODE: https://github.com/feralcoder/garden-tools
 
 WIKI: https://github.com/feralcoder/garden-tools/wiki
 
+# Bootstrapping An Existing Garden
+```
+CATALOG=cornucopulator
+GARDEN=AI_Tools
+```
+To check out the _existing_ shared garden on a particular location:
+
+```
+# 1. Clone the catalog repo
+git clone git@github.com:feralcoder/$CATALOG.git catalog-$CATALOG
+cd catalog-$CATALOG
+
+# 2. Initialize submodules defined by the catalog (incl. garden-tools)
+git submodule update --init
+
+# 3. Stand up the AI_Tools garden — creates the garden worktrees and
+#    clones the child repos defined in .garden-catalog
+./garden-tools/scripts/garden-init.sh AI_Tools ~/Workspace/repos/GARDENS/$CATALOG/AI_Tools garden/AI_Tools
+```
+That produces:
+
+- ~/Workspace/repos/GARDENS/$CATALOG/AI_Tools — garden worktree on garden/AI_Tools with all submodules checked out on their target branches
+- ~/Workspace/repos/GARDENS/$CATALOG/AI_Tools-main (or {name}-main) — the read-only base mirror worktree
+
+```
+cd ~/Workspace/repos/GARDENS/$CATALOG/AI_Tools
+./garden-tools/scripts/garden-refresh-base.sh --include-utility --execute   # pull bases, merge up
+./garden-tools/scripts/garden-push-state.sh --include-utility --execute     # push state (dry-run without --execute)
+```
+
+
 # How It Works
 
 ## Worktree-Shared-Store Layout
@@ -75,6 +106,7 @@ git submodule update --init           # gets garden-tools
 ./garden-tools/scripts/establish-catalog-hooks.sh
 ./garden-tools/scripts/garden-init.sh <garden-name> <path> <branch>
 ```
+
 
 # Examples
 
