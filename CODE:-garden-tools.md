@@ -34,8 +34,9 @@ WIKI: https://github.com/feralcoder/garden-tools/wiki
 # POR EXEMPLO:
 CATALOG=cornucopulator
 GARDEN=AI_Tools
+CATALOG_HOME=~/Workspace/repos/CATALOGS
 GARDEN_HOME=~/Workspace/repos/GARDENS
-mkdir -p $GARDEN_HOME/$CATALOG && cd $GARDEN_HOME
+mkdir -p $CATALOG_HOME $GARDEN_HOME/$CATALOG && cd $CATALOG_HOME
 ```
 To check out the _existing_ shared garden on a particular location:
 
