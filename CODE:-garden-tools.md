@@ -45,6 +45,19 @@ CATALOG_HOME=~/Workspace/repos/GARDENS/_CATALOGS   # Catalog/Garden Metadata DON
 CODE_HOME=~/Workspace/repos/workspace              # Standalone Code Checkouts Here
 mkdir -p $CODE_HOME $CATALOG_HOME $GARDEN_HOME/$CATALOG && cd $CATALOG_HOME
 ```
+OR
+```
+# POR EXEMPLO:
+CATALOG=fcdocs
+GARDEN=First_Docs
+GARDEN_HOME=~/Workspace/repos/GARDENS              # Here's where we'll work in the AI_Tools garden
+CATALOG_HOME=~/Workspace/repos/GARDENS/_CATALOGS   # Catalog/Garden Metadata DON'T MESS HERE
+CODE_HOME=~/Workspace/repos/workspace              # Standalone Code Checkouts Here
+mkdir -p $CODE_HOME $CATALOG_HOME $GARDEN_HOME/$CATALOG && cd $CATALOG_HOME
+```
+
+
+
 To check out the _existing_ shared garden on a particular location:
 
 ```
