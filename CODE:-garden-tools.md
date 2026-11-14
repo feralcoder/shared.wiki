@@ -31,6 +31,12 @@ WIKI: https://github.com/feralcoder/garden-tools/wiki
 
 # Bootstrapping An Existing Garden
 ```
+git config --global garden.codeRoot    ~/Workspace/repos/workspace
+git config --global garden.gardenRoot  ~/Workspace/repos/GARDENS
+git config --global garden.catalogRoot ~/Workspace/repos/CATALOGS
+```
+
+```
 # POR EXEMPLO:
 CATALOG=cornucopulator
 GARDEN=AI_Tools
