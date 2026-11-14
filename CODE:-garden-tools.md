@@ -62,7 +62,8 @@ To check out the _existing_ shared garden on a particular location:
 
 ```
 # 1. Clone the catalog repo
-git clone git@github.com:feralcoder/$CATALOG.git catalog-$CATALOG
+git clone git@github.com:feralcoder/$CATALOG.git catalog-$CATALOG || git clone git@github.com:feralcoder/catalog-$CATALOG.git catalog-$CATALOG
+
 cd catalog-$CATALOG
 
 # 2. Initialize submodules defined by the catalog (incl. garden-tools)
