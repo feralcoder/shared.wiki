@@ -58,7 +58,13 @@ git submodule update --init
 # 3. Stand up the AI_Tools garden — creates the garden worktrees and
 #    clones the child repos defined in .garden-catalog
 ./garden-tools/scripts/garden-init.sh $GARDEN $GARDEN_HOME/$CATALOG/$GARDEN garden/$GARDEN
+
+# 3a. That failed, wrong paths.
+#.   Next command won't fail, when you're ready to run it.
+#.   Script infers catalog/garden roots from us, here, now (running from catalog-$CATALOG/garden-tools/...)
+./garden-tools/scripts/garden-init.sh $GARDEN $GARDEN_HOME/$CATALOG/$GARDEN garden/$GARDEN --install-missing-hooks --refresh-hooks --code-root ~/Workspace/repos/workspace/
 ```
+
 That produces:
 
 - $GARDEN_HOME/$CATALOG/$GARDEN — garden worktree on garden/$GARDEN with all submodules checked out on their target branches
