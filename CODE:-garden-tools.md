@@ -65,7 +65,7 @@ git submodule update --init
 # ./garden-tools/scripts/garden-init.sh $GARDEN $GARDEN_HOME/$CATALOG/$GARDEN garden/$GARDEN --install-missing-hooks --refresh-hooks --code-root ~/Workspace/repos/workspace/
 
 # 3b. That may fail if working garden-tools not yet checked out
-# ./garden-tools/scripts/garden-init.sh $GARDEN $GARDEN_HOME/$CATALOG/$GARDEN garden/$GARDEN --install-missing-hooks --refresh-hooks --code-root ~/Workspace/repos/workspace/ --xxxx
+# ./garden-tools/scripts/garden-init.sh $GARDEN $GARDEN_HOME/$CATALOG/$GARDEN garden/$GARDEN --install-missing-hooks --refresh-hooks --code-root ~/Workspace/repos/workspace/ --clone-missing
 
 
 ```
