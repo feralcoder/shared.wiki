@@ -60,9 +60,14 @@ git submodule update --init
 ./garden-tools/scripts/garden-init.sh $GARDEN $GARDEN_HOME/$CATALOG/$GARDEN garden/$GARDEN
 
 # 3a. That failed, wrong paths.
-#.   Next command won't fail, when you're ready to run it.
-#.   Script infers catalog/garden roots from us, here, now (running from catalog-$CATALOG/garden-tools/...)
-./garden-tools/scripts/garden-init.sh $GARDEN $GARDEN_HOME/$CATALOG/$GARDEN garden/$GARDEN --install-missing-hooks --refresh-hooks --code-root ~/Workspace/repos/workspace/
+#     Next command won't fail, when you're ready to run it.
+#     Script infers catalog/garden roots from us, here, now (running from catalog-$CATALOG/garden-tools/...)
+# ./garden-tools/scripts/garden-init.sh $GARDEN $GARDEN_HOME/$CATALOG/$GARDEN garden/$GARDEN --install-missing-hooks --refresh-hooks --code-root ~/Workspace/repos/workspace/
+
+# 3b. That may fail if working garden-tools not yet checked out
+# ./garden-tools/scripts/garden-init.sh $GARDEN $GARDEN_HOME/$CATALOG/$GARDEN garden/$GARDEN --install-missing-hooks --refresh-hooks --code-root ~/Workspace/repos/workspace/ --xxxx
+
+
 ```
 
 That produces:
