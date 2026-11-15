@@ -7,12 +7,14 @@ Pardon the mess and mundanities.  This project is as much to keep track of my ow
 [[My Own Private Cloud|IT: My Private Cloud]]<br>
 [[private wiki|https://github.com/feralcoder/workstation/wiki]]<br>
 
+## [[feralcoder CODE|CODE]]
+[[garden-tools|CODE: garden-tools]]<br>
+[[cornucopulator|CODE: Cornucopulator]]<br>
+[[fcdocs|CODE: fcdocs]]<br>
+[[fcenv|CODE: fcenv]]<br>
+
 <br><br>
 ## beyond IT
-
-### [[Land Project]]
-[[Partners Wanted | Land Project: Development Partners]]<br>
-[[AI Tools | Land Project: AI Tools]]<br>
 
 ### [[The Shop|Shop]]
 [[Car Work]]<br>
@@ -23,6 +25,8 @@ Pardon the mess and mundanities.  This project is as much to keep track of my ow
 [[Dry Ageing Beef]]<br>
 [[Supplement Audit]]<br>
 [[Kitchen and Bar]]<br>
+
+### [[Land Project]]
 
 ### [[Photo Galleries]]
 [[Photos: California]]<br>
