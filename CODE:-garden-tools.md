@@ -15,7 +15,7 @@
 # Catalog / Garden Structure
 A **catalog** is a named logical collection of repos (submodules) at published versions, implemented itself in a repo. It is a lightweight umbrella: a list of names, URLs, and SHAs. Its weight is entirely referential — it points at things; it does not contain them.<br>
 
-A **garden** is a physical catalog checkout — a live working instance on a specific machine. It is frequently on a branch of the same name (eg the AI_Tools garden lives in branch "AI_Tools"). Its submodules may be on their own branches of same or different name.<br>
+A **garden** is a physical catalog checkout — a live working instance on a specific machine. It is frequently on a branch of the same name (eg the AI_Tools garden lives in branch "garden/AI_Tools"). Its submodules may be on their own branches of same or different name.<br>
 
 A garden is *reconstructible*: delete it and rebuild it from the catalog in minutes. Its definition (branch, policy, IDE wiring) lives on the garden branch.<br>
 
@@ -31,9 +31,10 @@ WIKI: https://github.com/feralcoder/garden-tools/wiki
 
 # Bootstrapping An Existing Garden
 ```
-git config --global garden.codeRoot    ~/Workspace/repos/workspace
-git config --global garden.gardenRoot  ~/Workspace/repos/GARDENS
-git config --global garden.catalogRoot ~/Workspace/repos/CATALOGS
+git config --global garden.codeRoot        ~/Workspace/repos/workspace
+git config --global garden.gardenRoot      ~/Workspace/repos/GARDENS
+git config --global garden.catalogRoot     ~/Workspace/repos/GARDENS/_CLONES/_CATALOGS
+git config --global garden.globalTreeRoots ~/Workspace/repos/GARDENS/_CLONES/_GLOBAL_TREE_ROOTS
 ```
 
 ```
@@ -41,7 +42,7 @@ git config --global garden.catalogRoot ~/Workspace/repos/CATALOGS
 CATALOG=cornucopulator
 GARDEN=AI_Tools
 GARDEN_HOME=~/Workspace/repos/GARDENS              # Here's where we'll work in the AI_Tools garden
-CATALOG_HOME=~/Workspace/repos/GARDENS/_CATALOGS   # Catalog/Garden Metadata DON'T MESS HERE
+CATALOG_HOME=~/Workspace/repos/GARDENS/_CLONES/_CATALOGS   # Catalog/Garden Metadata DON'T MESS HERE
 CODE_HOME=~/Workspace/repos/workspace              # Standalone Code Checkouts Here
 mkdir -p $CODE_HOME $CATALOG_HOME $GARDEN_HOME/$CATALOG && cd $CATALOG_HOME
 ```
@@ -50,8 +51,8 @@ OR
 # POR EXEMPLO:
 CATALOG=fcdocs
 GARDEN=First_Docs
-GARDEN_HOME=~/Workspace/repos/GARDENS              # Here's where we'll work in the AI_Tools garden
-CATALOG_HOME=~/Workspace/repos/GARDENS/_CATALOGS   # Catalog/Garden Metadata DON'T MESS HERE
+GARDEN_HOME=~/Workspace/repos/GARDENS              # Here's where we'll work in the First_Docs garden
+CATALOG_HOME=~/Workspace/repos/GARDENS/_CLONES/_CATALOGS   # Catalog/Garden Metadata DON'T MESS HERE
 CODE_HOME=~/Workspace/repos/workspace              # Standalone Code Checkouts Here
 mkdir -p $CODE_HOME $CATALOG_HOME $GARDEN_HOME/$CATALOG && cd $CATALOG_HOME
 ```
@@ -60,8 +61,8 @@ OR
 # POR EXEMPLO:
 CATALOG=fcenv
 GARDEN=cliff-dev
-GARDEN_HOME=~/Workspace/repos/GARDENS              # Here's where we'll work in the AI_Tools garden
-CATALOG_HOME=~/Workspace/repos/GARDENS/_CATALOGS   # Catalog/Garden Metadata DON'T MESS HERE
+GARDEN_HOME=~/Workspace/repos/GARDENS              # Here's where we'll work in the cliff-dev garden
+CATALOG_HOME=~/Workspace/repos/GARDENS/_CLONES/_CATALOGS   # Catalog/Garden Metadata DON'T MESS HERE
 CODE_HOME=~/Workspace/repos/workspace              # Standalone Code Checkouts Here
 mkdir -p $CODE_HOME $CATALOG_HOME $GARDEN_HOME/$CATALOG && cd $CATALOG_HOME
 ```
@@ -70,8 +71,8 @@ OR
 # POR EXEMPLO:
 CATALOG=frutenlumens
 GARDEN=Obsidian_Sync
-GARDEN_HOME=~/Workspace/repos/GARDENS              # Here's where we'll work in the AI_Tools garden
-CATALOG_HOME=~/Workspace/repos/GARDENS/_CATALOGS   # Catalog/Garden Metadata DON'T MESS HERE
+GARDEN_HOME=~/Workspace/repos/GARDENS              # Here's where we'll work in the Obsidian_Sync garden
+CATALOG_HOME=~/Workspace/repos/GARDENS/_CLONES/_CATALOGS   # Catalog/Garden Metadata DON'T MESS HERE
 CODE_HOME=~/Workspace/repos/workspace              # Standalone Code Checkouts Here
 mkdir -p $CODE_HOME $CATALOG_HOME $GARDEN_HOME/$CATALOG && cd $CATALOG_HOME
 ```
@@ -122,9 +123,15 @@ cd $GARDEN_HOME/$CATALOG/AI_Tools
 Each catalog has one **canonical clone** (object store) plus garden directories as **linked git worktrees** on that shared store. Child repos worktree the same way on their own object stores:
 
 ```
-workspace/feralcoder/catalog-{name}/   ← canonical catalog clone (main)
-GARDENS/{name}/{Garden}/               ← catalog worktree (garden branch)
-GARDENS/{name}/{Garden}/{child}/       ← child repo worktree (garden branch)
+GARDENS/_CLONES/_CATALOGS/catalog-{name}/   ← canonical catalog clone (main)
+GARDENS/_CLONES/_GLOBAL_TREE_ROOTS/{owner}/{child}/ ← shared child object store (global tier)
+GARDENS/{name}/_TREE_ROOTS/{owner}/{child}/ ← catalog-scoped child store (derived, unused so far)
+GARDENS/{name}/_UTILITY/garden-tools/       ← per-catalog canonical garden-tools
+GARDENS/{name}/{Garden}/                    ← catalog worktree (garden branch)
+GARDENS/{name}/{Garden}/{child}/            ← child repo worktree (garden branch)
+GARDENS/_UTILITY/garden-tools/              ← global canonical garden-tools
+GARDENS/_WORKING/                           ← ad-hoc worktrees off the global stores
+workspace/{owner}/{repo}/                   ← standalone checkouts (CODE_ROOT)
 ```
 
 ## Branch Roles
@@ -156,12 +163,17 @@ GARDENS/{name}/{Garden}/{child}/       ← child repo worktree (garden branch)
 
 ## Reconstruction on a New Machine
 ```bash
-git clone <catalog-remote> workspace/feralcoder/catalog-<name>
-cd workspace/feralcoder/catalog-<name>
+git clone <catalog-remote> GARDENS/_CLONES/_CATALOGS/catalog-<name>
+cd GARDENS/_CLONES/_CATALOGS/catalog-<name>
 git submodule update --init           # gets garden-tools
-./garden-tools/scripts/establish-catalog-hooks.sh
-./garden-tools/scripts/garden-init.sh <garden-name> <path> <branch>
+./garden-tools/scripts/garden-init.sh <garden-name> \
+  --catalog-root ~/Workspace/repos/GARDENS/_CLONES/_CATALOGS/ \
+  --garden-root ~/Workspace/repos/GARDENS/ \
+  --global-tree-roots ~/Workspace/repos/GARDENS/_CLONES/_GLOBAL_TREE_ROOTS/ \
+  --code-root ~/Workspace/repos/workspace/ \
+  --install-missing-hooks --clone-missing
 ```
+Concrete reference: `garden-tools/docs/reference-host-layout.md`.
 
 
 # Examples
