@@ -55,6 +55,26 @@ CATALOG_HOME=~/Workspace/repos/GARDENS/_CATALOGS   # Catalog/Garden Metadata DON
 CODE_HOME=~/Workspace/repos/workspace              # Standalone Code Checkouts Here
 mkdir -p $CODE_HOME $CATALOG_HOME $GARDEN_HOME/$CATALOG && cd $CATALOG_HOME
 ```
+OR
+```
+# POR EXEMPLO:
+CATALOG=fcenv
+GARDEN=cliff-dev
+GARDEN_HOME=~/Workspace/repos/GARDENS              # Here's where we'll work in the AI_Tools garden
+CATALOG_HOME=~/Workspace/repos/GARDENS/_CATALOGS   # Catalog/Garden Metadata DON'T MESS HERE
+CODE_HOME=~/Workspace/repos/workspace              # Standalone Code Checkouts Here
+mkdir -p $CODE_HOME $CATALOG_HOME $GARDEN_HOME/$CATALOG && cd $CATALOG_HOME
+```
+OR
+```
+# POR EXEMPLO:
+CATALOG=frutenlumens
+GARDEN=Obsidian_Sync
+GARDEN_HOME=~/Workspace/repos/GARDENS              # Here's where we'll work in the AI_Tools garden
+CATALOG_HOME=~/Workspace/repos/GARDENS/_CATALOGS   # Catalog/Garden Metadata DON'T MESS HERE
+CODE_HOME=~/Workspace/repos/workspace              # Standalone Code Checkouts Here
+mkdir -p $CODE_HOME $CATALOG_HOME $GARDEN_HOME/$CATALOG && cd $CATALOG_HOME
+```
 
 
 
