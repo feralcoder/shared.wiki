@@ -125,7 +125,7 @@ Each catalog has one **canonical clone** (object store) plus garden directories 
 ```
 GARDENS/_CLONES/_CATALOGS/catalog-{name}/   ← canonical catalog clone (main)
 GARDENS/_CLONES/_GLOBAL_TREE_ROOTS/{owner}/{child}/ ← shared child object store (global tier)
-GARDENS/{name}/_CATALOG_TREE_ROOTS/{owner}/{child}/ ← catalog-scoped child store (derived, unused so far)
+GARDENS/{name}/_TREE_ROOTS/{owner}/{child}/ ← catalog-scoped child store (derived, unused so far)
 GARDENS/{name}/_UTILITY/garden-tools/       ← per-catalog canonical garden-tools
 GARDENS/{name}/{Garden}/                    ← catalog worktree (garden branch)
 GARDENS/{name}/{Garden}/{child}/            ← child repo worktree (garden branch)
